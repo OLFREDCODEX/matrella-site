@@ -4,23 +4,9 @@
   <script defer src="../cookie-consent.js"></script>
 <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mission and Research | Alfredo Matrella</title>
+  <title>About me | Alfredo Matrella</title>
   <meta name="description" content="Research mission, methodological perspective and scientific interests of Alfredo Matrella, focused on social research, evaluation and digital transformations." />
   <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://www.matrella.it/en/mission.html" />
-  <link rel="alternate" hreflang="it" href="https://www.matrella.it/missione-ricerca.html" />
-  <link rel="alternate" hreflang="en" href="https://www.matrella.it/en/mission.html" />
-  <link rel="alternate" hreflang="x-default" href="https://www.matrella.it/missione-ricerca.html" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Alfredo Matrella" />
-  <meta property="og:title" content="Mission and Research | Alfredo Matrella" />
-  <meta property="og:description" content="Research mission, methodological perspective and scientific interests of Alfredo Matrella, focused on social research, evaluation and digital transformations." />
-  <meta property="og:url" content="https://www.matrella.it/en/mission.html" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Mission and Research | Alfredo Matrella" />
-  <meta name="twitter:description" content="Research mission, methodological perspective and scientific interests of Alfredo Matrella, focused on social research, evaluation and digital transformations." />
-
   <style>
     :root {
       --bg: #f7f5ef;
@@ -723,30 +709,48 @@
     /* End mission content refresh */
   </style>
   <link rel="stylesheet" href="../mobile-fixes.css" />
+  <meta property="og:title" content="About me | Alfredo Matrella">
+  <meta property="og:description" content="Research mission, methodological perspective and scientific interests of Alfredo Matrella, focused on social research, evaluation and digital transformations.">
+  <meta property="og:url" content="https://www.matrella.it/en/mission.html">
+  <meta property="og:image" content="https://www.matrella.it/images/social-card-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.matrella.it/en/mission.html">
+  <link rel="alternate" hreflang="it" href="https://www.matrella.it/missione-ricerca.html">
+  <link rel="alternate" hreflang="en" href="https://www.matrella.it/en/mission.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.matrella.it/missione-ricerca.html">
+  <link rel="stylesheet" href="/site-shared.css">
+  <script defer src="/site-navigation.js"></script>
 </head>
 
 <body>
   <header>
     <div class="nav">
-      <a class="logo" href="index.html">Alfredo <span>Matrella</span></a>
+      <a class="logo" href="/en/">Alfredo <span>Matrella</span></a>
 
 
       <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
         <span aria-hidden="true"></span>
       </button>
-      <nav aria-label="Main navigation">
+      <nav class="site-menu" aria-label="Main navigation">
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="mission.html">Mission</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="methods-guards.html">Methods Guards AI</a></li>
-          <li><a href="updates.html">Updates</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="/en/mission.html" aria-current="page">About me</a></li>
+          <li><a href="/en/services.html">Consulting</a></li>
+          <li class="research-menu"><button type="button" class="research-toggle" aria-expanded="false" aria-controls="research-links">Research</button>
+            <ul id="research-links" class="research-links" hidden>
+              <li><a href="/en/publications.html">Publications</a></li>
+              <li><a href="/en/experience.html">Projects and experience</a></li>
+              <li><a href="/en/methods-guards.html">Methods Guards AI – completed project</a></li>
+            </ul>
+          </li>
+          <li><a href="/en/bandi.html">Area 14 calls</a></li>
+          <li><a href="/en/contact.html">Contact</a></li>
         </ul>
       </nav>
 
       <div class="language-switch" aria-label="Language selection">
-        <a href="../missione-ricerca.html">IT</a>
+        <a href="/missione-ricerca.html">IT</a>
         <span class="active">EN</span>
       </div>
     </div>
@@ -754,8 +758,8 @@
 
     <main>
     <section class="hero">
-      <p class="eyebrow">Mission and Research</p>
-      <h1>Let them call me<br>a frontier methodologist.</h1>
+      <p class="eyebrow">About me</p>
+      <h1>A frontier methodologist.</h1>
       <p class="hero-lead">Exploring the boundary between what social research already knows how to do and what it has not tried yet, or has not tried enough. Testing new tools, new combinations of old ones and new approaches is not a secondary interest: it is the research itself.</p>
       <div class="hero-divider"></div>
     </section>
@@ -790,7 +794,8 @@
       </aside>
     </section>
 
-    <div class="homo" aria-labelledby="homo-h2">
+    <!--
+<div class="homo" aria-labelledby="homo-h2">
       <div>
         <p class="eyebrow">Initiative</p>
         <h2 id="homo-h2">Homo Methodologicus</h2>
@@ -802,7 +807,8 @@
         <strong>Why this name?</strong>
         <p>To name a stance: looking at research not only through the results it produces, but also through the conditions, tools and decisions that make those results possible.</p>
       </div>
-    </div>
+    </div>-->
+
 
     <section class="cta-box" aria-labelledby="cta-h2">
       <p class="eyebrow">From research questions to usable evidence</p>
@@ -810,30 +816,19 @@
       <p>I collaborate on research design, methodological review, evaluation and data analysis.</p>
       <div class="cta-actions">
         <a class="btn" href="services.html">View services</a>
-        <a class="btn btn-ghost" href="methods-guards.html">Explore Methods Guards AI</a>
         <a class="btn btn-ghost" href="publications.html">Read publications</a>
       </div>
     </section>
   </main>
 
-  <footer>
-    &copy; 2026 Alfredo Matrella
-  </footer>
-  <script>
-    document.querySelectorAll(".nav").forEach((nav) => {
-      const toggle = nav.querySelector(".nav-toggle");
-      if (!toggle) return;
-      toggle.addEventListener("click", () => {
-        const isOpen = nav.classList.toggle("nav-open");
-        toggle.setAttribute("aria-expanded", String(isOpen));
-      });
-      nav.querySelectorAll("nav a").forEach((link) => {
-        link.addEventListener("click", () => {
-          nav.classList.remove("nav-open");
-          toggle.setAttribute("aria-expanded", "false");
-        });
-      });
-    });
-  </script>
+  <footer class="site-footer">
+  <span>© 2026 Alfredo Matrella</span>
+  <a href="https://www.linkedin.com/in/alfredomatrella/">LinkedIn</a>
+  <a href="https://scholar.google.com/citations?user=5FpAe68AAAAJ">Google Scholar</a>
+  <a href="/en/updates.html">Updates</a>
+  <a href="/en/transparency.html">Data and privacy notice</a>
+  <a href="/en/transparency.html#cookie" data-cookie-preferences>Cookie preferences</a>
+</footer>
+
 </body>
 </html>

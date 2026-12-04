@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="it">
 <head>
   <script defer src="cookie-consent.js"></script>
@@ -7,22 +7,6 @@
   <title>Esperienze | Alfredo Matrella</title>
   <meta name="description" content="Esperienze di ricerca, valutazione, attivita accademiche, progetti e collaborazioni scientifiche di Alfredo Matrella." />
   <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://www.matrella.it/esperienze.html" />
-  <link rel="alternate" hreflang="it" href="https://www.matrella.it/esperienze.html" />
-  <link rel="alternate" hreflang="en" href="https://www.matrella.it/en/experience.html" />
-  <link rel="alternate" hreflang="x-default" href="https://www.matrella.it/esperienze.html" />
-  <meta property="og:locale" content="it_IT" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Alfredo Matrella" />
-  <meta property="og:title" content="Esperienze | Alfredo Matrella" />
-  <meta property="og:description" content="Esperienze di ricerca, valutazione, attivita accademiche, progetti e collaborazioni scientifiche di Alfredo Matrella." />
-  <meta property="og:url" content="https://www.matrella.it/esperienze.html" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Esperienze | Alfredo Matrella" />
-  <meta name="twitter:description" content="Esperienze di ricerca, valutazione, attivita accademiche, progetti e collaborazioni scientifiche di Alfredo Matrella." />
-
-
-
   <style>
     :root {
       --bg: #f7f5ef;
@@ -474,31 +458,50 @@
     }
   </style>
   <link rel="stylesheet" href="mobile-fixes.css" />
+  <meta property="og:title" content="Esperienze | Alfredo Matrella">
+  <meta property="og:description" content="Esperienze di ricerca, valutazione, attivita accademiche, progetti e collaborazioni scientifiche di Alfredo Matrella.">
+  <meta property="og:url" content="https://www.matrella.it/esperienze.html">
+  <meta property="og:image" content="https://www.matrella.it/images/social-card-it.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.matrella.it/esperienze.html">
+  <link rel="alternate" hreflang="it" href="https://www.matrella.it/esperienze.html">
+  <link rel="alternate" hreflang="en" href="https://www.matrella.it/en/experience.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.matrella.it/esperienze.html">
+  <link rel="stylesheet" href="/site-shared.css">
+  <script defer src="/site-navigation.js"></script>
 </head>
 
 <body>
 
 <header>
     <div class="nav">
-      <a class="logo" href="index.html">Alfredo <span>Matrella</span></a>
+      <a class="logo" href="/">Alfredo <span>Matrella</span></a>
 
 
       <button class="nav-toggle" type="button" aria-label="Apri menu" aria-expanded="false">
         <span aria-hidden="true"></span>
       </button>
-      <nav aria-label="Navigazione principale">
+      <nav class="site-menu" aria-label="Navigazione principale">
         <ul>
-          <li><a href="missione-ricerca.html">Mission</a></li>
-          <li><a href="servizi.html">Servizi</a></li>
-          <li><a href="methods-guards.html">Methods Guards AI</a></li>
-          <li><a href="comunicazioni.html">Comunicazioni</a></li>
-          <li><a href="contatti.html">Contatti</a></li>
+          <li><a href="/missione-ricerca.html">Chi sono</a></li>
+          <li><a href="/servizi.html">Consulenza</a></li>
+          <li class="research-menu"><button type="button" class="research-toggle" aria-expanded="false" aria-controls="research-links">Ricerca</button>
+            <ul id="research-links" class="research-links" hidden>
+              <li><a href="/pubblicazioni.html">Pubblicazioni</a></li>
+              <li><a href="/esperienze.html" aria-current="page">Progetti ed esperienze</a></li>
+              <li><a href="/methods-guards.html">Methods Guards AI – progetto concluso</a></li>
+            </ul>
+          </li>
+          <li><a href="/bandi.html">Bandi Area 14</a></li>
+          <li><a href="/contatti.html">Contatti</a></li>
         </ul>
       </nav>
 
       <div class="language-switch" aria-label="Selezione lingua">
         <span class="active">IT</span>
-        <a href="en/experience.html">EN</a>
+        <a href="/en/experience.html">EN</a>
       </div>
     </div>
   </header>
@@ -535,20 +538,22 @@
         <p>
           Partecipazione a un gruppo di ricerca sulla gender inclusion nel contesto universitario.
         </p>
-        <ul>
+        </div>
+        <details>
+          <summary>Attività e risultati</summary>
+          <ul>
           <li>Consulenza per la costruzione del questionario.</li>
           <li>Impostazione dello strumento online per la diffusione del questionario.</li>
           <li>Supporto alla raccolta dei dati.</li>
         </ul>
-      </div>
-
-      <div class="results">
+          <div class="results">
         <h4>Risultati/prodotti</h4>
         <ul>
           <li>Questionario di ricerca.</li>
           <li>Strumento online per la rilevazione.</li>
         </ul>
       </div>
+        </details>
     </article>
 
     <article class="experience-card">
@@ -560,16 +565,17 @@
           Progetto interdisciplinare sull’impatto dell’innovazione tecnologica e digitale
           sulle risorse umane, sul lavoro e sulle organizzazioni.
         </p>
-        <ul>
+        </div>
+        <details>
+          <summary>Attività e risultati</summary>
+          <ul>
           <li>Costruzione teorico-concettuale del lavoro.</li>
           <li>Analisi delle competenze digitali del personale tecnico-amministrativo.</li>
           <li>Costruzione di strumenti quantitativi e qualitativi.</li>
           <li>Analisi di interviste, focus group e dati secondari (come quelli estratti da piattaforme governative).</li>
           <li>Scoping literature review sulla relazione tra digital transformation e well-being nella PA.</li>
         </ul>
-      </div>
-
-      <div class="results">
+          <div class="results">
         <h4>Risultati/prodotti</h4>
         <ul>
           <li>Report di ricerca.</li>
@@ -578,6 +584,7 @@
           <li>Articolo scientifico proposto a rivista internazionale.</li>
         </ul>
       </div>
+        </details>
     </article>
 
     <article class="experience-card">
@@ -588,22 +595,24 @@
         <p>
           Studio mixed methods sul benessere e sulle traiettorie di carriera dei ricercatori universitari.
         </p>
-        <ul>
+        </div>
+        <details>
+          <summary>Attività e risultati</summary>
+          <ul>
           <li>Costruzione teorico-concettuale del progetto.</li>
           <li>Costruzione di questionario, tracce di intervista e audio-diari.</li>
           <li>Rilevazione tramite web survey, interviste e audio-diari.</li>
           <li>Analisi quantitativa con SPSS, SPAD e R.</li>
           <li>Analisi qualitativa del contenuto orientata agli eventi microsociologici.</li>
         </ul>
-      </div>
-
-      <div class="results">
+          <div class="results">
         <h4>Risultati/prodotti</h4>
         <ul>
           <li>Due articoli scientifici pubblicati in riviste di fascia A.</li>
           <li>Saggio monografico sul fenomeno studiato.</li>
         </ul>
       </div>
+        </details>
     </article>
 
     <article class="experience-card">
@@ -615,18 +624,20 @@
           Ricerca sulle pratiche di consumo digitale, sull’usabilità e sull’esperienza utente
           della piattaforma SHEIN.
         </p>
-        <ul>
+        </div>
+        <details>
+          <summary>Attività e risultati</summary>
+          <ul>
           <li>Analisi dell’usabilità della piattaforma online.</li>
           <li>Analisi dell’esperienza utente nel contesto del fast fashion digitale.</li>
         </ul>
-      </div>
-
-      <div class="results">
+          <div class="results">
         <h4>Risultati/prodotti</h4>
         <ul>
           <li>Articolo scientifico pubblicato in rivista di fascia A.</li>
         </ul>
       </div>
+        </details>
     </article>
 
     <article class="experience-card">
@@ -638,16 +649,17 @@
           Ricerca sull’uso delle tecnologie digitali nelle scuole secondarie e sulle pratiche educative
           nella società digitale.
         </p>
-        <ul>
+        </div>
+        <details>
+          <summary>Attività e risultati</summary>
+          <ul>
           <li>Stesura di questionari per studenti e docenti.</li>
           <li>Pulizia matrici e analisi dati.</li>
           <li>Costruzione di indici.</li>
           <li>Interviste a dirigenti scolastici, animatori digitali e docenti.</li>
           <li>Osservazione partecipante in uno degli istituti coinvolti.</li>
         </ul>
-      </div>
-
-      <div class="results">
+          <div class="results">
         <h4>Risultati/prodotti</h4>
         <ul>
           <li>Articolo presentato a ILIS (2023) e pubblicato in rivista di fascia A.</li>
@@ -655,6 +667,7 @@
           <li>Partecipazione a convegno AIS.</li>
         </ul>
       </div>
+        </details>
     </article>
 
     <article class="experience-card">
@@ -665,19 +678,21 @@
         <p>
           Valutazione di impatto ex post del progetto N.E.S.T., con attività di campo e raccolta di dati qualitativi.
         </p>
-        <ul>
+        </div>
+        <details>
+          <summary>Attività e risultati</summary>
+          <ul>
           <li>Studio degli stadi precedenti della ricerca.</li>
           <li>Osservazioni di campo presso la struttura NEST di Bari.</li>
           <li>Interviste a beneficiari e operatori del progetto.</li>
         </ul>
-      </div>
-
-      <div class="results">
+          <div class="results">
         <h4>Risultati/prodotti</h4>
         <ul>
           <li>Rapporto di ricerca.</li>
         </ul>
       </div>
+        </details>
     </article>
 
     <article class="experience-card">
@@ -688,15 +703,16 @@
         <p>
           Ricerca su nuove forme di dipendenza digitale, socializzazione e reti sociali.
         </p>
-        <ul>
+        </div>
+        <details>
+          <summary>Attività e risultati</summary>
+          <ul>
           <li>Progettazione del questionario di indagine.</li>
           <li>Pre-test e studio pilota su 340 casi.</li>
           <li>Rilevazione tramite questionario online in 15 istituti scolastici.</li>
           <li>Progettazione della fase qualitativa di ricerca-intervento.</li>
         </ul>
-      </div>
-
-   <div class="results">
+          <div class="results">
   <h4>Contributo al progetto</h4>
   <ul>
     <li>Partecipazione alla costruzione e al pre-test del questionario.</li>
@@ -725,6 +741,7 @@
         Lezioni e laboratori su survey-based research, uso dei questionari e costruzione
         di strumenti di rilevazione in ambito socio-sanitario e farmaceutico.
       </p>
+        </details>
     </article>
 
     <article class="simple-card">
@@ -739,11 +756,13 @@
 
     <article class="simple-card">
       <div class="meta">2025 – in corso</div>
-      <h3>Docente a contratto · GSPS-05</h3>
-      <p>
-        Docente a contratto presso Università San Raffaele, UniPegaso e UniMercatorum,
-        nell’area delle discipline sociologiche e metodologiche.
-      </p>
+      <h3>Docente a contratto · Universitas Mercatorum</h3>
+      <p>Insegnamento di Processi economici e produttivi delle media company (GSPS-09).</p>
+    </article>
+    <article class="simple-card">
+      <div class="meta">2025 – 2026</div>
+      <h3>Docente a contratto · Università Telematica San Raffaele Roma e Università Telematica Pegaso</h3>
+      <p>Area sociologica e metodologica.</p>
     </article>
 
     <article class="simple-card">
@@ -824,30 +843,20 @@
 
 </main>
 
-<footer>
-  © <span id="year"></span> Alfredo Matrella
+<footer class="site-footer">
+  <span>© 2026 Alfredo Matrella</span>
+  <a href="https://www.linkedin.com/in/alfredomatrella/">LinkedIn</a>
+  <a href="https://scholar.google.com/citations?user=5FpAe68AAAAJ">Google Scholar</a>
+  <a href="/comunicazioni.html">Comunicazioni</a>
+  <a href="/trasparenza.html">Informativa dati e privacy</a>
+  <a href="/trasparenza.html#cookie" data-cookie-preferences>Preferenze cookie</a>
 </footer>
 
 <script>
-  document.getElementById('year').textContent =
+
     new Date().getFullYear();
 </script>
 
-  <script>
-    document.querySelectorAll(".nav").forEach((nav) => {
-      const toggle = nav.querySelector(".nav-toggle");
-      if (!toggle) return;
-      toggle.addEventListener("click", () => {
-        const isOpen = nav.classList.toggle("nav-open");
-        toggle.setAttribute("aria-expanded", String(isOpen));
-      });
-      nav.querySelectorAll("nav a").forEach((link) => {
-        link.addEventListener("click", () => {
-          nav.classList.remove("nav-open");
-          toggle.setAttribute("aria-expanded", "false");
-        });
-      });
-    });
-  </script>
+
 </body>
 </html>

@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <script defer src="cookie-consent.js"></script>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bandi contratti di ricerca, incarichi e post-doc Area 14 GSPS | Alfredo Matrella</title>
+  <meta name="description" content="Monitora le scadenze dei bandi MUR Area 14 GSPS per contratti e incarichi di ricerca e incarichi post-doc. Filtra per tipologia e settore.">
+  <meta name="robots" content="index, follow" />
+
+
+
+
+  <style>
+    :root {
+      --bg: #f7f5ef;
+      --paper: #ffffff;
+      --ink: #1f2933;
+      --muted: #6b7280;
+      --accent: #355c7d;
+      --accent-2: #b08968;
+      --line: #e5e0d8;
+      --soft: #edf2f7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+.hero-wrap {
+  background: linear-gradient(
+    180deg,
+    #f1ede4 0%,
+    #f7f5ef 100%
+  );
+  border-bottom: 1px solid #e9e2d8;
+}
+
+    .home-visual-band {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+      padding: 0;
+    }
+
+    .home-visual-frame {
+      position: relative;
+      border-radius: 30px;
+      overflow: hidden;
+      border: 0;
+      box-shadow: 0 24px 60px rgba(31, 41, 51, 0.10);
+      background: #f1ede4;
+      aspect-ratio: 16 / 5;
+    }
+
+    .home-visual-frame::before {
+      content: none;
+    }
+
+    .home-visual-frame img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center;
+      box-sizing: border-box;
+      padding: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(247, 245, 239, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      width: min(1120px, 92%);
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+    }
+
+    .logo {
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      font-size: 1.15rem;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    nav ul {
+  display: flex;
+  gap: 22px;
+  list-style: none;
+
+  color: #475569;
+
+  font-size: 0.96rem;
+  font-weight: 600;
+
+  letter-spacing: -0.01em;
+}
+
+    nav a {
+  transition: 0.18s ease;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+    .language-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-left: 18px;
+      padding: 6px 8px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255,255,255,0.62);
+      color: #475569;
+      font-size: 0.82rem;
+      font-weight: 800;
+    }
+
+    .language-switch a,
+    .language-switch span {
+      padding: 2px 6px;
+      border-radius: 999px;
+    }
+
+    .language-switch .active {
+      background: var(--ink);
+      color: white;
+    }
+
+    .hero {
+      width: min(1120px, 92%);
+      margin: auto;
+      padding: 38px 0 50px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 34px;
+      height: 2px;
+      background: var(--accent-2);
+      display: inline-block;
+    }
+
+    h1 {
+      font-size: clamp(2.65rem, 6vw, 5.4rem);
+      line-height: 0.94;
+      letter-spacing: -0.075em;
+      margin-bottom: 24px;
+    }
+
+    .lead {
+      font-size: clamp(1.05rem, 2vw, 1.3rem);
+      color: #4b5563;
+      max-width: 740px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      padding: 13px 20px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      transition: 0.2s ease;
+    }
+
+    .btn.primary {
+      background: var(--ink);
+      color: white;
+    }
+
+    .btn.primary:hover {
+      transform: translateY(-2px);
+      background: var(--accent);
+    }
+
+    .btn.secondary {
+      border-color: var(--line);
+      background: rgba(255,255,255,0.62);
+      color: var(--ink);
+    }
+
+    .btn.secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .profile-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 24px 70px rgba(31, 41, 51, 0.08);
+    }
+
+    .profile-mark {
+      width: 58px;
+height: 58px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, var(--accent), #16213e);
+      display: grid;
+      place-items: center;
+      color: white;
+      font-size: 1.45rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .profile-card h2 {
+      font-size: 1.32rem;
+      margin-bottom: 6px;
+      letter-spacing: -0.04em;
+    }
+
+    .profile-card p {
+      color: var(--muted);
+      margin-bottom: 20px;
+      font-size: 0.95rem;
+    }
+
+    .profile-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.profile-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 12px;
+  border-radius: 18px;
+  background: #f8fafc;
+  border: 1px solid #e7ebf0;
+  transition: 0.18s ease;
+}
+
+.profile-link:hover {
+  transform: translateY(-2px);
+  border-color: rgba(53, 92, 125, 0.35);
+  background: white;
+}
+
+.profile-link-icon {
+  width: 34px;
+height: 34px;
+  border-radius: 10px;
+  background: linear-gradient(
+    135deg,
+    var(--accent),
+    #16213e
+  );
+  color: white;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.profile-link strong {
+  display: block;
+  font-size: 0.96rem;
+  margin-bottom: 2px;
+}
+
+.profile-link span {
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
+    section {
+  width: min(1120px, 92%);
+  margin: auto;
+  padding: 48px 0;
+  position: relative;
+}
+
+section::before {
+  content: none;
+}
+
+
+    .section-head {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 34px;
+}
+
+    .section-head h2 {
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      line-height: 1;
+      letter-spacing: -0.06em;
+    }
+
+    .section-head p {
+      color: #4b5563;
+      font-size: 1.08rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 20px;
+  min-height: 180px;
+      transition: 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(53, 92, 125, 0.28);
+    }
+
+    .card .num {
+      color: var(--accent-2);
+      font-weight: 800;
+      font-size: 0.85rem;
+      margin-bottom: 28px;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      letter-spacing: -0.03em;
+    }
+
+    .card p {
+      color: var(--muted);
+    }
+
+    .card a {
+      display: inline-flex;
+      margin-top: 18px;
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    .wide-card {
+  background: var(--ink);
+  color: white;
+  border-radius: 26px;
+  padding: 30px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .wide-card h2 {
+       font-size: clamp(1.6rem, 3vw, 2.5rem);
+      line-height: 1;
+      letter-spacing: -0.055em;
+    }
+
+    .wide-card p {
+      color: #d1d5db;
+    }
+
+    .list {
+      display: grid;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .list li {
+      list-style: none;
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.14);
+      color: #f3f4f6;
+    }
+.live-strip {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+  overflow: hidden;
+  border-top: 0;
+  border-bottom: 0;
+  background: rgba(255,255,255,0.45);
+}
+
+.live-track {
+  display: flex;
+  width: max-content;
+  animation: liveScroll 34s linear infinite;
+}
+
+.live-strip:hover .live-track {
+  animation-play-state: paused;
+}
+
+.live-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 360px;
+  padding: 14px 28px;
+  border-right: 1px solid var(--line);
+  color: var(--ink);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.live-label {
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.live-text {
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+@keyframes liveScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+    .methods-box {
+      background: linear-gradient(180deg, #ffffff 0%, #f1f6fa 100%);
+      border: 1px solid rgba(53, 92, 125, 0.35);
+      border-radius: 30px;
+      padding: 42px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .methods-box h2 {
+      color: var(--accent);
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      line-height: 1;
+      letter-spacing: -0.06em;
+      margin-bottom: 18px;
+    }
+
+    .methods-box p {
+      color: #4b5563;
+      margin-bottom: 16px;
+    }
+
+    .communication-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .communication-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 24px;
+      min-height: 185px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+.communication-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 18px;
+  margin-bottom: 18px;
+  border: 1px solid rgba(53, 92, 125, 0.18);
+  background: #edf2f7;
+}
+    .communication-card h3 {
+      font-size: 1.18rem;
+      line-height: 1.2;
+      letter-spacing: -0.035em;
+      margin-bottom: 10px;
+    }
+
+    .communication-card p {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .communication-card a {
+      color: var(--accent);
+      font-weight: 800;
+      margin-top: auto;
+    }
+
+    .badge {
+      display: inline-flex;
+      width: fit-content;
+      background: rgba(53, 92, 125, 0.12);
+      color: var(--accent);
+      padding: 7px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+   .mur-box {
+  background: linear-gradient(180deg, #ffffff 0%, #f5f8fb 100%);
+  border: 1px solid rgba(53, 92, 125, 0.25);
+  border-radius: 24px;
+  padding: 24px;
+}
+
+    .mur-box-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: flex-start;
+      margin-bottom: 28px;
+    }
+
+    .mur-box h2 {
+       font-size: clamp(1.45rem, 2.6vw, 2.1rem);
+      line-height: 1;
+      letter-spacing: -0.06em;
+      margin-bottom: 18px;
+    }
+
+    .mur-box p {
+      color: #4b5563;
+      max-width: 850px;
+      margin-bottom: 14px;
+    }
+
+    .mur-badge {
+      background: rgba(53, 92, 125, 0.12);
+      color: var(--accent);
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .mur-status {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 18px;
+    }
+
+    .mur-bandi-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 24px;
+  max-height: 420px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+    .mur-bando {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 14px;
+}
+
+    .mur-bando-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 10px;
+    }
+
+    .mur-bando-type {
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 0.85rem;
+    }
+
+    .mur-bando-gsps {
+      color: var(--accent-2);
+      font-weight: 800;
+      font-size: 0.85rem;
+      white-space: nowrap;
+    }
+
+    .mur-bando h3 {
+      font-size: 0.92rem;
+      line-height: 1.2;
+      margin-bottom: 8px;
+      letter-spacing: -0.03em;
+    }
+
+    .mur-bando p {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .mur-bando a {
+      display: inline-flex;
+      margin-top: 10px;
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    .mur-bando a:hover {
+      color: var(--ink);
+    }
+
+    .contact-box {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 30px;
+      padding: 42px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .contact-box h2 {
+      font-size: clamp(2rem, 4vw, 3.5rem);
+      line-height: 1;
+      letter-spacing: -0.06em;
+      margin-bottom: 18px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    form {
+      display: grid;
+      gap: 12px;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font: inherit;
+      background: var(--soft);
+      color: var(--ink);
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      background: #ffffff;
+    }
+
+    footer {
+      width: min(1120px, 92%);
+      margin: auto;
+      padding: 32px 0 44px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    @media (max-width: 860px) {
+      nav ul {
+        display: none;
+      }
+
+      .hero,
+      .section-head,
+      .wide-card,
+      .methods-box,
+      .contact-box {
+        grid-template-columns: 1fr;
+      }
+
+      .grid,
+      .communication-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+  padding: 56px 0 30px;
+}
+
+      .mur-box-top {
+        flex-direction: column;
+      }
+
+      .mur-bando-top {
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      footer {
+        flex-direction: column;
+      }
+    }
+
+
+    /* Shared site navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(247, 245, 239, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      width: min(1120px, 92%);
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      padding: 18px 0;
+    }
+
+    .logo {
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      font-size: 1.15rem;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    nav ul {
+      display: flex;
+      gap: 22px;
+      list-style: none;
+      color: #475569;
+      font-size: 0.96rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      color: inherit;
+      text-decoration: none;
+      transition: 0.18s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    .language-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 8px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.62);
+      color: #475569;
+      font-size: 0.82rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .language-switch a,
+    .language-switch span {
+      color: inherit;
+      padding: 2px 6px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+
+    .language-switch .active {
+      background: var(--ink);
+      color: white;
+    }
+
+    @media (max-width: 980px) {
+      nav ul {
+        display: none;
+      }
+    }
+    .nav-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.78);
+      color: var(--ink);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .nav-toggle span {
+      display: block;
+      width: 18px;
+      height: 2px;
+      border-radius: 999px;
+      background: currentColor;
+      position: relative;
+    }
+    .nav-toggle span::before,
+    .nav-toggle span::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 18px;
+      height: 2px;
+      border-radius: 999px;
+      background: currentColor;
+      transition: transform 0.18s ease, top 0.18s ease, opacity 0.18s ease;
+    }
+    .nav-toggle span::before {
+      top: -6px;
+    }
+    .nav-toggle span::after {
+      top: 6px;
+    }
+    .nav.nav-open .nav-toggle span {
+      background: transparent;
+    }
+    .nav.nav-open .nav-toggle span::before {
+      top: 0;
+      transform: rotate(45deg);
+    }
+    .nav.nav-open .nav-toggle span::after {
+      top: 0;
+      transform: rotate(-45deg);
+    }
+    @media (max-width: 980px) {
+      .nav {
+        position: relative;
+      }
+      .nav-toggle {
+        display: inline-flex;
+        order: 2;
+      }
+      .language-switch {
+        order: 3;
+      }
+      .nav nav {
+        order: 4;
+        width: 100%;
+      }
+      .nav.nav-open nav ul {
+        display: flex;
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: calc(100% + 10px);
+        flex-direction: column;
+        gap: 0;
+        padding: 12px;
+        background: rgba(255, 255, 255, 0.97);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        box-shadow: 0 18px 40px rgba(31, 41, 51, 0.12);
+        color: var(--ink);
+        z-index: 50;
+      }
+      .nav.nav-open nav li + li {
+        border-top: 1px solid var(--line);
+      }
+      .nav.nav-open nav a {
+        display: block;
+        padding: 12px 10px;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="mobile-fixes.css" />
+<link rel="alternate" type="application/rss+xml" title="Bandi Area 14 GSPS" href="/bandi.xml">
+  <meta property="og:title" content="Bandi contratti di ricerca, incarichi e post-doc Area 14 GSPS | Alfredo Matrella">
+  <meta property="og:description" content="Monitora le scadenze dei bandi MUR Area 14 GSPS per contratti e incarichi di ricerca e incarichi post-doc. Filtra per tipologia e settore.">
+  <meta property="og:url" content="https://www.matrella.it/bandi.html">
+  <meta property="og:image" content="https://www.matrella.it/images/social-card-it.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.matrella.it/bandi.html">
+  <link rel="alternate" hreflang="it" href="https://www.matrella.it/bandi.html">
+  <link rel="alternate" hreflang="en" href="https://www.matrella.it/en/bandi.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.matrella.it/bandi.html">
+  <link rel="stylesheet" href="/site-shared.css">
+  <script defer src="/site-navigation.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="nav">
+      <a class="logo" href="/">Alfredo <span>Matrella</span></a>
+
+
+      <button class="nav-toggle" type="button" aria-label="Apri menu" aria-expanded="false">
+        <span aria-hidden="true"></span>
+      </button>
+      <nav class="site-menu" aria-label="Navigazione principale">
+        <ul>
+          <li><a href="/missione-ricerca.html">Chi sono</a></li>
+          <li><a href="/servizi.html">Consulenza</a></li>
+          <li class="research-menu"><button type="button" class="research-toggle" aria-expanded="false" aria-controls="research-links">Ricerca</button>
+            <ul id="research-links" class="research-links" hidden>
+              <li><a href="/pubblicazioni.html">Pubblicazioni</a></li>
+              <li><a href="/esperienze.html">Progetti ed esperienze</a></li>
+              <li><a href="/methods-guards.html">Methods Guards AI – progetto concluso</a></li>
+            </ul>
+          </li>
+          <li><a href="/bandi.html" aria-current="page">Bandi Area 14</a></li>
+          <li><a href="/contatti.html">Contatti</a></li>
+        </ul>
+      </nav>
+
+      <div class="language-switch" aria-label="Selezione lingua">
+        <span class="active">IT</span>
+        <a href="/en/bandi.html">EN</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section id="opportunita">
+      <div class="mur-box">
+        <h1>Bandi Area 14 GSPS</h1>
+        <p>Monitoraggio automatico dei bandi MUR per contratti di ricerca, incarichi di ricerca e incarichi post-doc, con controlli circa ogni 3 giorni. Verifica requisiti e scadenze sul <a href="https://bandi.mur.gov.it/">portale ufficiale MUR</a>.</p>
+        <div class="bandi-filters" hidden>
+          <label>Tipologia <select id="bandi-type"><option value="">Tutte le tipologie</option></select></label>
+          <label>Settore GSPS <select id="bandi-sector"><option value="">Tutti i settori</option></select></label>
+        </div>
+        <p id="mur-status" class="mur-status" role="status">Ultimo controllo: 4 dicembre 2026 · Dati dell’ultimo aggiornamento pubblicato.</p>
+        <div id="mur-bandi-list" class="mur-bandi-list" data-mode="full">
+        <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">Contratto di ricerca</span> <span class="mur-bando-gsps">14/GSPS-02</span></div>
+          <h3>Contratto di ricerca art. 22 L. 240/2010</h3>
+          <p>Ente: Univ. MILANO</p>
+          <p>Scadenza: 10 dicembre 2026 · 12:00</p>
+          <a href="https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-02&amp;azione=cerca">Verifica sul portale MUR &rarr;</a>
+        </article>
+        <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">Incarico post-doc</span> <span class="mur-bando-gsps">14/GSPS-03</span></div>
+          <h3>Memoria, integrazione e patrimonio culturale: le comunità ebraiche in Sicilia e nell&#39;Italia meridionale tra età moderna e contemporanea.</h3>
+          <p>Ente: Univ. CATANIA</p>
+          <p>Scadenza: 10 dicembre 2026 · 12:00</p>
+          <a href="https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-03&amp;azione=cerca">Verifica sul portale MUR &rarr;</a>
+        </article>
+        <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">Contratto di ricerca</span> <span class="mur-bando-gsps">14/GSPS-02</span></div>
+          <h3>SINAM - Studio degli Impatti naturali e antropici in ambiente marino</h3>
+          <p>Ente: CNR - Istituto per le Risorse Biologiche e le Biotecnologie Marine</p>
+          <p>Scadenza: 10 dicembre 2026 · 18:00</p>
+          <a href="https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-02&amp;azione=cerca">Verifica sul portale MUR &rarr;</a>
+        </article>
+        <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">Incarico di ricerca</span> <span class="mur-bando-gsps">14/GSPS-06</span></div>
+          <h3>Comprendere e contrastare l’inganno nell’IA generativa e nei media digitali</h3>
+          <p>Ente: Univ. TORINO</p>
+          <p>Scadenza: 11 dicembre 2026 · 13:00</p>
+          <a href="https://bandi.mur.gov.it/incarichidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-06&amp;azione=cerca">Verifica sul portale MUR &rarr;</a>
+        </article>
+        <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">Incarico di ricerca</span> <span class="mur-bando-gsps">14/GSPS-08</span></div>
+          <h3>CONCORSO A N. 1 INCARICO DI RICERCA, GRUPPI 13/STAT-03, 14/GSPS-08 E 13/STAT-01, CENTRO DONDENA, UNIVERSITÀ COMMERCIALE “LUIGI BOCCONI” DI MILANO</h3>
+          <p>Ente: Univ. Bocconi MILANO</p>
+          <p>Scadenza: 12 dicembre 2026 · 23:59</p>
+          <a href="https://bandi.mur.gov.it/incarichidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-08&amp;azione=cerca">Verifica sul portale MUR &rarr;</a>
+        </article>
+        <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">Incarico post-doc</span> <span class="mur-bando-gsps">14/GSPS-02</span></div>
+          <h3>Procedura di valutazione comparativa per n. 1 incarico post-doc - Dipartimento di Scienze politiche e sociali</h3>
+          <p>Ente: Univ. BOLOGNA</p>
+          <p>Scadenza: 16 dicembre 2026 · 12:00</p>
+          <a href="https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-02&amp;azione=cerca">Verifica sul portale MUR &rarr;</a>
+        </article>
+        <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">Incarico post-doc</span> <span class="mur-bando-gsps">14/GSPS-05</span> <span class="mur-bando-gsps">14/GSPS-06</span></div>
+          <h3>n. 22 incarichi post-doc art. 22bis L. 240/2010 - 2026IPD17</h3>
+          <p>Ente: Univ. PADOVA</p>
+          <p>Scadenza: 18 dicembre 2026 · 13:00</p>
+          <a href="https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-05&amp;azione=cerca">Verifica sul portale MUR &rarr;</a>
+        </article>
+        <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">Contratto di ricerca</span> <span class="mur-bando-gsps">14/GSPS-06</span></div>
+          <h3>Procedura pubblica di selezione per 6 contratti di ricerca</h3>
+          <p>Ente: Univ. BERGAMO</p>
+          <p>Scadenza: 21 dicembre 2026 · 23:59</p>
+          <a href="https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-06&amp;azione=cerca">Verifica sul portale MUR &rarr;</a>
+        </article>
+        <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">Contratto di ricerca</span> <span class="mur-bando-gsps">14/GSPS-06</span></div>
+          <h3>n. 2 contratti di ricerca art. 22 L. 240/2010 - 2026CR15</h3>
+          <p>Ente: Univ. PADOVA</p>
+          <p>Scadenza: 22 dicembre 2026 · 13:00</p>
+          <a href="https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-06&amp;azione=cerca">Verifica sul portale MUR &rarr;</a>
+        </article>
+        <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">Incarico post-doc</span> <span class="mur-bando-gsps">14/GSPS-06</span></div>
+          <h3>Incarico post-doc art. 22-bis L. 240/2010</h3>
+          <p>Ente: Univ. MILANO</p>
+          <p>Scadenza: 23 dicembre 2026 · 12:00</p>
+          <a href="https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-06&amp;azione=cerca">Verifica sul portale MUR &rarr;</a>
+        </article>
+        <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">Contratto di ricerca</span> <span class="mur-bando-gsps">14/GSPS-06</span></div>
+          <h3>Oltre la campagna: minacce al discorso civico e all&#39;integrità elettorale in prospettiva comparata multi-paese (Mapping Italian News – Elections)</h3>
+          <p>Ente: Univ. URBINO</p>
+          <p>Scadenza: 30 dicembre 2026 · 23:59</p>
+          <a href="https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-06&amp;azione=cerca">Verifica sul portale MUR &rarr;</a>
+        </article>
+        </div>
+        <p><a href="/bandi.xml">Segui gli aggiornamenti via RSS</a></p>
+      </div>
+    </section>
+    <section class="mur-box bandi-subscribe">
+      <h2>Ricevi i bandi via email</h2>
+      <p data-newsletter-status>Iscrizioni via email in preparazione.</p>
+      <form id="bandi-newsletter" method="post">
+        <fieldset disabled>
+          <label>Email <input type="email" name="email" autocomplete="email" required></label>
+          <label><input type="checkbox" name="privacy_consent" value="yes" required> Acconsento al trattamento della mia email per ricevere gli aggiornamenti.</label>
+          <button type="submit" class="btn primary">Iscrivimi</button>
+        </fieldset>
+        <p><a href="trasparenza.html">Informativa dati e privacy</a></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+  <span>© 2026 Alfredo Matrella</span>
+  <a href="https://www.linkedin.com/in/alfredomatrella/">LinkedIn</a>
+  <a href="https://scholar.google.com/citations?user=5FpAe68AAAAJ">Google Scholar</a>
+  <a href="/comunicazioni.html">Comunicazioni</a>
+  <a href="/trasparenza.html">Informativa dati e privacy</a>
+  <a href="/trasparenza.html#cookie" data-cookie-preferences>Preferenze cookie</a>
+</footer>
+
+  <script type="module" src="/bandi.js"></script>
+
+</body>
+</html>

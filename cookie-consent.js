@@ -1,4 +1,4 @@
-﻿(function () {
+(function () {
   const GA_ID = "G-FL9Z4EHSEL";
   const STORAGE_KEY = "matrella_cookie_consent_v1";
   const isEnglish = document.documentElement.lang && document.documentElement.lang.toLowerCase().startsWith("en");
@@ -148,8 +148,7 @@
         margin-top: 14px;
       }
 
-      .mg-cookie-actions button,
-      .mg-cookie-manage {
+      .mg-cookie-actions button {
         border: 1px solid #2a5b84;
         border-radius: 999px;
         padding: 10px 14px;
@@ -169,8 +168,7 @@
         border-color: #1f2933;
       }
 
-      .mg-cookie-reject,
-      .mg-cookie-manage {
+      .mg-cookie-reject {
         background: #ffffff;
         color: #2a5b84;
       }
@@ -220,13 +218,6 @@
         accent-color: #2a5b84;
       }
 
-      .mg-cookie-manage {
-        position: fixed;
-        left: 18px;
-        bottom: 18px;
-        z-index: 9998;
-        box-shadow: 0 10px 28px rgba(31, 41, 51, 0.12);
-      }
 
       @media (max-width: 640px) {
         .mg-cookie-banner {
@@ -255,25 +246,10 @@
     if (banner) banner.remove();
   }
 
-  function showManageButton() {
-    if (document.getElementById("mg-cookie-manage")) return;
-
-    const button = document.createElement("button");
-    button.id = "mg-cookie-manage";
-    button.className = "mg-cookie-manage";
-    button.type = "button";
-    button.textContent = "Cookie";
-    button.addEventListener("click", showBanner);
-    document.body.appendChild(button);
-  }
-
   function showBanner() {
     injectStyles();
     removeBanner();
     const consent = getConsent();
-
-    const manage = document.getElementById("mg-cookie-manage");
-    if (manage) manage.remove();
 
     const banner = document.createElement("section");
     banner.id = "mg-cookie-banner";
@@ -316,14 +292,12 @@
         denyAnalytics();
       }
       removeBanner();
-      showManageButton();
     });
 
     banner.querySelector(".mg-cookie-accept").addEventListener("click", () => {
       saveConsent(true);
       loadAnalytics();
       removeBanner();
-      showManageButton();
       window.gtag("event", "cookie_consent_update", { consent_choice: "accepted" });
     });
 
@@ -331,7 +305,6 @@
       saveConsent(false);
       denyAnalytics();
       removeBanner();
-      showManageButton();
     });
 
     document.body.appendChild(banner);
@@ -347,11 +320,14 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     injectStyles();
-    if (savedChoice) {
-      showManageButton();
-    } else {
-      showBanner();
-    }
+    document.querySelectorAll("[data-cookie-preferences]").forEach((link) => {
+      link.addEventListener("click", (event) => {
+        event.preventDefault();
+        showBanner();
+        document.querySelector("#mg-cookie-banner input:not(:disabled)")?.focus();
+      });
+    });
+    if (!savedChoice) showBanner();
   });
 })();
 

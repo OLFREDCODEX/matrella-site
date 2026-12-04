@@ -1,0 +1,37 @@
+name: Aggiorna i bandi Area 14
+
+on:
+  schedule:
+    - cron: "41 5,17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-area-14
+
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Aggiorna RSS e contenuti statici
+        run: node scripts/update-bandi.mjs
+      - name: Salva i dati e richiedi una build di GitHub Pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git add bandi.xml bandi-snapshot.json bandi.html index.html en/bandi.html en/index.html
+          if ! git diff --cached --quiet; then
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Aggiorna i bandi Area 14"
+            git push
+          fi
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

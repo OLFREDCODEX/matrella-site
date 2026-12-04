@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <script defer src="../cookie-consent.js"></script>
@@ -7,19 +7,6 @@
   <title>Thank you | Methods Guards AI</title>
   <meta name="description" content="Thank you page for Methods Guards AI supporters and complimentary code retrieval." />
   <meta name="robots" content="noindex, nofollow" />
-  <link rel="canonical" href="https://www.matrella.it/en/methods-guards-thanks.html" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Alfredo Matrella" />
-  <meta property="og:title" content="Thank you | Methods Guards AI" />
-  <meta property="og:description" content="Thank you page for Methods Guards AI supporters and complimentary code retrieval." />
-  <meta property="og:url" content="https://www.matrella.it/en/methods-guards-thanks.html" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Thank you | Methods Guards AI" />
-  <meta name="twitter:description" content="Thank you page for Methods Guards AI supporters and complimentary code retrieval." />
-
-
-
   <style>
     :root {
       --bg: #f7f5ef;
@@ -406,30 +393,48 @@
     }
   </style>
   <link rel="stylesheet" href="../mobile-fixes.css" />
+  <meta property="og:title" content="Thank you | Methods Guards AI">
+  <meta property="og:description" content="Thank you page for Methods Guards AI supporters and complimentary code retrieval.">
+  <meta property="og:url" content="https://www.matrella.it/en/methods-guards-thanks.html">
+  <meta property="og:image" content="https://www.matrella.it/images/social-card-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.matrella.it/en/methods-guards-thanks.html">
+  <link rel="alternate" hreflang="it" href="https://www.matrella.it/methods-guards-success.html">
+  <link rel="alternate" hreflang="en" href="https://www.matrella.it/en/methods-guards-thanks.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.matrella.it/methods-guards-success.html">
+  <link rel="stylesheet" href="/site-shared.css">
+  <script defer src="/site-navigation.js"></script>
 </head>
 
 <body>
   <header>
     <div class="nav">
-      <a class="logo" href="index.html">Alfredo <span>Matrella</span></a>
+      <a class="logo" href="/en/">Alfredo <span>Matrella</span></a>
 
 
       <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
         <span aria-hidden="true"></span>
       </button>
-      <nav aria-label="Main navigation">
+      <nav class="site-menu" aria-label="Main navigation">
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="mission.html">Mission</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="methods-guards.html">Methods Guards AI</a></li>
-          <li><a href="updates.html">Updates</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="/en/mission.html">About me</a></li>
+          <li><a href="/en/services.html">Consulting</a></li>
+          <li class="research-menu"><button type="button" class="research-toggle" aria-expanded="false" aria-controls="research-links">Research</button>
+            <ul id="research-links" class="research-links" hidden>
+              <li><a href="/en/publications.html">Publications</a></li>
+              <li><a href="/en/experience.html">Projects and experience</a></li>
+              <li><a href="/en/methods-guards.html">Methods Guards AI – completed project</a></li>
+            </ul>
+          </li>
+          <li><a href="/en/bandi.html">Area 14 calls</a></li>
+          <li><a href="/en/contact.html">Contact</a></li>
         </ul>
       </nav>
 
       <div class="language-switch" aria-label="Language selection">
-        <a href="../methods-guards.html">IT</a>
+        <a href="/methods-guards-success.html">IT</a>
         <span class="active">EN</span>
       </div>
     </div>
@@ -451,18 +456,21 @@
       </div>
 
       <div class="actions">
-        <a class="btn primary" href="methods-guards.html">Use Methods Guards AI</a>
-        <a class="btn" href="methods-guards.html">Back to Methods Guards AI</a>
       </div>
     </section>
   </main>
 
-  <footer>
-    &copy; <span id="year"></span> Alfredo Matrella &middot; Methods Guards AI
-  </footer>
+  <footer class="site-footer">
+  <span>© 2026 Alfredo Matrella</span>
+  <a href="https://www.linkedin.com/in/alfredomatrella/">LinkedIn</a>
+  <a href="https://scholar.google.com/citations?user=5FpAe68AAAAJ">Google Scholar</a>
+  <a href="/en/updates.html">Updates</a>
+  <a href="/en/transparency.html">Data and privacy notice</a>
+  <a href="/en/transparency.html#cookie" data-cookie-preferences>Cookie preferences</a>
+</footer>
 
   <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
+
 
     const codeResult = document.getElementById("codeResult");
     const params = new URLSearchParams(window.location.search);
@@ -560,21 +568,6 @@
 
     loadDonationCode();
   </script>
-  <script>
-    document.querySelectorAll(".nav").forEach((nav) => {
-      const toggle = nav.querySelector(".nav-toggle");
-      if (!toggle) return;
-      toggle.addEventListener("click", () => {
-        const isOpen = nav.classList.toggle("nav-open");
-        toggle.setAttribute("aria-expanded", String(isOpen));
-      });
-      nav.querySelectorAll("nav a").forEach((link) => {
-        link.addEventListener("click", () => {
-          nav.classList.remove("nav-open");
-          toggle.setAttribute("aria-expanded", "false");
-        });
-      });
-    });
-  </script>
+
 </body>
 </html>

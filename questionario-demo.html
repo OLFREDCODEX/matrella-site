@@ -7,7 +7,6 @@
   <title>Demo questionario web per ricerca e valutazione | Alfredo Matrella</title>
   <meta name="description" content="Demo di questionario web personalizzato per ricerca sociale, valutazione e user experience, con consenso informato, scale UX e output ordinato per Google Sheets, Excel e CSV UTF-8." />
   <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://www.matrella.it/questionario-demo.html" />
   <style>
     :root{--bg:#f7f5ef;--paper:#fff;--ink:#1f2933;--muted:#64748b;--accent:#355c7d;--line:#e5e0d8;--soft:#edf2f7;--bad:#b42318;--ok:#145a3b}
     *{box-sizing:border-box;margin:0;padding:0} body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6} a{text-decoration:none;color:inherit}
@@ -28,14 +27,41 @@
     @media(max-width:980px){.nav{position:relative}.nav-toggle{display:inline-flex;order:2}.language-switch{order:3}.nav nav{order:4;width:100%}nav ul{display:none}.nav.nav-open nav ul{display:flex;position:absolute;left:0;right:0;top:calc(100% + 10px);flex-direction:column;gap:0;padding:12px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 40px rgba(31,41,51,.12);z-index:50}.nav.nav-open nav li+li{border-top:1px solid var(--line)}.nav.nav-open nav a{display:block;padding:12px 10px}main{padding:42px 0}.hero,.grid-2{grid-template-columns:1fr}.hero-copy,.demo-note,.demo-body{padding:22px;border-radius:22px}.demo-header{padding:20px}.stepper{grid-template-columns:1fr}.step-pill{text-align:left}.actions{flex-direction:column-reverse}.actions button{width:100%}.presence-row{grid-template-columns:1fr}.matrix th,.matrix td{padding:10px 8px}.scale-title{display:grid}.output-preview{padding:18px}.excel-table{font-size:.84rem}}
   </style>
   <link rel="stylesheet" href="mobile-fixes.css" />
+  <meta property="og:title" content="Demo questionario web per ricerca e valutazione | Alfredo Matrella">
+  <meta property="og:description" content="Demo di questionario web personalizzato per ricerca sociale, valutazione e user experience, con consenso informato, scale UX e output ordinato per Google Sheets, Excel e CSV UTF-8.">
+  <meta property="og:url" content="https://www.matrella.it/questionario-demo.html">
+  <meta property="og:image" content="https://www.matrella.it/images/social-card-it.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.matrella.it/questionario-demo.html">
+  <link rel="alternate" hreflang="it" href="https://www.matrella.it/questionario-demo.html">
+  <link rel="alternate" hreflang="en" href="https://www.matrella.it/en/questionnaire-demo.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.matrella.it/questionario-demo.html">
+  <link rel="stylesheet" href="/site-shared.css">
+  <script defer src="/site-navigation.js"></script>
 </head>
 <body>
 <header>
   <div class="nav">
-    <a class="logo" href="index.html">Alfredo <span>Matrella</span></a>
+    <a class="logo" href="/">Alfredo <span>Matrella</span></a>
     <button class="nav-toggle" type="button" aria-label="Apri menu" aria-expanded="false"><span aria-hidden="true"></span></button>
-    <nav aria-label="Navigazione principale"><ul><li><a href="missione-ricerca.html">Mission</a></li><li><a href="servizi.html">Servizi</a></li><li><a href="methods-guards.html">Methods Guards AI</a></li><li><a href="comunicazioni.html">Comunicazioni</a></li><li><a href="contatti.html">Contatti</a></li></ul></nav>
-    <div class="language-switch"><span class="active">IT</span><a href="en/questionnaire-demo.html">EN</a></div>
+    <nav class="site-menu" aria-label="Navigazione principale">
+        <ul>
+          <li><a href="/missione-ricerca.html">Chi sono</a></li>
+          <li><a href="/servizi.html">Consulenza</a></li>
+          <li class="research-menu"><button type="button" class="research-toggle" aria-expanded="false" aria-controls="research-links">Ricerca</button>
+            <ul id="research-links" class="research-links" hidden>
+              <li><a href="/pubblicazioni.html">Pubblicazioni</a></li>
+              <li><a href="/esperienze.html">Progetti ed esperienze</a></li>
+              <li><a href="/methods-guards.html">Methods Guards AI – progetto concluso</a></li>
+            </ul>
+          </li>
+          <li><a href="/bandi.html">Bandi Area 14</a></li>
+          <li><a href="/contatti.html">Contatti</a></li>
+        </ul>
+      </nav>
+    <div class="language-switch"><span class="active">IT</span><a href="/en/questionnaire-demo.html">EN</a></div>
   </div>
 </header>
 <main>
@@ -200,7 +226,14 @@
     </form>
   </section>
 </main>
-<footer>&copy; <span id="year"></span> Alfredo Matrella</footer>
+<footer class="site-footer">
+  <span>© 2026 Alfredo Matrella</span>
+  <a href="https://www.linkedin.com/in/alfredomatrella/">LinkedIn</a>
+  <a href="https://scholar.google.com/citations?user=5FpAe68AAAAJ">Google Scholar</a>
+  <a href="/comunicazioni.html">Comunicazioni</a>
+  <a href="/trasparenza.html">Informativa dati e privacy</a>
+  <a href="/trasparenza.html#cookie" data-cookie-preferences>Preferenze cookie</a>
+</footer>
 <script>
   const SHEETS_ENDPOINT = "";
   const steps = Array.from(document.querySelectorAll(".step"));
@@ -213,7 +246,7 @@
   const stopMessage = document.getElementById("stopMessage");
   const csvBox = document.getElementById("csvBox");
   let currentStep = 0;
-  document.getElementById("year").textContent = new Date().getFullYear();
+
   function showStep(index){steps.forEach((s,i)=>s.classList.toggle("active",i===index));pills.forEach((p,i)=>p.classList.toggle("active",i===index));progressFill.style.width=`${((index+1)/steps.length)*100}%`;prevBtn.disabled=index===0;nextBtn.textContent=index===steps.length-1?"Mostra output":"Continua";document.querySelector(".demo-shell").scrollIntoView({behavior:"smooth",block:"start"});}
   function validateStep(){return Array.from(steps[currentStep].querySelectorAll("input,select,textarea")).every(f=>f.reportValidity());}
   function consentAllowsProgress(){const selected=form.querySelector('input[name="consenso"]:checked');const blocked=selected&&selected.value==="non_acconsento";if(stopMessage)stopMessage.style.display=blocked?"block":"none";return !blocked;}
@@ -224,7 +257,6 @@
   form.querySelectorAll('input[name="consenso"]').forEach(r=>r.addEventListener("change",consentAllowsProgress));
   prevBtn.addEventListener("click",()=>{currentStep=Math.max(0,currentStep-1);showStep(currentStep);});
   nextBtn.addEventListener("click",async()=>{if(!validateStep())return;if(currentStep===1&&!consentAllowsProgress())return;if(currentStep<steps.length-1){currentStep+=1;showStep(currentStep);return;}nextBtn.disabled=true;nextBtn.textContent="Preparazione output...";try{await submitDemo();nextBtn.textContent="Output creato";}catch(e){nextBtn.disabled=false;nextBtn.textContent="Riprova";successBox.style.display="block";successBox.textContent="Non e' stato possibile inviare la demo. Controlla l'endpoint Google Sheets.";}}); 
-  document.querySelectorAll(".nav").forEach(nav=>{const toggle=nav.querySelector(".nav-toggle");if(!toggle)return;toggle.addEventListener("click",()=>{const isOpen=nav.classList.toggle("nav-open");toggle.setAttribute("aria-expanded",String(isOpen));});nav.querySelectorAll("nav a").forEach(link=>link.addEventListener("click",()=>{nav.classList.remove("nav-open");toggle.setAttribute("aria-expanded","false");}));});
 </script>
 </body>
 </html>
