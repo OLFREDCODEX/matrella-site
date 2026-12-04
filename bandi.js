@@ -3,11 +3,12 @@ import { fetchCalls, prepare, types } from "./bandi-data.mjs";
 // TODO: Set the public POST endpoint for the chosen newsletter provider.
 const NEWSLETTER_ENDPOINT = "";
 
-const newsletter = document.querySelector("#bandi-newsletter");
-if (newsletter && NEWSLETTER_ENDPOINT) {
-  newsletter.action = NEWSLETTER_ENDPOINT;
+const newsletterTemplate = document.querySelector("#bandi-newsletter-template");
+if (newsletterTemplate && NEWSLETTER_ENDPOINT.trim()) {
+  const newsletter = newsletterTemplate.content.querySelector("#bandi-newsletter");
+  newsletter.action = NEWSLETTER_ENDPOINT.trim();
   newsletter.querySelector("fieldset").disabled = false;
-  document.querySelector("[data-newsletter-status]").hidden = true;
+  newsletterTemplate.replaceWith(newsletterTemplate.content);
 }
 
 const en = document.documentElement.lang === "en";

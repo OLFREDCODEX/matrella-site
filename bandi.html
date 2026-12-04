@@ -615,9 +615,6 @@ section::before {
   display: grid;
   gap: 10px;
   margin-top: 24px;
-  max-height: 420px;
-  overflow-y: auto;
-  padding-right: 8px;
 }
 
     .mur-bando {
@@ -999,6 +996,7 @@ section::before {
       <div class="mur-box">
         <h1>Bandi Area 14 GSPS</h1>
         <p>Monitoraggio automatico dei bandi MUR per contratti di ricerca, incarichi di ricerca e incarichi post-doc, con controlli circa ogni 3 giorni. Verifica requisiti e scadenze sul <a href="https://bandi.mur.gov.it/">portale ufficiale MUR</a>.</p>
+        <p><a href="/bandi.xml">Segui gli aggiornamenti via RSS</a></p>
         <div class="bandi-filters" hidden>
           <label>Tipologia <select id="bandi-type"><option value="">Tutte le tipologie</option></select></label>
           <label>Settore GSPS <select id="bandi-sector"><option value="">Tutti i settori</option></select></label>
@@ -1083,21 +1081,22 @@ section::before {
           <a href="https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-06&amp;azione=cerca">Verifica sul portale MUR &rarr;</a>
         </article>
         </div>
-        <p><a href="/bandi.xml">Segui gli aggiornamenti via RSS</a></p>
       </div>
     </section>
-    <section class="mur-box bandi-subscribe">
-      <h2>Ricevi i bandi via email</h2>
-      <p data-newsletter-status>Iscrizioni via email in preparazione.</p>
-      <form id="bandi-newsletter" method="post">
-        <fieldset disabled>
-          <label>Email <input type="email" name="email" autocomplete="email" required></label>
-          <label><input type="checkbox" name="privacy_consent" value="yes" required> Acconsento al trattamento della mia email per ricevere gli aggiornamenti.</label>
-          <button type="submit" class="btn primary">Iscrivimi</button>
-        </fieldset>
-        <p><a href="trasparenza.html">Informativa dati e privacy</a></p>
-      </form>
-    </section>
+    <!-- Newsletter is rendered only when its endpoint is configured. -->
+    <template id="bandi-newsletter-template">
+      <section class="mur-box bandi-subscribe">
+        <h2>Ricevi i bandi via email</h2>
+        <form id="bandi-newsletter" method="post">
+          <fieldset disabled>
+            <label>Email <input type="email" name="email" autocomplete="email" required></label>
+            <label><input type="checkbox" name="privacy_consent" value="yes" required> Acconsento al trattamento della mia email per ricevere gli aggiornamenti.</label>
+            <button type="submit" class="btn primary">Iscrivimi</button>
+          </fieldset>
+          <p><a href="trasparenza.html">Informativa dati e privacy</a></p>
+        </form>
+      </section>
+    </template>
 
   </main>
 

@@ -5,7 +5,7 @@
 <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Updates | Alfredo Matrella</title>
-  <meta name="description" content="News, updates, articles and conversations by Alfredo Matrella on social research methodology, evaluation, digital technologies and Methods Guards AI." />
+  <meta name="description" content="News from Alfredo Matrella on research, publications, events and scientific projects." />
   <meta name="robots" content="index, follow" />
   <style>
     :root {
@@ -392,7 +392,7 @@
   </style>
   <link rel="stylesheet" href="../mobile-fixes.css" />
   <meta property="og:title" content="Updates | Alfredo Matrella">
-  <meta property="og:description" content="News, updates, articles and conversations by Alfredo Matrella on social research methodology, evaluation, digital technologies and Methods Guards AI.">
+  <meta property="og:description" content="News from Alfredo Matrella on research, publications, events and scientific projects.">
   <meta property="og:url" content="https://www.matrella.it/en/updates.html">
   <meta property="og:image" content="https://www.matrella.it/images/social-card-en.jpg">
   <meta property="og:image:width" content="1200">
@@ -441,27 +441,16 @@
   <main>
     <section class="hero">
       <div class="eyebrow">Updates</div>
-      <h1>News, articles and conversations.</h1>
-      <p class="lead">
-        Editorial space for updates, methodological reflections, outreach content and conversations
-        on social research, evaluation, digital technologies and artificial intelligence.
-      </p>
+      <h1>News.</h1>
+      <p class="lead">News from Alfredo Matrella on research, publications, events and scientific projects.</p>
     </section>
-
-    <section class="section-title">
-      <h2>Latest updates</h2>
-      <p>Recent notes on scientific activities, projects, publications, events and initiatives.</p>
-    </section>
-
-    <div id="latestNewsStatus" class="news-status">Loading updates...</div>
-    <section id="latestNewsGrid" class="communication-grid"></section>
 
     <section id="news" class="section-title">
       <h2>News</h2>
       <p>Short updates on activities, events, tools, collaborations and initiatives.</p>
     </section>
 
-    <div id="allNewsStatus" class="news-status">Loading news...</div>
+    <div id="allNewsStatus" class="news-status">News published on this site.</div>
     <section id="allNewsGrid" class="communication-grid"></section>
 
     <!--
@@ -554,34 +543,29 @@
           <a href="${safeUrl}" ${hasExternalUrl ? 'target="_blank" rel="noopener noreferrer"' : ""}>
             Read more &rarr;
           </a>
+          ${item.id === "e24c591f-0313-461c-97a8-8eca4f160f4a" ? '<p class="news-preview"><a href="methods-guards.html">Update: the Methods Guards AI project has ended.</a></p>' : ""}
         </article>
       `;
     }
 
     async function loadNews() {
-      const latestNewsStatus = document.getElementById("latestNewsStatus");
-      const latestNewsGrid = document.getElementById("latestNewsGrid");
       const allNewsStatus = document.getElementById("allNewsStatus");
       const allNewsGrid = document.getElementById("allNewsGrid");
 
       try {
         const response = await fetch("https://methods-guards-backend.vercel.app/api/news");
+        if (!response.ok) throw new Error("News HTTP " + response.status);
         const data = await response.json();
         const items = Array.isArray(data.items) ? data.items : [];
 
         if (!items.length) {
-          latestNewsStatus.textContent = "No updates published yet.";
           allNewsStatus.textContent = "No news published yet.";
           return;
         }
 
-        latestNewsStatus.textContent = "Latest published updates: " + items.slice(0, 3).length + ".";
-        latestNewsGrid.innerHTML = items.slice(0, 3).map(createNewsCard).join("");
-
         allNewsStatus.textContent = "Published news: " + items.length + ".";
         allNewsGrid.innerHTML = items.map(createNewsCard).join("");
       } catch (error) {
-        latestNewsStatus.textContent = "Updates could not be loaded.";
         allNewsStatus.textContent = "News could not be loaded.";
       }
     }

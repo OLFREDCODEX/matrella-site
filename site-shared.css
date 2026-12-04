@@ -22,8 +22,7 @@
 }
 
 .site-menu .research-menu .research-links[hidden],
-.bandi-filters[hidden],
-[data-newsletter-status][hidden] {
+.bandi-filters[hidden] {
   display: none;
 }
 
