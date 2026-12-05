@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Chi sono | Alfredo Matrella</title>
-  <meta name="description" content="Missione scientifica, interessi di ricerca e prospettiva metodologica di Alfredo Matrella sulle trasformazioni della ricerca sociale contemporanea." />
+  <meta name="description" content="Alfredo Matrella, metodologo della ricerca sociale: percorso, temi di ricerca e il valore dei dottori di ricerca in scienze sociali per imprese e professioni." />
   <meta name="robots" content="index, follow" />
   <style>
     :root {
@@ -921,11 +921,28 @@ main > .methods-guards-box {
         flex-direction: column;
       }
     }
+    .narrative-body h2.eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.13em;
+      line-height: inherit;
+      margin-bottom: 12px;
+    }
+    .beyond-academia { margin-top: 72px; }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      margin-block: 24px;
+    }
+    .beyond-academia .btn { margin-top: 18px; }
+    @media (max-width: 900px) {
+      .skills-grid { grid-template-columns: minmax(0, 1fr); }
+    }
     /* End mission content refresh */
   </style>
   <link rel="stylesheet" href="mobile-fixes.css" />
   <meta property="og:title" content="Chi sono | Alfredo Matrella">
-  <meta property="og:description" content="Missione scientifica, interessi di ricerca e prospettiva metodologica di Alfredo Matrella sulle trasformazioni della ricerca sociale contemporanea.">
+  <meta property="og:description" content="Alfredo Matrella, metodologo della ricerca sociale: percorso, temi di ricerca e il valore dei dottori di ricerca in scienze sociali per imprese e professioni.">
   <meta property="og:url" content="https://www.matrella.it/missione-ricerca.html">
   <meta property="og:image" content="https://www.matrella.it/images/social-card-it.jpg">
   <meta property="og:image:width" content="1200">
@@ -974,57 +991,72 @@ main > .methods-guards-box {
 
 <main>
     <section class="hero">
-      <p class="eyebrow">Chi sono</p>
-      <h1>Un metodologo di frontiera.</h1>
-      <p class="hero-lead">Esploro il confine tra ciò che la ricerca sociale sa già fare e ciò che non ha ancora provato, o non ha provato abbastanza. Testare nuovi strumenti, nuove combinazioni e nuovi approcci non è un interesse secondario: è parte della ricerca stessa.</p>
+      <p class="eyebrow">CHI SONO</p>
+      <h1>Metodologo della ricerca sociale.</h1>
+      <p class="hero-lead">Mi occupo di metodologia della ricerca sociale: come si progetta una ricerca, come si costruiscono gli strumenti, come si leggono i dati e fin dove possono arrivare le conclusioni.</p>
       <div class="hero-divider"></div>
     </section>
 
-    <section class="narrative" aria-labelledby="mission-h2">
-      <div class="narrative-body">
-        <p class="eyebrow">Missione</p>
-        <h2 id="mission-h2">Metodologia come spazio critico.</h2>
-        <p>Sono arrivato alla metodologia quasi per caso. Mi ero iscritto a scienze della comunicazione con l'idea di diventare direttore artistico radiofonico. Poi ho incontrato la metodologia della ricerca sociale attraverso le lezioni di <em>M.C. Pitrone</em>, e qualcosa è cambiato.</p>
-        <p>Di solito accade così: non puoi scoprire davvero la metodologia prima di incontrarla. Non si studia alle scuole superiori e, quando arriva all'università, si hanno già altri piani. Molti vogliono solo superare l'esame e andare avanti: la materia è insolita, impegnativa, diversa da quasi tutto il resto del percorso. Solo alcuni restano agganciati. Io sono stato uno di questi.</p>
-        <p>Ciò che mi ha agganciato è questo: la metodologia non è un insieme di procedure da applicare. È lo spazio in cui si decide cosa può essere osservato, come può essere classificato e che cosa conterà come evidenza. Ogni scelta metodologica produce conseguenze teoriche, empiriche ed etiche, conseguenze che raramente entrano nei risultati pubblicati, ma li plasmano interamente.</p>
-        <p>La frontiera su cui lavoro oggi passa in larga parte dagli ambienti digitali. Nuovi strumenti e sistemi di intelligenza artificiale cambiano non solo il modo in cui raccogliamo dati, ma anche quali domande diventano formulabili e che cosa resta fuori portata. Per questo studio come le tecnologie trasformano la pratica empirica: non come una forza esterna alla ricerca, ma come qualcosa che vi è intrecciato dall'interno.</p>
-        <p>Per la stessa ragione mi interessa la qualità della vita dei ricercatori. Le persone che producono conoscenza non sono intercambiabili. Pressioni istituzionali, contratti precari e condizioni quotidiane influenzano che cosa viene studiato e come. In Italia, in particolare, lo scarto tra le condizioni di lavoro dei ricercatori e quelle di altri paesi è documentato, ma ancora poco osservato come variabile metodologica a pieno titolo.</p>
-        <p>Le tre cose che studio - innovazione metodologica, tecnologie digitali e vita dei ricercatori - sono collegate dalla stessa domanda: quali sono le condizioni concrete in cui produciamo conoscenza, e che cosa ci costano?</p>
-        <p>Costruire comunità scientifiche in cui queste domande possano essere poste con onestà, non solo attraverso competizione e specializzazione ma anche tramite scambio reale, è per me la conseguenza pratica del prendere sul serio la metodologia.</p>
-      </div>
-
-      <aside class="narrative-aside" aria-label="Interessi principali">
-        <div class="insight-card highlight-card">
-          <div class="card-kicker">Interessi principali</div>
+    <div class="narrative">
+      <section class="narrative-body" aria-labelledby="path-heading">
+        <h2 class="eyebrow" id="path-heading">IL PERCORSO</h2>
+        <p>Mi ero iscritto a Scienze della comunicazione pensando alla radio. Le lezioni di metodologia della ricerca sociale di M.C. Pitrone mi hanno fatto cambiare strada: ho scoperto che il metodo non è un insieme di procedure, ma il punto in cui si decide che cosa osservare e che cosa considerare un'evidenza. Da lì sono venuti il dottorato, i progetti di ricerca e l'insegnamento universitario.</p>
+      </section>
+      <section class="narrative-aside" aria-labelledby="interests-heading">
+        <h2 class="eyebrow" id="interests-heading">DI COSA MI OCCUPO</h2>
+        <article class="insight-card highlight-card">
           <h3>Innovazione metodologica</h3>
-          <p>Gli strumenti non arrivano già pronti per le domande che vogliamo porre. Lavoro su nuovi strumenti, combinazioni di tecniche e disegni ibridi, con attenzione costante a ciò che viene misurato, a ciò che si perde e a ciò che i dati possono davvero sostenere.</p>
-        </div>
-        <div class="insight-card">
-          <h3>Qualità della vita dei ricercatori</h3>
-          <p>Le persone che producono conoscenza non sono variabili di sfondo. Condizioni di lavoro, traiettorie di carriera, precarietà e benessere organizzativo plasmano quale ricerca viene fatta e in che modo. È un interesse scientifico e, in parte, personale.</p>
-        </div>
-        <div class="insight-card">
-          <h3>Usi e impatti delle tecnologie digitali</h3>
-          <p>La frontiera contemporanea passa dagli ambienti digitali. IA, piattaforme e sistemi informativi non offrono solo nuovi strumenti: ridefiniscono quali domande possiamo porre, a quale costo e da parte di chi.</p>
-        </div>
-      </aside>
+          <p>Sperimento strumenti e combinazioni di tecniche, come gli audio-diari nella survey research, con attenzione a ciò che i dati possono davvero sostenere.</p>
+        </article>
+        <article class="insight-card">
+          <h3>Tecnologie digitali e IA nella ricerca</h3>
+          <p>Studio come piattaforme e intelligenza artificiale cambiano il modo di raccogliere e analizzare i dati, e quali cautele richiedono.</p>
+        </article>
+        <article class="insight-card">
+          <h3>Qualità della vita nel lavoro accademico</h3>
+          <p>Analizzo condizioni di lavoro, carriere e benessere di chi lavora nell'università e nella ricerca.</p>
+        </article>
+      </section>
+    </div>
+
+    <section class="beyond-academia" aria-labelledby="beyond-heading">
+      <div class="narrative-body">
+        <p class="eyebrow">OLTRE L'UNIVERSITÀ</p>
+        <h2 id="beyond-heading">Ricerca sociale anche fuori dall'università.</h2>
+        <p>Credo che le competenze di chi fa ricerca sociale siano utili ben oltre l'accademia. Per questo vorrei contribuire ad avvicinare i dottori di ricerca in scienze sociali al mondo delle imprese e delle professioni.</p>
+        <p>Cosa può portare un dottore di ricerca con una solida formazione metodologica:</p>
+      </div>
+      <div class="skills-grid">
+        <article class="insight-card">
+          <h3>Dai concetti ai dati</h3>
+          <p>Sa tradurre domande e concetti in indicatori e strumenti di rilevazione, e riflettere criticamente su che cosa si sta misurando davvero.</p>
+        </article>
+        <article class="insight-card">
+          <h3>Più strumenti a disposizione</h3>
+          <p>Porta approcci di analisi, di rilevazione e concettuali che arricchiscono quelli già in uso. Le tecniche specifiche di un'organizzazione si imparano in fretta, oggi anche con l'aiuto dell'IA.</p>
+        </article>
+        <article class="insight-card">
+          <h3>Aggiornamento continuo</h3>
+          <p>La formazione dottorale richiede di conoscere lo stato dell'arte del proprio campo.</p>
+        </article>
+        <article class="insight-card">
+          <h3>Interpretare, non solo analizzare</h3>
+          <p>L'analisi dei dati e la loro interpretazione sono il cuore del lavoro di ricerca.</p>
+        </article>
+        <article class="insight-card">
+          <h3>Visione d'insieme</h3>
+          <p>Valuta pro e criticità, colloca il problema specifico nel contesto più ampio e fa dialogare teoria e risultati.</p>
+        </article>
+        <article class="insight-card">
+          <h3>Autonomia e lavoro in team</h3>
+          <p>È abituato a lavorare da solo e in gruppi interdisciplinari, e conosce le pratiche amministrative di progetti e bandi.</p>
+        </article>
+      </div>
+      <div class="narrative-body">
+        <p>Se lavori in un'azienda o sei un professionista e vuoi capire come la ricerca sociale potrebbe esserti utile, scrivimi.</p>
+      </div>
+      <a class="btn" href="contatti.html">Scrivimi</a>
     </section>
-
-    <!--
-<div class="homo" aria-labelledby="homo-h2">
-      <div>
-        <p class="eyebrow">Iniziativa</p>
-        <h2 id="homo-h2">Homo Methodologicus</h2>
-        <p><strong>Homo Methodologicus</strong> è il nome provvisorio di uno spazio che vorrei costruire attorno a queste domande: metodologia, innovazione, dati e condizioni della ricerca. Non un manifesto chiuso, ma un laboratorio per rendere più visibili le scelte attraverso cui produciamo conoscenza.</p>
-        <p>L'idea è creare un luogo di confronto metodologico capace di tenere insieme ricerca empirica, strumenti digitali, valutazione critica e responsabilità scientifica.</p>
-        <span class="btn btn-outline" aria-disabled="true">Work in progress</span>
-      </div>
-      <div class="homo-card">
-        <strong>Perché questo nome?</strong>
-        <p>Per indicare una postura: osservare la ricerca non solo attraverso i risultati che produce, ma anche attraverso le condizioni, gli strumenti e le decisioni che rendono quei risultati possibili.</p>
-      </div>
-    </div>-->
-
 
     <section class="cta-box" aria-labelledby="cta-h2">
       <p class="eyebrow">Dal problema di ricerca all'evidenza utilizzabile</p>
