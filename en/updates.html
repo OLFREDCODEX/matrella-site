@@ -442,38 +442,18 @@
   <main>
     <section class="hero">
       <div class="eyebrow">Updates</div>
-      <h1>News.</h1>
+      <h1>Updates.</h1>
       <p class="lead">News from Alfredo Matrella on research, publications, events and scientific projects.</p>
     </section>
 
     <section id="news" class="section-title">
-      <h2>News</h2>
+      <h2>Latest news</h2>
       <p>Short updates on activities, events, tools, collaborations and initiatives.</p>
     </section>
 
-    <div id="allNewsStatus" class="news-status">News published on this site.</div>
+    <div id="allNewsStatus" class="news-status"></div>
     <section id="allNewsGrid" class="communication-grid"></section>
 
-    <!--
-<section id="articles" class="section-title">
-      <h2>Articles and reflections</h2>
-      <p>Short texts and reflections on social research methodology, AI and data quality.</p>
-    </section>
-
-    <section class="empty-box">
-      <h3>Articles in preparation</h3>
-      <p>This section will host methodological reflections and outreach articles, either directly on the website or through external platforms.</p>
-    </section>
-
-    <section id="podcast" class="section-title">
-      <h2>Podcasts and conversations</h2>
-      <p>A space for conversations with researchers, methodologists, evaluators and scholars interested in the relationship between method, society and innovation.</p>
-    </section>
-
-    <section class="empty-box">
-      <h3>Podcast section in progress</h3>
-      <p>This area may collect episodes, interviews and conversations published on external platforms, with links and short descriptions.</p>
-    </section>-->
 
 
     <section class="contact-box">
@@ -488,7 +468,7 @@
   <a href="https://www.linkedin.com/in/alfredomatrella/">LinkedIn</a>
   <a href="https://scholar.google.com/citations?user=5FpAe68AAAAJ">Google Scholar</a>
   <a href="/en/updates.html" aria-current="page">Updates</a>
-  <a href="/en/transparency.html">Data and privacy notice</a>
+  <a href="/en/transparency.html">Privacy and cookie notice</a>
   <a href="/en/transparency.html#cookie" data-cookie-preferences>Cookie preferences</a>
 </footer>
 
@@ -513,7 +493,19 @@
       }
     }
 
+    const englishNews = {
+      "e24c591f-0313-461c-97a8-8eca4f160f4a": {
+        title: "Methods Guards AI is now on YouTube",
+        subtitle: "The project launched a YouTube channel to share updates on Methods Guards AI.",
+      },
+      "6bda41bf-ebbc-4496-b9ea-4a79ca372dd0": {
+        title: "The sixth ILIS International Conference is just days away",
+        subtitle: "Researchers will meet in Naples to discuss epistemological change, generative AI, digital methods and the future of social research.",
+      },
+    };
+
     function createNewsCard(item) {
+      item = { ...item, ...englishNews[item.id] };
       const url = item.external_url || "updates.html";
       const safeUrl = escapeHtml(url);
       const hasExternalUrl = Boolean(item.external_url);
@@ -564,7 +556,6 @@
           return;
         }
 
-        allNewsStatus.textContent = "Published news: " + items.length + ".";
         allNewsGrid.innerHTML = items.map(createNewsCard).join("");
       } catch (error) {
         allNewsStatus.textContent = "News could not be loaded.";

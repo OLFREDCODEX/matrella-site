@@ -77,7 +77,7 @@
       <ul>
         <li>Pagina iniziale con finalit&agrave; e contesto.</li>
         <li>Consenso informato prima della compilazione.</li>
-        <li>Scale Likert, Cantril, frequenza, doppio ancoraggio e differenziale semantico.</li>
+        <li>Scale Likert, valutazione a 7 punti, frequenza, frequenza settimanale e differenziale semantico.</li>
         <li>Domande semplici con design orientato alla compilazione.</li>
         <li>Anteprima di output ordinato in formato Excel e CSV UTF-8.</li>
       </ul>
@@ -120,7 +120,7 @@
             <label class="choice-card"><input type="radio" name="consenso" value="acconsento" required><span><strong>Acconsento</strong>Ho letto l'informativa e desidero proseguire.</span></label>
             <label class="choice-card"><input type="radio" name="consenso" value="non_acconsento" required><span><strong>Non acconsento</strong>Non desidero proseguire con la compilazione.</span></label>
           </div>
-          <div class="stop-message" id="stopMessage">Hai selezionato "Non acconsento". In un questionario reale la compilazione si fermerebbe qui.</div>
+          <div class="stop-message" id="stopMessage">Ha selezionato «Non acconsento». In un questionario reale la compilazione si fermerebbe qui.</div>
         </div>
       </section>
 
@@ -131,26 +131,26 @@
           <article class="card">
             <div class="scale-title"><h3>Domanda test 1 (Likert)</h3><small>Griglia a scelta multipla</small></div>
             <div class="matrix-scroll"><table class="matrix">
-              <thead><tr><th>Righe</th><th>Completamente in disaccordo</th><th>Piuttosto in disaccordo</th><th>N&eacute; d'accordo, n&eacute; in disaccordo</th><th>Piuttosto d'accordo</th><th>Completamente d'accordo</th><th>Non posso rispondere</th></tr></thead>
+              <thead><tr><th>Righe</th><th>Completamente in disaccordo</th><th>Piuttosto in disaccordo</th><th>Né d'accordo né in disaccordo</th><th>Piuttosto d'accordo</th><th>Completamente d'accordo</th><th>Non posso rispondere</th></tr></thead>
               <tbody>
-                <tr><td>Item 1</td><td><input type="radio" name="likert_1" value="1"></td><td><input type="radio" name="likert_1" value="2"></td><td><input type="radio" name="likert_1" value="3"></td><td><input type="radio" name="likert_1" value="4"></td><td><input type="radio" name="likert_1" value="5"></td><td><input type="radio" name="likert_1" value="non_risponde"></td></tr>
-                <tr><td>Item 2</td><td><input type="radio" name="likert_2" value="1"></td><td><input type="radio" name="likert_2" value="2"></td><td><input type="radio" name="likert_2" value="3"></td><td><input type="radio" name="likert_2" value="4"></td><td><input type="radio" name="likert_2" value="5"></td><td><input type="radio" name="likert_2" value="non_risponde"></td></tr>
-                <tr><td>Item 3</td><td><input type="radio" name="likert_3" value="1"></td><td><input type="radio" name="likert_3" value="2"></td><td><input type="radio" name="likert_3" value="3"></td><td><input type="radio" name="likert_3" value="4"></td><td><input type="radio" name="likert_3" value="5"></td><td><input type="radio" name="likert_3" value="non_risponde"></td></tr>
-                <tr><td>Item 4</td><td><input type="radio" name="likert_4" value="1"></td><td><input type="radio" name="likert_4" value="2"></td><td><input type="radio" name="likert_4" value="3"></td><td><input type="radio" name="likert_4" value="4"></td><td><input type="radio" name="likert_4" value="5"></td><td><input type="radio" name="likert_4" value="non_risponde"></td></tr>
-                <tr><td>Item 5</td><td><input type="radio" name="likert_5" value="1"></td><td><input type="radio" name="likert_5" value="2"></td><td><input type="radio" name="likert_5" value="3"></td><td><input type="radio" name="likert_5" value="4"></td><td><input type="radio" name="likert_5" value="5"></td><td><input type="radio" name="likert_5" value="non_risponde"></td></tr>
+                <tr><td>Voce 1</td><td><input type="radio" name="likert_1" value="1"></td><td><input type="radio" name="likert_1" value="2"></td><td><input type="radio" name="likert_1" value="3"></td><td><input type="radio" name="likert_1" value="4"></td><td><input type="radio" name="likert_1" value="5"></td><td><input type="radio" name="likert_1" value="non_risponde"></td></tr>
+                <tr><td>Voce 2</td><td><input type="radio" name="likert_2" value="1"></td><td><input type="radio" name="likert_2" value="2"></td><td><input type="radio" name="likert_2" value="3"></td><td><input type="radio" name="likert_2" value="4"></td><td><input type="radio" name="likert_2" value="5"></td><td><input type="radio" name="likert_2" value="non_risponde"></td></tr>
+                <tr><td>Voce 3</td><td><input type="radio" name="likert_3" value="1"></td><td><input type="radio" name="likert_3" value="2"></td><td><input type="radio" name="likert_3" value="3"></td><td><input type="radio" name="likert_3" value="4"></td><td><input type="radio" name="likert_3" value="5"></td><td><input type="radio" name="likert_3" value="non_risponde"></td></tr>
+                <tr><td>Voce 4</td><td><input type="radio" name="likert_4" value="1"></td><td><input type="radio" name="likert_4" value="2"></td><td><input type="radio" name="likert_4" value="3"></td><td><input type="radio" name="likert_4" value="4"></td><td><input type="radio" name="likert_4" value="5"></td><td><input type="radio" name="likert_4" value="non_risponde"></td></tr>
+                <tr><td>Voce 5</td><td><input type="radio" name="likert_5" value="1"></td><td><input type="radio" name="likert_5" value="2"></td><td><input type="radio" name="likert_5" value="3"></td><td><input type="radio" name="likert_5" value="4"></td><td><input type="radio" name="likert_5" value="5"></td><td><input type="radio" name="likert_5" value="non_risponde"></td></tr>
               </tbody>
             </table></div>
           </article>
 
           <article class="card">
-            <div class="scale-title"><h3>Domanda test 2 (Cantril)</h3><small>Valori 1-7</small></div>
+            <div class="scale-title"><h3>Domanda test 2 (Scala di valutazione a 7 punti)</h3><small>1 = per niente · 7 = del tutto</small></div>
             <div class="matrix-scroll"><table class="matrix">
               <thead><tr><th>Righe</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>Non posso rispondere</th></tr></thead>
               <tbody>
-                <tr><td>Item 1</td><td><input type="radio" name="cantril_1" value="1"></td><td><input type="radio" name="cantril_1" value="2"></td><td><input type="radio" name="cantril_1" value="3"></td><td><input type="radio" name="cantril_1" value="4"></td><td><input type="radio" name="cantril_1" value="5"></td><td><input type="radio" name="cantril_1" value="6"></td><td><input type="radio" name="cantril_1" value="7"></td><td><input type="radio" name="cantril_1" value="non_risponde"></td></tr>
-                <tr><td>Item 2</td><td><input type="radio" name="cantril_2" value="1"></td><td><input type="radio" name="cantril_2" value="2"></td><td><input type="radio" name="cantril_2" value="3"></td><td><input type="radio" name="cantril_2" value="4"></td><td><input type="radio" name="cantril_2" value="5"></td><td><input type="radio" name="cantril_2" value="6"></td><td><input type="radio" name="cantril_2" value="7"></td><td><input type="radio" name="cantril_2" value="non_risponde"></td></tr>
-                <tr><td>Item 3</td><td><input type="radio" name="cantril_3" value="1"></td><td><input type="radio" name="cantril_3" value="2"></td><td><input type="radio" name="cantril_3" value="3"></td><td><input type="radio" name="cantril_3" value="4"></td><td><input type="radio" name="cantril_3" value="5"></td><td><input type="radio" name="cantril_3" value="6"></td><td><input type="radio" name="cantril_3" value="7"></td><td><input type="radio" name="cantril_3" value="non_risponde"></td></tr>
-                <tr><td>Item 4</td><td><input type="radio" name="cantril_4" value="1"></td><td><input type="radio" name="cantril_4" value="2"></td><td><input type="radio" name="cantril_4" value="3"></td><td><input type="radio" name="cantril_4" value="4"></td><td><input type="radio" name="cantril_4" value="5"></td><td><input type="radio" name="cantril_4" value="6"></td><td><input type="radio" name="cantril_4" value="7"></td><td><input type="radio" name="cantril_4" value="non_risponde"></td></tr>
+                <tr><td>Voce 1</td><td><input type="radio" name="rating_7_1" value="1"></td><td><input type="radio" name="rating_7_1" value="2"></td><td><input type="radio" name="rating_7_1" value="3"></td><td><input type="radio" name="rating_7_1" value="4"></td><td><input type="radio" name="rating_7_1" value="5"></td><td><input type="radio" name="rating_7_1" value="6"></td><td><input type="radio" name="rating_7_1" value="7"></td><td><input type="radio" name="rating_7_1" value="non_risponde"></td></tr>
+                <tr><td>Voce 2</td><td><input type="radio" name="rating_7_2" value="1"></td><td><input type="radio" name="rating_7_2" value="2"></td><td><input type="radio" name="rating_7_2" value="3"></td><td><input type="radio" name="rating_7_2" value="4"></td><td><input type="radio" name="rating_7_2" value="5"></td><td><input type="radio" name="rating_7_2" value="6"></td><td><input type="radio" name="rating_7_2" value="7"></td><td><input type="radio" name="rating_7_2" value="non_risponde"></td></tr>
+                <tr><td>Voce 3</td><td><input type="radio" name="rating_7_3" value="1"></td><td><input type="radio" name="rating_7_3" value="2"></td><td><input type="radio" name="rating_7_3" value="3"></td><td><input type="radio" name="rating_7_3" value="4"></td><td><input type="radio" name="rating_7_3" value="5"></td><td><input type="radio" name="rating_7_3" value="6"></td><td><input type="radio" name="rating_7_3" value="7"></td><td><input type="radio" name="rating_7_3" value="non_risponde"></td></tr>
+                <tr><td>Voce 4</td><td><input type="radio" name="rating_7_4" value="1"></td><td><input type="radio" name="rating_7_4" value="2"></td><td><input type="radio" name="rating_7_4" value="3"></td><td><input type="radio" name="rating_7_4" value="4"></td><td><input type="radio" name="rating_7_4" value="5"></td><td><input type="radio" name="rating_7_4" value="6"></td><td><input type="radio" name="rating_7_4" value="7"></td><td><input type="radio" name="rating_7_4" value="non_risponde"></td></tr>
               </tbody>
             </table></div>
           </article>
@@ -161,20 +161,22 @@
             <div class="button-options">
               <label class="choice-card"><input type="radio" name="frequenza" value="molto_spesso"><span>Molto spesso</span></label>
               <label class="choice-card"><input type="radio" name="frequenza" value="spesso"><span>Spesso</span></label>
+
+              <label class="choice-card"><input type="radio" name="frequenza" value="qualche_volta"><span>Qualche volta</span></label>
               <label class="choice-card"><input type="radio" name="frequenza" value="raramente"><span>Raramente</span></label>
               <label class="choice-card"><input type="radio" name="frequenza" value="mai"><span>Mai</span></label>
             </div>
           </article>
 
           <article class="card">
-            <div class="scale-title"><h3>Domanda test 4 (Scala di frequenza con doppio ancoraggio)</h3><small>Griglia a scelta multipla</small></div>
+            <div class="scale-title"><h3>Domanda test 4 (Frequenza settimanale)</h3><small>Griglia a scelta multipla</small></div>
             <div class="matrix-scroll"><table class="matrix">
-              <thead><tr><th>Righe</th><th>Molto spesso (pi&ugrave; di tre volte a settimana)</th><th>Spesso (tre volte a settimana)</th><th>Qualche volta (2 volte a settimana)</th><th>Raramente (1 volta a settimana)</th><th>Mai</th></tr></thead>
+              <thead><tr><th>Righe</th><th>Più di tre volte a settimana</th><th>Due o tre volte a settimana</th><th>Una volta a settimana</th><th>Meno di una volta a settimana</th><th>Mai</th></tr></thead>
               <tbody>
-                <tr><td>Item 1</td><td><input type="radio" name="freq_doppia_1" value="5"></td><td><input type="radio" name="freq_doppia_1" value="4"></td><td><input type="radio" name="freq_doppia_1" value="3"></td><td><input type="radio" name="freq_doppia_1" value="2"></td><td><input type="radio" name="freq_doppia_1" value="1"></td></tr>
-                <tr><td>Item 2</td><td><input type="radio" name="freq_doppia_2" value="5"></td><td><input type="radio" name="freq_doppia_2" value="4"></td><td><input type="radio" name="freq_doppia_2" value="3"></td><td><input type="radio" name="freq_doppia_2" value="2"></td><td><input type="radio" name="freq_doppia_2" value="1"></td></tr>
-                <tr><td>Item 3</td><td><input type="radio" name="freq_doppia_3" value="5"></td><td><input type="radio" name="freq_doppia_3" value="4"></td><td><input type="radio" name="freq_doppia_3" value="3"></td><td><input type="radio" name="freq_doppia_3" value="2"></td><td><input type="radio" name="freq_doppia_3" value="1"></td></tr>
-                <tr><td>Item 4</td><td><input type="radio" name="freq_doppia_4" value="5"></td><td><input type="radio" name="freq_doppia_4" value="4"></td><td><input type="radio" name="freq_doppia_4" value="3"></td><td><input type="radio" name="freq_doppia_4" value="2"></td><td><input type="radio" name="freq_doppia_4" value="1"></td></tr>
+                <tr><td>Voce 1</td><td><input type="radio" name="freq_doppia_1" value="5"></td><td><input type="radio" name="freq_doppia_1" value="4"></td><td><input type="radio" name="freq_doppia_1" value="3"></td><td><input type="radio" name="freq_doppia_1" value="2"></td><td><input type="radio" name="freq_doppia_1" value="1"></td></tr>
+                <tr><td>Voce 2</td><td><input type="radio" name="freq_doppia_2" value="5"></td><td><input type="radio" name="freq_doppia_2" value="4"></td><td><input type="radio" name="freq_doppia_2" value="3"></td><td><input type="radio" name="freq_doppia_2" value="2"></td><td><input type="radio" name="freq_doppia_2" value="1"></td></tr>
+                <tr><td>Voce 3</td><td><input type="radio" name="freq_doppia_3" value="5"></td><td><input type="radio" name="freq_doppia_3" value="4"></td><td><input type="radio" name="freq_doppia_3" value="3"></td><td><input type="radio" name="freq_doppia_3" value="2"></td><td><input type="radio" name="freq_doppia_3" value="1"></td></tr>
+                <tr><td>Voce 4</td><td><input type="radio" name="freq_doppia_4" value="5"></td><td><input type="radio" name="freq_doppia_4" value="4"></td><td><input type="radio" name="freq_doppia_4" value="3"></td><td><input type="radio" name="freq_doppia_4" value="2"></td><td><input type="radio" name="freq_doppia_4" value="1"></td></tr>
               </tbody>
             </table></div>
           </article>
@@ -213,12 +215,12 @@
           <h3>Anteprima Excel</h3>
           <div class="excel-wrap">
             <table class="excel-table" aria-label="Anteprima tabella Excel">
-              <thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th></tr><tr><th class="row-head">1</th><th>timestamp</th><th>consenso</th><th>likert_item_1</th><th>cantril_item_1</th><th>frequenza</th><th>semantico_1_7</th><th>commento</th></tr></thead>
-              <tbody><tr><td class="row-head">2</td><td id="cellTimestamp">2026-05-26 20:19</td><td id="cellConsenso">acconsento</td><td id="cellLikert">4</td><td id="cellCantril">6</td><td id="cellFreq">spesso</td><td id="cellSem">5</td><td id="cellCommento">Esempio di risposta aperta</td></tr></tbody>
+              <thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th></tr><tr><th class="row-head">1</th><th>timestamp</th><th>consenso</th><th>likert_item_1</th><th>rating_7_item_1</th><th>frequenza</th><th>semantico_1_7</th><th>commento</th></tr></thead>
+              <tbody><tr><td class="row-head">2</td><td id="cellTimestamp">2026-05-26 20:19</td><td id="cellConsenso">acconsento</td><td id="cellLikert">4</td><td id="cellRating">6</td><td id="cellFreq">spesso</td><td id="cellSem">5</td><td id="cellCommento">Esempio di risposta aperta</td></tr></tbody>
             </table>
           </div>
           <h3 style="margin-top:18px">Anteprima CSV UTF-8</h3>
-          <pre class="csv-box" id="csvBox">timestamp;consenso;likert_item_1;cantril_item_1;frequenza;semantico_1_7;commento
+          <pre class="csv-box" id="csvBox">timestamp;consenso;likert_item_1;rating_7_item_1;frequenza;semantico_1_7;commento
 "2026-05-26 20:19";"acconsento";"4";"6";"spesso";"5";"Esempio di risposta aperta"</pre>
         </div>
       </section>
@@ -232,7 +234,7 @@
   <a href="https://www.linkedin.com/in/alfredomatrella/">LinkedIn</a>
   <a href="https://scholar.google.com/citations?user=5FpAe68AAAAJ">Google Scholar</a>
   <a href="/comunicazioni.html">Comunicazioni</a>
-  <a href="/trasparenza.html">Informativa dati e privacy</a>
+  <a href="/trasparenza.html">Informativa privacy e cookie</a>
   <a href="/trasparenza.html#cookie" data-cookie-preferences>Preferenze cookie</a>
 </footer>
 <script>
@@ -253,7 +255,7 @@
   function consentAllowsProgress(){const selected=form.querySelector('input[name="consenso"]:checked');const blocked=selected&&selected.value==="non_acconsento";if(stopMessage)stopMessage.style.display=blocked?"block":"none";return !blocked;}
   function collectPayload(){const data=new FormData(form);const payload={timestamp:new Date().toISOString(),pagina:window.location.href};data.forEach((value,key)=>{payload[key]=payload[key]?(Array.isArray(payload[key])?[...payload[key],value]:[payload[key],value]):value});return payload;}
   function csvEscape(value){return `"${String(value ?? "").replaceAll('"','""')}"`;}
-  function updateOutputPreview(payload){const ts=new Date(payload.timestamp).toLocaleString("it-IT");const row={timestamp:ts,consenso:payload.consenso||"acconsento",likert:payload.likert_1||"4",cantril:payload.cantril_1||"6",frequenza:payload.frequenza||"spesso",semantico:payload.semantico_sgradevole_gradevole||"5",commento:payload.commento||"Esempio di risposta aperta"};document.getElementById("cellTimestamp").textContent=row.timestamp;document.getElementById("cellConsenso").textContent=row.consenso;document.getElementById("cellLikert").textContent=row.likert;document.getElementById("cellCantril").textContent=row.cantril;document.getElementById("cellFreq").textContent=row.frequenza;document.getElementById("cellSem").textContent=row.semantico;document.getElementById("cellCommento").textContent=row.commento;csvBox.textContent=`timestamp;consenso;likert_item_1;cantril_item_1;frequenza;semantico_1_7;commento\n${[row.timestamp,row.consenso,row.likert,row.cantril,row.frequenza,row.semantico,row.commento].map(csvEscape).join(";")}`;}
+  function updateOutputPreview(payload){const ts=new Date(payload.timestamp).toLocaleString("it-IT");const row={timestamp:ts,consenso:payload.consenso||"acconsento",likert:payload.likert_1||"4",rating_7:payload.rating_7_1||"6",frequenza:payload.frequenza||"spesso",semantico:payload.semantico_sgradevole_gradevole||"5",commento:payload.commento||"Esempio di risposta aperta"};document.getElementById("cellTimestamp").textContent=row.timestamp;document.getElementById("cellConsenso").textContent=row.consenso;document.getElementById("cellLikert").textContent=row.likert;document.getElementById("cellRating").textContent=row.rating_7;document.getElementById("cellFreq").textContent=row.frequenza;document.getElementById("cellSem").textContent=row.semantico;document.getElementById("cellCommento").textContent=row.commento;csvBox.textContent=`timestamp;consenso;likert_item_1;rating_7_item_1;frequenza;semantico_1_7;commento\n${[row.timestamp,row.consenso,row.likert,row.rating_7,row.frequenza,row.semantico,row.commento].map(csvEscape).join(";")}`;}
   async function submitDemo(){const payload=collectPayload();updateOutputPreview(payload);successBox.style.display="block";if(!SHEETS_ENDPOINT)return;await fetch(SHEETS_ENDPOINT,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});}
   form.querySelectorAll('input[name="consenso"]').forEach(r=>r.addEventListener("change",consentAllowsProgress));
   prevBtn.addEventListener("click",()=>{currentStep=Math.max(0,currentStep-1);showStep(currentStep);});

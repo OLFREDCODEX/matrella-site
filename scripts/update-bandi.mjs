@@ -59,12 +59,11 @@ for (const en of [false, true]) {
           <a href="${escape(item.url)}">${t("Verifica sul portale MUR", "Check the MUR portal")} &rarr;</a>
         </article>`;
     }).join("\n        ");
-    const fallbackStatus = checkedLabel + " · " + t("Dati dell’ultimo aggiornamento pubblicato.", "Data from the latest published update.");
     const listPattern = home
       ? /(<div id="mur-bandi-list"[^>]*>)[\s\S]*?(<\/div>\s*<p><a)/
       : /(<div id="mur-bandi-list"[^>]*>)[\s\S]*?(<\/div>\s*<\/div>\s*<\/section>)/;
     const updated = html
-      .replace(/(<p id="mur-status"[^>]*>)[\s\S]*?(<\/p>)/, (_, start, end) => start + escape(fallbackStatus) + end)
+      .replace(/(<p id="mur-status"[^>]*>)[\s\S]*?(<\/p>)/, (_, start, end) => start + escape(checkedLabel) + end)
       .replace(listPattern, (_, start, end) => start + "\n        " + cards + "\n        " + end);
     await writeFile(file, updated);
   }

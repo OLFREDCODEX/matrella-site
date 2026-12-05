@@ -22,8 +22,8 @@ function entry(item, lang) {
   const external = url.origin !== "https://www.matrella.it";
   const label = Object.hasOwn(access, item.accesso) ? access[item.accesso][lang] : "";
   return `          <li>
-            <strong><a href="${escape(href)}"${external ? ' target="_blank" rel="noopener"' : ""}>${escape(item.titolo)}</a></strong>
-            <p class="consigli-meta">${escape(item.autore_ente)}</p>
+            <strong><a href="${escape(href)}"${external ? ' target="_blank" rel="noopener"' : ""}>${escape(item["titolo_" + lang] || item.titolo)}</a></strong>
+            <p class="consigli-meta">${escape(item["autore_ente_" + lang] || item.autore_ente)}</p>
             <p>${escape(item["descrizione_" + lang])}</p>${label ? `\n            <span class="consigli-access is-${item.accesso}">${label}</span>` : ""}
           </li>`;
 }

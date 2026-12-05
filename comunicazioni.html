@@ -545,57 +545,24 @@
 <main>
 
   <section class="hero">
-    <div class="eyebrow">Comunicazioni</div>
+    <div class="eyebrow">Notizie</div>
 
-    <h1>News.</h1>
+    <h1>Notizie.</h1>
 
     <p class="lead">Notizie di Alfredo Matrella su ricerca, pubblicazioni, eventi e progetti scientifici.</p>
   </section>
 
   <section id="news" class="section-title">
-    <h2>News</h2>
+    <h2>Ultime notizie</h2>
     <p>
       Aggiornamenti brevi su attività, eventi, strumenti, collaborazioni e iniziative.
     </p>
   </section>
 
-  <div id="allNewsStatus" class="news-status">Notizie pubblicate sul sito.</div>
+  <div id="allNewsStatus" class="news-status"></div>
 
   <section id="allNewsGrid" class="communication-grid"></section>
 
-  <!--
-<section id="articoli" class="section-title">
-    <h2>Articoli e riflessioni</h2>
-    <p>
-      Spazio per testi brevi, commenti e riflessioni su metodologia della ricerca sociale,
-      innovazione metodologica, intelligenza artificiale e qualità del dato.
-    </p>
-  </section>
-
-  <section class="empty-box">
-    <h3>Articoli in preparazione</h3>
-    <p>
-      In questa sezione verranno raccolte riflessioni metodologiche e articoli divulgativi.
-      Potranno essere ospitati direttamente sul sito oppure collegati a piattaforme esterne
-      come LinkedIn, Medium o Substack.
-    </p>
-  </section>
-
-  <section id="podcast" class="section-title">
-    <h2>Podcast e conversazioni</h2>
-    <p>
-      Una sezione pensata per ospitare conversazioni con ricercatori, metodologi,
-      esperti di valutazione e studiosi interessati al rapporto tra metodo, società e innovazione.
-    </p>
-  </section>
-
-  <section class="empty-box">
-    <h3>Podcast in costruzione</h3>
-    <p>
-      Questo spazio potrà raccogliere episodi, interviste e dialoghi pubblicati su piattaforme
-      esterne come Spotify, YouTube o Spreaker, con link e descrizioni sintetiche.
-    </p>
-  </section>-->
 
 
   <section class="contact-box">
@@ -604,7 +571,7 @@
     </h2>
 
     <p>
-      Scrivimi per proporre collaborazioni, conversazioni, articoli, podcast
+      Scrivimi per proporre collaborazioni, conversazioni, articoli
       o contenuti legati alla metodologia della ricerca sociale.
     </p>
 
@@ -620,7 +587,7 @@
   <a href="https://www.linkedin.com/in/alfredomatrella/">LinkedIn</a>
   <a href="https://scholar.google.com/citations?user=5FpAe68AAAAJ">Google Scholar</a>
   <a href="/comunicazioni.html" aria-current="page">Comunicazioni</a>
-  <a href="/trasparenza.html">Informativa dati e privacy</a>
+  <a href="/trasparenza.html">Informativa privacy e cookie</a>
   <a href="/trasparenza.html#cookie" data-cookie-preferences>Preferenze cookie</a>
 </footer>
 
@@ -661,21 +628,21 @@
         <img
           class="communication-image"
           src="${escapeHtml(imageUrl)}"
-          alt="${escapeHtml(item.title || "Immagine news")}"
+          alt="${escapeHtml(item.title || "Immagine della notizia")}"
           loading="lazy"
         />
       ` : ""}
 
       <div>
         <div class="meta">
-          <span class="badge">${escapeHtml(item.category || "News")}</span>
+          <span class="badge">${escapeHtml(!item.category || item.category === "News" ? "Notizie" : item.category)}</span>
           <span class="date">${formatDate(item.created_at)}</span>
         </div>
 
         <h3>${escapeHtml(item.title || "Senza titolo")}</h3>
 
         <p class="news-preview">
-          ${escapeHtml(previewText)}
+          ${escapeHtml(previewText.replace(/\bAI generativa\b/g, "IA generativa").replace(/\bdigital methods\b/g, "metodi digitali"))}
         </p>
       </div>
 
@@ -699,15 +666,14 @@
       const items = Array.isArray(data.items) ? data.items : [];
 
       if (!items.length) {
-        allNewsStatus.textContent = "Nessuna news pubblicata al momento.";
+        allNewsStatus.textContent = "Nessuna notizia pubblicata al momento.";
         return;
       }
 
-      allNewsStatus.textContent = "News pubblicate: " + items.length + ".";
       allNewsGrid.innerHTML = items.map(createNewsCard).join("");
 
     } catch (error) {
-      allNewsStatus.textContent = "Non è stato possibile caricare le news.";
+      allNewsStatus.textContent = "Non è stato possibile caricare le notizie.";
     }
   }
 

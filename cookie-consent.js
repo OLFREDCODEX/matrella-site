@@ -10,14 +10,14 @@
         necessary: "Necessary technical functions",
         necessaryText: "Always active. They keep the site working and remember your privacy choice.",
         analytics: "Analytics",
-        analyticsText: "Optional. Anonymous aggregate statistics via Google Analytics, with IP anonymization.",
+        analyticsText: "Optional. Anonymous aggregate statistics via Google Analytics, with IP anonymisation.",
         forms: "Google Forms",
         formsText: "Optional. Allows the company form to load automatically. Google may set cookies.",
         save: "Save preferences",
         accept: "Accept",
         reject: "Reject",
         manage: "Cookie settings",
-        info: "Privacy and data notice",
+        info: "Privacy and cookie notice",
         link: "/en/transparency.html"
       }
     : {
@@ -33,7 +33,7 @@
         accept: "Accetta",
         reject: "Rifiuta",
         manage: "Impostazioni cookie",
-        info: "Informativa dati e privacy",
+        info: "Informativa privacy e cookie",
         link: "/trasparenza.html"
       };
 

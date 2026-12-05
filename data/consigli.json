@@ -6,7 +6,8 @@
     "descrizione_it": "Manuale completo e aggiornato, consultabile gratuitamente online.",
     "descrizione_en": "A comprehensive, up-to-date textbook (in Italian), freely available online.",
     "accesso": "open",
-    "url": "https://series.francoangeli.it/index.php/oa/catalog/book/1328"
+    "url": "https://series.francoangeli.it/index.php/oa/catalog/book/1328",
+    "autore_ente_en": "A. Fasanella, S. Mauceri, S. Nobile (eds.) · FrancoAngeli, 2024"
   },
   {
     "categoria": "testi",
@@ -24,7 +25,9 @@
     "descrizione_it": "Formazione avanzata su disegno della ricerca, tecniche quantitative e qualitative e analisi dei dati.",
     "descrizione_en": "Advanced training (in Italian) in research design, quantitative and qualitative techniques and data analysis.",
     "accesso": "",
-    "url": "https://www.uniroma1.it/it/offerta-formativa/master/2027/metodologia-e-tecniche-avanzate-di-ricerca-sociale-metars"
+    "url": "https://www.uniroma1.it/it/offerta-formativa/master/2027/metodologia-e-tecniche-avanzate-di-ricerca-sociale-metars",
+    "titolo_en": "Second-level master's programme in Advanced methods and techniques of social research (METARS)",
+    "autore_ente_en": "Sapienza University of Rome (lead), with Milano-Bicocca, Genoa, Naples Federico II and Catania"
   },
   {
     "categoria": "risorse",
@@ -32,8 +35,10 @@
     "autore_ente": "Monitoraggio automatico su questo sito",
     "descrizione_it": "Contratti di ricerca, incarichi e post-doc dal portale MUR, aggiornati ogni tre giorni circa.",
     "descrizione_en": "Research contracts, appointments and postdoctoral calls from the MUR portal, updated about every three days.",
-    "accesso": "open",
+    "accesso": "",
     "url_it": "/bandi.html",
-    "url_en": "/en/bandi.html"
+    "url_en": "/en/bandi.html",
+    "titolo_en": "Area 14 GSPS calls",
+    "autore_ente_en": "Automated monitoring on this site"
   }
 ]

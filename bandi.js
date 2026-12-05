@@ -62,9 +62,12 @@ function show(data) {
       (!typeFilter.value || item.types.includes(typeFilter.value)) &&
       (!sectorFilter.value || item.sectors.includes(sectorFilter.value)));
     list.replaceChildren(...visible.map(renderCall));
-    status.textContent = lastChecked + " · " + (visible.length
-      ? visible.length + t(preview ? " bandi in anteprima" : " bandi aperti", preview ? " calls in preview" : " open calls")
-      : t("Nessun bando corrispondente", "No matching calls"));
+    status.textContent = lastChecked;
+    if (!visible.length && !preview) {
+      const message = element("p", t("Nessun bando corrispondente", "No matching calls"));
+      message.setAttribute("role", "status");
+      list.append(message);
+    }
     if (preview && visible.length) document.querySelector("#liveTrack .live-text").textContent = visible[0].title;
   };
   if (!preview) {
