@@ -638,9 +638,6 @@ section::before {
   display: grid;
   gap: 10px;
   margin-top: 24px;
-  max-height: 420px;
-  overflow-y: auto;
-  padding-right: 8px;
 }
 
     .mur-bando {
@@ -982,6 +979,7 @@ section::before {
   <link rel="alternate" hreflang="x-default" href="https://www.matrella.it/">
   <link rel="stylesheet" href="/site-shared.css">
   <script defer src="/site-navigation.js"></script>
+  <link rel="stylesheet" href="/consigli.css">
 </head>
 
 <body>
@@ -1083,6 +1081,55 @@ alla produzione e all’interpretazione della conoscenza empirica.
       </div>
 
 
+    <section id="consigli" aria-labelledby="consigli-heading">
+      <div class="section-head">
+        <h2 id="consigli-heading">Consigli di lettura e formazione</h2>
+        <p>Una selezione personale di testi, corsi e risorse utili per chi fa ricerca sociale. Nessuna sponsorizzazione.</p>
+      </div>
+      <div id="consigli-grid" class="grid consigli-grid">
+    <!-- BEGIN CONSIGLI -->
+      <article class="card consigli-card">
+        <h3>Testi</h3>
+        <ul class="consigli-entries">
+          <li>
+            <strong><a href="https://series.francoangeli.it/index.php/oa/catalog/book/1328" target="_blank" rel="noopener">Metodologia della ricerca sociale. Approcci, strategie e tecniche di indagine</a></strong>
+            <p class="consigli-meta">A. Fasanella, S. Mauceri, S. Nobile (a cura di) · FrancoAngeli, 2024</p>
+            <p>Manuale completo e aggiornato, consultabile gratuitamente online.</p>
+            <span class="consigli-access is-open">Open access</span>
+          </li>
+          <li>
+            <strong><a href="https://www.mulino.it/isbn/9788815290229" target="_blank" rel="noopener">Metodi creativi per la ricerca sociale. Contesto, pratiche e strumenti</a></strong>
+            <p class="consigli-meta">A. Giorgi, M. Pizzolati, E. Vacchelli · il Mulino, 2021</p>
+            <p>Una panoramica sui metodi creativi e partecipativi: utile per ampliare la cassetta degli attrezzi oltre le tecniche classiche.</p>
+            <span class="consigli-access is-pagamento">A pagamento</span>
+          </li>
+        </ul>
+      </article>
+      <article class="card consigli-card">
+        <h3>Corsi e master</h3>
+        <ul class="consigli-entries">
+          <li>
+            <strong><a href="https://www.uniroma1.it/it/offerta-formativa/master/2027/metodologia-e-tecniche-avanzate-di-ricerca-sociale-metars" target="_blank" rel="noopener">Master di II livello in Metodologia e tecniche avanzate di ricerca sociale (METARS)</a></strong>
+            <p class="consigli-meta">Sapienza Università di Roma (capofila), con Milano-Bicocca, Genova, Napoli Federico II e Catania</p>
+            <p>Formazione avanzata su disegno della ricerca, tecniche quantitative e qualitative e analisi dei dati.</p>
+          </li>
+        </ul>
+      </article>
+      <article class="card consigli-card">
+        <h3>Strumenti e risorse</h3>
+        <ul class="consigli-entries">
+          <li>
+            <strong><a href="/bandi.html">Bandi Area 14 GSPS</a></strong>
+            <p class="consigli-meta">Monitoraggio automatico su questo sito</p>
+            <p>Contratti di ricerca, incarichi e post-doc dal portale MUR, aggiornati ogni tre giorni circa.</p>
+            <span class="consigli-access is-open">Open access</span>
+          </li>
+        </ul>
+      </article>
+    <!-- END CONSIGLI -->
+      </div>
+    </section>
+
     <section id="opportunita">
       <div class="mur-box">
         <h2>Bandi Area 14 GSPS</h2>
@@ -1127,6 +1174,7 @@ alla produzione e all’interpretazione della conoscenza empirica.
 </footer>
 
   <script type="module" src="/bandi.js"></script>
+  <script type="module" src="/consigli.js"></script>
 
 </body>
 </html>

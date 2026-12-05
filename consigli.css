@@ -1,0 +1,71 @@
+#consigli {
+  margin-bottom: 48px;
+}
+
+#consigli .section-head {
+  display: block;
+  text-align: left;
+}
+
+#consigli .section-head p {
+  margin-top: 12px;
+}
+
+#consigli .consigli-grid {
+  grid-template-columns: none;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+
+.consigli-entries {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.consigli-entries li + li {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin-top: 16px;
+}
+
+.consigli-card .consigli-entries a {
+  display: inline;
+  margin: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.consigli-card .consigli-entries p {
+  margin: 6px 0 0;
+}
+
+.consigli-card .consigli-meta {
+  font-size: 0.85rem;
+}
+
+.consigli-access {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.consigli-access.is-open {
+  background: #e8f4eb;
+  color: #29553b;
+}
+
+.consigli-access.is-pagamento {
+  background: #eceff1;
+  color: #374151;
+}
+
+@media (max-width: 900px) {
+  #consigli .consigli-grid {
+    grid-auto-flow: row;
+  }
+}
