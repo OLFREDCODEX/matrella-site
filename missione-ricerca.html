@@ -985,8 +985,29 @@ main > .methods-guards-box {
     .beyond-academia > p, .skills-list { max-width: 68ch; }
     .beyond-academia > p:not(.eyebrow), .skills-list { color: #3d4f5f; line-height: 1.75; }
     .beyond-academia > p:not(.eyebrow) { margin-bottom: 16px; }
-    .beyond-academia > p.research-sources { color: #4b5563; font-size: 0.875rem; }
-    .research-sources a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+    .research-stats { margin-block: 32px; }
+    .research-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px;
+    }
+    .research-stat {
+      background: #f4f8fb;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 20px;
+      color: var(--ink);
+      font-size: 1rem;
+    }
+    .research-stat strong { display: block; color: var(--accent); font-size: 40px; line-height: 1.1; margin-bottom: 8px; }
+    .research-takeaway { margin: 0 0 8px; color: var(--ink); font-size: 1.2rem; font-weight: 700; }
+    .research-sources { margin: 0; color: #4b5563; font-size: 13px; }
+    .research-sources a { color: inherit; text-decoration: none; }
+    .research-sources a:hover, .research-sources a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+    @media (max-width: 640px) { .research-stats-grid { grid-template-columns: 1fr; } }
     .skills-list { padding-inline-start: 1.35em; margin: 0 0 24px; }
     .skills-list li + li { margin-top: 12px; }
     .skills-list strong { color: var(--ink); }
@@ -1083,8 +1104,15 @@ main > .methods-guards-box {
         <h2 id="beyond-heading">Ricerca sociale anche fuori dall'università.</h2>
       </div>
       <p>Credo che le competenze di chi fa ricerca sociale siano utili ben oltre l'accademia. Per questo vorrei contribuire ad avvicinare i dottori di ricerca in scienze sociali al mondo delle imprese e delle professioni.</p>
-      <p>I dottori di ricerca sono sempre di più, mentre i posti stabili nell'università restano pochi: nei Paesi OCSE i nuovi dottori sono passati da circa 140.000 nel 1998 a quasi 277.000 nel 2017. In Italia, a 4-6 anni dal titolo, circa la metà lavora fuori da università ed enti di ricerca, ma solo il 40% svolge un lavoro per cui il dottorato è richiesto. Le competenze ci sono; spesso manca chi sappia riconoscerle.</p>
-      <p class="research-sources">Fonti: OCSE (2023), <a href="https://doi.org/10.1787/dc21227a-en">Promoting diverse career pathways for doctoral and postdoctoral researchers</a>, OECD Science, Technology and Industry Policy Papers, n. 158; Istat (2026), <a href="https://www.istat.it/wp-content/uploads/2026/03/Dottori-di-ricerca-2025.pdf">L'inserimento professionale dei dottori di ricerca. Anno 2025</a>.</p>
+      <div class="research-stats">
+        <ul class="research-stats-grid">
+          <li class="research-stat"><strong>×2</strong>I nuovi dottori di ricerca nei Paesi OCSE sono quasi raddoppiati: da 140.000 nel 1998 a 277.000 nel 2017.</li>
+          <li class="research-stat"><strong>1 su 2</strong>In Italia, a 4-6 anni dal titolo, circa la metà dei dottori di ricerca lavora fuori da università ed enti di ricerca.</li>
+          <li class="research-stat"><strong>40%</strong>Solo 4 dottori di ricerca su 10 svolgono un lavoro per cui il dottorato è richiesto.</li>
+        </ul>
+        <p class="research-takeaway">Le competenze ci sono: spesso manca chi sappia riconoscerle.</p>
+        <p class="research-sources">Fonti: <a href="https://doi.org/10.1787/dc21227a-en" title="Promoting diverse career pathways for doctoral and postdoctoral researchers">OCSE (2023)</a>; <a href="https://www.istat.it/wp-content/uploads/2026/03/Dottori-di-ricerca-2025.pdf" title="L’inserimento professionale dei dottori di ricerca. Anno 2025">Istat (2026)</a>.</p>
+      </div>
       <p>Cosa può portare un dottore di ricerca con una solida formazione metodologica:</p>
       <ul class="skills-list">
         <li><strong>Dai concetti ai dati.</strong> Sa tradurre domande e concetti in indicatori e strumenti di rilevazione, e riflettere criticamente su che cosa si sta misurando davvero.</li>

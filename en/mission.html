@@ -770,8 +770,29 @@
     .beyond-academia > p, .skills-list { max-width: 68ch; }
     .beyond-academia > p:not(.eyebrow), .skills-list { color: #3d4f5f; line-height: 1.75; }
     .beyond-academia > p:not(.eyebrow) { margin-bottom: 16px; }
-    .beyond-academia > p.research-sources { color: #4b5563; font-size: 0.875rem; }
-    .research-sources a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+    .research-stats { margin-block: 32px; }
+    .research-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px;
+    }
+    .research-stat {
+      background: #f4f8fb;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 20px;
+      color: var(--ink);
+      font-size: 1rem;
+    }
+    .research-stat strong { display: block; color: var(--accent); font-size: 40px; line-height: 1.1; margin-bottom: 8px; }
+    .research-takeaway { margin: 0 0 8px; color: var(--ink); font-size: 1.2rem; font-weight: 700; }
+    .research-sources { margin: 0; color: #4b5563; font-size: 13px; }
+    .research-sources a { color: inherit; text-decoration: none; }
+    .research-sources a:hover, .research-sources a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+    @media (max-width: 640px) { .research-stats-grid { grid-template-columns: 1fr; } }
     .skills-list { padding-inline-start: 1.35em; margin: 0 0 24px; }
     .skills-list li + li { margin-top: 12px; }
     .skills-list strong { color: var(--ink); }
@@ -867,8 +888,15 @@
         <h2 id="beyond-heading">Social research beyond the university.</h2>
       </div>
       <p>I believe the skills of social researchers are valuable well beyond academia. That is why I would like to help bring PhDs in the social sciences closer to companies and professional practice.</p>
-      <p>The number of PhD holders keeps growing, while stable university positions remain scarce: across OECD countries, new doctorates rose from about 140,000 in 1998 to almost 277,000 in 2017. In Italy, four to six years after graduation, about half of PhD holders work outside universities and research institutes, yet only 40% hold a job that requires a doctorate. The skills are there; what is often missing is someone who can recognise them.</p>
-      <p class="research-sources">Sources: OECD (2023), <a href="https://doi.org/10.1787/dc21227a-en">Promoting diverse career pathways for doctoral and postdoctoral researchers</a>, OECD Science, Technology and Industry Policy Papers, No. 158; Istat (2026), <a href="https://www.istat.it/wp-content/uploads/2026/03/Dottori-di-ricerca-2025.pdf">L'inserimento professionale dei dottori di ricerca. Anno 2025</a> (in Italian).</p>
+      <div class="research-stats">
+        <ul class="research-stats-grid">
+          <li class="research-stat"><strong>×2</strong>New doctorates across OECD countries almost doubled: from 140,000 in 1998 to 277,000 in 2017.</li>
+          <li class="research-stat"><strong>1 in 2</strong>In Italy, four to six years after graduation, about half of PhD holders work outside universities and research institutes.</li>
+          <li class="research-stat"><strong>40%</strong>Only 4 in 10 PhD holders have a job that requires a doctorate.</li>
+        </ul>
+        <p class="research-takeaway">The skills are there: what is often missing is someone who can recognise them.</p>
+        <p class="research-sources">Sources: <a href="https://doi.org/10.1787/dc21227a-en" title="Promoting diverse career pathways for doctoral and postdoctoral researchers">OECD (2023)</a>; <a href="https://www.istat.it/wp-content/uploads/2026/03/Dottori-di-ricerca-2025.pdf" title="L’inserimento professionale dei dottori di ricerca. Anno 2025">Istat (2026)</a>.</p>
+      </div>
       <p>What a PhD with solid methodological training can bring:</p>
       <ul class="skills-list">
         <li><strong>From concepts to data.</strong> They can translate questions and concepts into indicators and data collection instruments, and reflect critically on what is really being measured.</li>
