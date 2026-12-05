@@ -6,11 +6,13 @@
   const copy = isEnglish
     ? {
         title: "Privacy preferences",
-        text: "This site uses only technical storage by default. With your consent, Google Analytics is used to understand aggregate visits and improve the site.",
+        text: "This site uses only technical storage by default. You can allow Google Analytics for aggregate statistics and Google Forms for the embedded company form.",
         necessary: "Necessary technical functions",
         necessaryText: "Always active. They keep the site working and remember your privacy choice.",
         analytics: "Analytics",
         analyticsText: "Optional. Anonymous aggregate statistics via Google Analytics, with IP anonymization.",
+        forms: "Google Forms",
+        formsText: "Optional. Allows the company form to load automatically. Google may set cookies.",
         save: "Save preferences",
         accept: "Accept",
         reject: "Reject",
@@ -20,11 +22,13 @@
       }
     : {
         title: "Preferenze privacy",
-        text: "Questo sito usa solo funzioni tecniche di base. Con il tuo consenso, Google Analytics viene usato per statistiche aggregate e per migliorare il sito.",
+        text: "Questo sito usa solo funzioni tecniche di base. Puoi consentire Google Analytics per le statistiche aggregate e Google Moduli per il modulo incorporato per le aziende.",
         necessary: "Funzioni tecniche necessarie",
         necessaryText: "Sempre attive. Servono al funzionamento del sito e a ricordare la tua scelta privacy.",
         analytics: "Analytics",
         analyticsText: "Facoltativo. Statistiche aggregate anonime tramite Google Analytics, con IP anonimizzato.",
+        forms: "Google Moduli",
+        formsText: "Facoltativo. Carica automaticamente il modulo per le aziende. Google può impostare cookie.",
         save: "Salva preferenze",
         accept: "Accetta",
         reject: "Rifiuta",
@@ -60,18 +64,27 @@
       const parsed = JSON.parse(raw || "{}");
       return {
         necessary: true,
-        analytics: parsed.analytics === true
+        analytics: parsed.analytics === true,
+        forms: parsed.forms === true
       };
     } catch (error) {
       return { necessary: true, analytics: false };
     }
   }
 
-  function saveConsent(analytics) {
+  function saveConsent(analytics, forms) {
     localStorage.setItem(STORAGE_KEY, JSON.stringify({
       necessary: true,
       analytics: analytics === true,
+      forms: forms === true,
       updatedAt: new Date().toISOString()
+    }));
+    reportFormConsent();
+  }
+
+  function reportFormConsent() {
+    document.dispatchEvent(new CustomEvent("matrella:forms-consent", {
+      detail: getConsent().forms === true
     }));
   }
 
@@ -273,6 +286,13 @@
             <small>${copy.analyticsText}</small>
           </span>
         </label>
+        <label class="mg-cookie-row">
+          <input id="mg-cookie-forms" type="checkbox" ${consent.forms ? "checked" : ""}>
+          <span>
+            <strong>${copy.forms}</strong>
+            <small>${copy.formsText}</small>
+          </span>
+        </label>
       </div>
       <div class="mg-cookie-actions">
         <button class="mg-cookie-save" type="button">${copy.save}</button>
@@ -284,7 +304,7 @@
 
     banner.querySelector(".mg-cookie-save").addEventListener("click", () => {
       const analytics = banner.querySelector("#mg-cookie-analytics").checked;
-      saveConsent(analytics);
+      saveConsent(analytics, banner.querySelector("#mg-cookie-forms").checked);
       if (analytics) {
         loadAnalytics();
         window.gtag("event", "cookie_consent_update", { consent_choice: "analytics_enabled" });
@@ -295,14 +315,14 @@
     });
 
     banner.querySelector(".mg-cookie-accept").addEventListener("click", () => {
-      saveConsent(true);
+      saveConsent(true, true);
       loadAnalytics();
       removeBanner();
       window.gtag("event", "cookie_consent_update", { consent_choice: "accepted" });
     });
 
     banner.querySelector(".mg-cookie-reject").addEventListener("click", () => {
-      saveConsent(false);
+      saveConsent(false, false);
       denyAnalytics();
       removeBanner();
     });
@@ -318,6 +338,10 @@
     denyAnalytics();
   }
 
+  window.addEventListener("storage", (event) => {
+    if (event.key === STORAGE_KEY || event.key === null) reportFormConsent();
+  });
+
   document.addEventListener("DOMContentLoaded", () => {
     injectStyles();
     document.querySelectorAll("[data-cookie-preferences]").forEach((link) => {
@@ -327,6 +351,7 @@
         document.querySelector("#mg-cookie-banner input:not(:disabled)")?.focus();
       });
     });
+    reportFormConsent();
     if (!savedChoice) showBanner();
   });
 })();

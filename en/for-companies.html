@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For companies | Alfredo Matrella</title>
+  <meta name="description" content="If you think the skills of a PhD in the social sciences could be useful to your organisation, fill in this short form. It takes a few minutes and involves no commitment.">
+  <meta property="og:title" content="For companies | Alfredo Matrella">
+  <meta property="og:description" content="If you think the skills of a PhD in the social sciences could be useful to your organisation, fill in this short form. It takes a few minutes and involves no commitment.">
+  <meta property="og:url" content="https://www.matrella.it/en/for-companies.html">
+  <meta property="og:image" content="https://www.matrella.it/images/social-card-en.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.matrella.it/en/for-companies.html">
+  <link rel="alternate" hreflang="it" href="https://www.matrella.it/per-le-aziende.html">
+  <link rel="alternate" hreflang="en" href="https://www.matrella.it/en/for-companies.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.matrella.it/per-le-aziende.html">
+  <style>
+    :root {
+      --bg: #f7f5ef;
+      --paper: #ffffff;
+      --ink: #1f2933;
+      --muted: #6b7280;
+      --accent: #355c7d;
+      --accent-2: #b08968;
+      --line: #e5e0d8;
+      --soft: #edf2f7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Inter, system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(247, 245, 239, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      width: min(1120px, 92%);
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      padding: 18px 0;
+    }
+
+    .logo {
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      font-size: 1.15rem;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    nav ul {
+      display: flex;
+      gap: 22px;
+      list-style: none;
+      color: #475569;
+      font-size: 0.96rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      color: inherit;
+      text-decoration: none;
+      transition: 0.18s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    .language-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 8px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.62);
+      color: #475569;
+      font-size: 0.82rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .language-switch a,
+    .language-switch span {
+      color: inherit;
+      padding: 2px 6px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+
+    .language-switch .active {
+      background: var(--ink);
+      color: white;
+    }
+
+    @media (max-width: 980px) {
+      nav ul {
+        display: none;
+      }
+    }
+    .nav-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.78);
+      color: var(--ink);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .nav-toggle span {
+      display: block;
+      width: 18px;
+      height: 2px;
+      border-radius: 999px;
+      background: currentColor;
+      position: relative;
+    }
+    .nav-toggle span::before,
+    .nav-toggle span::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 18px;
+      height: 2px;
+      border-radius: 999px;
+      background: currentColor;
+      transition: transform 0.18s ease, top 0.18s ease, opacity 0.18s ease;
+    }
+    .nav-toggle span::before {
+      top: -6px;
+    }
+    .nav-toggle span::after {
+      top: 6px;
+    }
+    .nav.nav-open .nav-toggle span {
+      background: transparent;
+    }
+    .nav.nav-open .nav-toggle span::before {
+      top: 0;
+      transform: rotate(45deg);
+    }
+    .nav.nav-open .nav-toggle span::after {
+      top: 0;
+      transform: rotate(-45deg);
+    }
+    @media (max-width: 980px) {
+      .nav {
+        position: relative;
+      }
+      .nav-toggle {
+        display: inline-flex;
+        order: 2;
+      }
+      .language-switch {
+        order: 3;
+      }
+      .nav nav {
+        order: 4;
+        width: 100%;
+      }
+      .nav.nav-open nav ul {
+        display: flex;
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: calc(100% + 10px);
+        flex-direction: column;
+        gap: 0;
+        padding: 12px;
+        background: rgba(255, 255, 255, 0.97);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        box-shadow: 0 18px 40px rgba(31, 41, 51, 0.12);
+        color: var(--ink);
+        z-index: 50;
+      }
+      .nav.nav-open nav li + li {
+        border-top: 1px solid var(--line);
+      }
+      .nav.nav-open nav a {
+        display: block;
+        padding: 12px 10px;
+      }
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 34px;
+      height: 2px;
+      background: var(--accent-2);
+      display: inline-block;
+    }
+
+    h1 {
+      font-size: clamp(2.65rem, 6vw, 5.4rem);
+      line-height: 0.94;
+      letter-spacing: -0.075em;
+      margin-bottom: 24px;
+    }
+
+    .lead {
+      font-size: clamp(1.05rem, 2vw, 1.3rem);
+      color: #4b5563;
+      max-width: 740px;
+      margin-bottom: 32px;
+    }
+    main { width: min(1120px, 92%); margin: auto; padding: 48px 0 64px; }
+    .companies-hero { margin-bottom: 36px; }
+    .companies-hero h1 { max-width: 17ch; }
+    .companies-hero .lead { margin-bottom: 18px; }
+    .companies-link { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+    .companies-box { background: var(--paper); border: 1px solid var(--line); border-radius: 24px; padding: clamp(16px, 3vw, 32px); }
+    .companies-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+    .companies-actions .btn { padding: 10px 18px; border: 1px solid var(--line); border-radius: 999px; font: inherit; font-weight: 700; cursor: pointer; }
+    .companies-actions .primary { background: var(--ink); color: white; }
+    .companies-actions .primary:hover { background: var(--accent); }
+    .companies-actions .btn[hidden] { display: none; }
+    .companies-frame iframe { display: block; width: 100%; height: 1800px; border: 0; margin-top: 20px; }
+    @media (max-width: 980px) { .companies-frame iframe { height: 2200px; } }
+    @media (max-width: 640px) { main { padding-top: 32px; } }
+  </style>
+  <link rel="stylesheet" href="/mobile-fixes.css">
+  <link rel="stylesheet" href="/site-shared.css">
+  <script defer src="/cookie-consent.js"></script>
+  <script defer src="/site-navigation.js"></script>
+  <script defer src="/companies-form.js"></script>
+</head>
+<body>
+<header>
+    <div class="nav">
+      <a class="logo" href="/en/">Alfredo <span>Matrella</span></a>
+
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span aria-hidden="true"></span>
+      </button>
+      <nav class="site-menu" aria-label="Main navigation">
+        <ul>
+          <li><a href="/en/mission.html" aria-current="page">About me</a></li>
+          <li><a href="/en/services.html">Consulting</a></li>
+          <li class="research-menu"><button type="button" class="research-toggle" aria-expanded="false" aria-controls="research-links">Research</button>
+            <ul id="research-links" class="research-links" hidden>
+              <li><a href="/en/publications.html">Publications</a></li>
+              <li><a href="/en/experience.html">Projects and experience</a></li>
+              <li><a href="/en/methods-guards.html">Methods Guards AI – completed project</a></li>
+            </ul>
+          </li>
+          <li><a href="/en/bandi.html">Area 14 calls</a></li>
+          <li><a href="/en/for-companies.html" aria-current="page">For companies</a></li>
+          <li><a href="/en/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="language-switch" aria-label="Language selection">
+        <a href="/per-le-aziende.html">IT</a>
+        <span class="active">EN</span>
+      </div>
+    </div>
+  </header>
+<main>
+  <div class="companies-hero">
+    <p class="eyebrow">For companies</p>
+    <h1>Looking for a PhD in the social sciences?</h1>
+    <p class="lead">If you think the skills of a PhD in the social sciences could be useful to your organisation, fill in this short form. It takes a few minutes and involves no commitment.</p>
+    <p><a class="companies-link" href="/en/mission.html#beyond-academia">Why a PhD? →</a></p>
+  </div>
+  <div class="companies-box">
+    <p>The form is hosted by Google Forms: loading it may allow Google to set cookies.</p>
+    <div class="companies-actions">
+      <button class="btn primary" type="button" aria-controls="companies-frame" id="companies-load" hidden>Load the form here</button>
+      <a class="btn" id="companies-external" href="https://docs.google.com/forms/d/e/1FAIpQLScaUWoXxuMfYAoEtkMME-b_sJnNWmESFvtQo4t8EbQCMMEJQg/viewform" target="_blank" rel="noopener">Open in a new tab</a>
+    </div>
+    <p><a class="companies-link" href="/en/transparency.html#companies-form">Privacy notice for this form</a></p>
+    <div class="companies-frame" id="companies-frame" data-title="Form for companies"></div>
+  </div>
+</main>
+<footer class="site-footer">
+  <span>© 2026 Alfredo Matrella</span>
+  <a href="https://www.linkedin.com/in/alfredomatrella/">LinkedIn</a>
+  <a href="https://scholar.google.com/citations?user=5FpAe68AAAAJ">Google Scholar</a>
+  <a href="/en/updates.html">Updates</a>
+  <a href="/en/transparency.html">Data and privacy notice</a>
+  <a href="/en/transparency.html#cookie" data-cookie-preferences>Cookie preferences</a>
+</footer>
+</body>
+</html>
