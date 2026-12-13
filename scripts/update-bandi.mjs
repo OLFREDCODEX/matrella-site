@@ -5,7 +5,22 @@ import { fetchCalls, prepare, types } from "../bandi-data.mjs";
 const root = new URL("../", import.meta.url);
 const local = (file) => new URL(file, root);
 const snapshot = process.argv.includes("--snapshot");
-const data = snapshot ? JSON.parse(await readFile(local("bandi-snapshot.json"), "utf8")) : await fetchCalls();
+async function loadCalls() {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await fetchCalls(45000);
+    } catch (error) {
+      const message = `MUR (${attempt}/3): ${error.name} ${error.message} ${error.cause?.code || ""}`;
+      console.error(message);
+      if (attempt === 3) {
+        if (process.env.GITHUB_ACTIONS) console.error("::error::" + message);
+        throw error;
+      }
+      await new Promise(resolve => setTimeout(resolve, attempt * 5000));
+    }
+  }
+}
+const data = snapshot ? JSON.parse(await readFile(local("bandi-snapshot.json"), "utf8")) : await loadCalls();
 const calls = prepare(data);
 const escape = (value) => String(value).replace(/[&<>"']/g, (char) =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);

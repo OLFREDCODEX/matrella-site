@@ -51,8 +51,8 @@ export function prepare(data) {
   })).sort((a, b) => (a.date || "9999").localeCompare(b.date || "9999") || (a.time || "23:59").localeCompare(b.time || "23:59"));
 }
 
-export async function fetchCalls() {
-  const response = await fetch(source, { signal: AbortSignal.timeout(8000) });
+export async function fetchCalls(timeoutMs = 8000) {
+  const response = await fetch(source, { signal: AbortSignal.timeout(timeoutMs) });
   if (!response.ok) throw new Error("MUR API HTTP " + response.status);
   const data = await response.json();
   if (!Array.isArray(data.items) || !Number.isFinite(Date.parse(data.updatedAt))) {
