@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:33:12.069Z",
+  "updatedAt": "2026-12-17T11:53:33.921Z",
   "items": [
     {
       "type": "Contratto di ricerca",
@@ -27,15 +27,6 @@
       "deadline": "30/12/2026 - alle ore 23:59",
       "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-06&azione=cerca",
       "officialSearchUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-06&azione=cerca"
-    },
-    {
-      "type": "Incarico post-doc",
-      "gsps": "14/GSPS-02",
-      "title": "Procedura di valutazione comparativa per n. 1 incarico post-doc - Dipartimento di Scienze politiche e sociali",
-      "institution": "Univ. BOLOGNA",
-      "deadline": "16/12/2026 - alle ore 12:00",
-      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-02&azione=cerca",
-      "officialSearchUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-02&azione=cerca"
     },
     {
       "type": "Incarico post-doc",
