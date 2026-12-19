@@ -4,14 +4,20 @@
     <title>Bandi Area 14 GSPS | Alfredo Matrella</title>
     <link>https://www.matrella.it/bandi.html</link>
     <atom:link href="https://www.matrella.it/bandi.xml" rel="self" type="application/rss+xml"/>
-    <description>Contratti di ricerca, incarichi di ricerca e incarichi post-doc rilevati sul portale MUR.</description>
+    <description>Contratti di ricerca, incarichi di ricerca, incarichi post-doc e posti da ricercatore a tempo determinato (RTD e RTT) rilevati sul portale MUR.</description>
     <language>it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:58:40 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:13:15 GMT</lastBuildDate>
     <item>
       <title>Procedura pubblica di selezione per 6 contratti di ricerca</title>
       <link>https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320651</link>
       <guid isPermaLink="false">urn:matrella:bandi:e2e41eb965283a59612203aca2ad27a9916fd96af2682b7c3433778cadb16613</guid>
       <description>Univ. BERGAMO · Contratto di ricerca · 14/GSPS-06 · 21/12/2026 - alle ore 23:59</description>
+    </item>
+    <item>
+      <title>PROCEDURA COMPARATIVA PUBBLICA PER IL RECLUTAMENTO DI N. 5 RTD B, PRESSO I DIPARTIMENTI DI MEDICINA, CHIRURGIA E FARMACIA E DI SCIENZE UMANISTICHE E SOCIALI.</title>
+      <link>https://bandi.mur.gov.it/jobs.php/public/job/id_job/154367</link>
+      <guid isPermaLink="false">urn:matrella:bandi:8075f82dbdfe0783f66009c9e9fcc3f6f7ffb591c4bc229099ee3ed881c3dbd7</guid>
+      <description>Univ. SASSARI · RTD-B · 14/GSPS-05 · 21/12/2026 - alle ore 23:59</description>
     </item>
     <item>
       <title>n. 2 contratti di ricerca art. 22 L. 240/2010 - 2026CR15</title>
@@ -26,6 +32,12 @@
       <description>Univ. MILANO · Incarico post-doc · 14/GSPS-06 · 23/12/2026 - alle ore 12:00</description>
     </item>
     <item>
+      <title>Selezione pubblica per ricercatore a tempo determinato riservata ai sensi del D.M. 5 marzo 2026, n. 193</title>
+      <link>https://bandi.mur.gov.it/jobs.php/public/job/id_job/154704</link>
+      <guid isPermaLink="false">urn:matrella:bandi:ae573b89089b15ed9b4ef6d1d5571e369d5e57b8ed5af6d469071d8d08635940</guid>
+      <description>Univ. MILANO-BICOCCA · RTT · 14/GSPS-08 · 27/12/2026 - alle ore 23:59</description>
+    </item>
+    <item>
       <title>Oltre la campagna: minacce al discorso civico e all&#39;integrità elettorale in prospettiva comparata multi-paese (Mapping Italian News – Elections)</title>
       <link>https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321207</link>
       <guid isPermaLink="false">urn:matrella:bandi:ea310c1c2e9a7d53037f61f61d15080f939e4103cd837bd482a567ef020a7a37</guid>
@@ -36,6 +48,30 @@
       <link>https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321909</link>
       <guid isPermaLink="false">urn:matrella:bandi:c27187636bf09ae733ebd093ef3a623090a324fc0bb9c1b52d32facd7bc13b8f</guid>
       <description>Istituto Nazionale di Fisica Nucleare · Incarico post-doc · 14/GSPS-02 · 14/GSPS-08 · 31/12/2026 - alle ore 23:59</description>
+    </item>
+    <item>
+      <title>1 Ricercatore a tempo determinato in Tenure Track (RTT)</title>
+      <link>https://bandi.mur.gov.it/jobs.php/public/job/id_job/155290</link>
+      <guid isPermaLink="false">urn:matrella:bandi:7ea465bf7b52056141c348b7a987cb7dcc91361763ba7bcf9e57a223b88fdb2a</guid>
+      <description>ROMA &quot;La Sapienza&quot; · RTT · 14/GSPS-05 · 10/01/2027 - alle ore 23:59</description>
+    </item>
+    <item>
+      <title>Selezione pubblica per ricercatori a tempo determinato in Tenure Track (RTT), legge 240/2010, art. 24.</title>
+      <link>https://bandi.mur.gov.it/jobs.php/public/job/id_job/155276</link>
+      <guid isPermaLink="false">urn:matrella:bandi:9795a4e26a1e3867969a75d6b66ac0f4ba13fe43bc2b87df0a0bbe8534214fb8</guid>
+      <description>Univ. ROMA TRE · RTT · 14/GSPS-02 · 14/GSPS-05 · 11/01/2027 - alle ore 23:59</description>
+    </item>
+    <item>
+      <title>VALUTAZIONE COMPARATIVA A N. 1 POSTO DI RICERCATORE A TEMPO DETERMINATO L. 240/2010 – GSD 14/GSPS-05 (Sociologia generale), settore scientifico disciplinare GSPS-05/A (Sociologia generale) – Dipartimento di Psicologia e Scienze Cognitive</title>
+      <link>https://bandi.mur.gov.it/jobs.php/public/job/id_job/155386</link>
+      <guid isPermaLink="false">urn:matrella:bandi:48e33e0d13faff9831bac118db3e1519c5f847afdc360ab96a4a5336e11e7a11</guid>
+      <description>Univ. TRENTO · RTT · 14/GSPS-05 · 14/01/2027 - alle ore 12:00</description>
+    </item>
+    <item>
+      <title>1 Ricercatore a tempo determinato in Tenure Track (RTT)</title>
+      <link>https://bandi.mur.gov.it/jobs.php/public/job/id_job/155631</link>
+      <guid isPermaLink="false">urn:matrella:bandi:a864145138a27b334474e6dbed62dd21b2fe0c0b125400729a1b254d85584c2b</guid>
+      <description>ROMA &quot;La Sapienza&quot; · RTT · 14/GSPS-07 · 18/01/2027 - alle ore 23:59</description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:58:40.502Z",
+  "updatedAt": "2026-12-19T15:13:15.092Z",
   "items": [
     {
       "type": "Contratto di ricerca",
@@ -66,6 +66,83 @@
       "posti": 1,
       "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321909",
       "officialSearchUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-08&azione=cerca"
+    },
+    {
+      "type": "RTD-B",
+      "gsps": "14/GSPS-05",
+      "title": "PROCEDURA COMPARATIVA PUBBLICA PER IL RECLUTAMENTO DI N. 5 RTD B, PRESSO I DIPARTIMENTI DI MEDICINA, CHIRURGIA E FARMACIA E DI SCIENZE UMANISTICHE E SOCIALI.",
+      "institution": "Univ. SASSARI",
+      "deadline": "21/12/2026 - alle ore 23:59",
+      "testoScheda": "scade il 21/12/2026 - alle ore 23:59 Univ. SASSARI Titolo: PROCEDURA COMPARATIVA PUBBLICA PER IL RECLUTAMENTO DI N. 5 RTD B, PRESSO I DIPARTIMENTI DI MEDICINA, CHIRURGIA E FARMACIA E DI SCIENZE UMANISTICHE E SOCIALI. S.S.D. Malattie dell'apparato locomotore MEDS-19/A S.S.D. Neurologia MEDS-12/A S.S.D. Igiene generale e applicata MEDS-24/B",
+      "posti": null,
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154367",
+      "officialSearchUrl": "https://bandi.mur.gov.it/jobs.php/public/cercaJobs?jv_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-05&idqualifica=22&azione=cerca"
+    },
+    {
+      "type": "RTT",
+      "gsps": "14/GSPS-02",
+      "title": "Selezione pubblica per ricercatori a tempo determinato in Tenure Track (RTT), legge 240/2010, art. 24.",
+      "institution": "Univ. ROMA TRE",
+      "deadline": "11/01/2027 - alle ore 23:59",
+      "testoScheda": "scade il 11/01/2027 - alle ore 23:59 Univ. ROMA TRE Titolo: Selezione pubblica per ricercatori a tempo determinato in Tenure Track (RTT), legge 240/2010, art. 24. S.S.D. Diritto romano e fondamenti del diritto europeo GIUR-15/A S.S.D. Civiltà bizantina HELL-01/C S.S.D. Restauro dell'architettura CEAR-11/B S.S.D. Discipline dello spettacolo PEMM-01/A S.S.D. Lingua, traduzione e linguistica francese FRAN-01/B S.S.D. Sociologia generale GSPS-05/A S.S.D. Didattica e storia della fisica PHYS-06/B S.S.D. Economia aziendale ECON-06/A S.S.D. Sistemi di elaborazione delle informazioni IINF-05/A S.S.D. Glottologia e linguistica GLOT-01/A S.S.D. Mineralogia GEOS-01/A S.S.D. Scienza politica GSPS-02/A S.S.D. Politica economica ECON-02/A S.S.D. Scienza delle finanze ECON-03/A S.S.D. Estetica PHIL-04/A S.S.D. Composizione architettonica e urbana CEAR-09/A S.S.D. Statistica STAT-01/A",
+      "posti": null,
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155276",
+      "officialSearchUrl": "https://bandi.mur.gov.it/jobs.php/public/cercaJobs?jv_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-02&idqualifica=82&azione=cerca"
+    },
+    {
+      "type": "RTT",
+      "gsps": "14/GSPS-05",
+      "title": "1 Ricercatore a tempo determinato in Tenure Track (RTT)",
+      "institution": "ROMA \"La Sapienza\"",
+      "deadline": "10/01/2027 - alle ore 23:59",
+      "testoScheda": "scade il 10/01/2027 - alle ore 23:59 ROMA \"La Sapienza\" Titolo: 1 Ricercatore a tempo determinato in Tenure Track (RTT) S.S.D. Sociologia generale GSPS-05/A",
+      "posti": null,
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155290",
+      "officialSearchUrl": "https://bandi.mur.gov.it/jobs.php/public/cercaJobs?jv_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-05&idqualifica=82&azione=cerca"
+    },
+    {
+      "type": "RTT",
+      "gsps": "14/GSPS-05",
+      "title": "Selezione pubblica per ricercatori a tempo determinato in Tenure Track (RTT), legge 240/2010, art. 24.",
+      "institution": "Univ. ROMA TRE",
+      "deadline": "11/01/2027 - alle ore 23:59",
+      "testoScheda": "scade il 11/01/2027 - alle ore 23:59 Univ. ROMA TRE Titolo: Selezione pubblica per ricercatori a tempo determinato in Tenure Track (RTT), legge 240/2010, art. 24. S.S.D. Diritto romano e fondamenti del diritto europeo GIUR-15/A S.S.D. Civiltà bizantina HELL-01/C S.S.D. Restauro dell'architettura CEAR-11/B S.S.D. Discipline dello spettacolo PEMM-01/A S.S.D. Lingua, traduzione e linguistica francese FRAN-01/B S.S.D. Sociologia generale GSPS-05/A S.S.D. Didattica e storia della fisica PHYS-06/B S.S.D. Economia aziendale ECON-06/A S.S.D. Sistemi di elaborazione delle informazioni IINF-05/A S.S.D. Glottologia e linguistica GLOT-01/A S.S.D. Mineralogia GEOS-01/A S.S.D. Scienza politica GSPS-02/A S.S.D. Politica economica ECON-02/A S.S.D. Scienza delle finanze ECON-03/A S.S.D. Estetica PHIL-04/A S.S.D. Composizione architettonica e urbana CEAR-09/A S.S.D. Statistica STAT-01/A",
+      "posti": null,
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155276",
+      "officialSearchUrl": "https://bandi.mur.gov.it/jobs.php/public/cercaJobs?jv_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-05&idqualifica=82&azione=cerca"
+    },
+    {
+      "type": "RTT",
+      "gsps": "14/GSPS-05",
+      "title": "VALUTAZIONE COMPARATIVA A N. 1 POSTO DI RICERCATORE A TEMPO DETERMINATO L. 240/2010 – GSD 14/GSPS-05 (Sociologia generale), settore scientifico disciplinare GSPS-05/A (Sociologia generale) – Dipartimento di Psicologia e Scienze Cognitive",
+      "institution": "Univ. TRENTO",
+      "deadline": "14/01/2027 - alle ore 12:00",
+      "testoScheda": "scade il 14/01/2027 - alle ore 12:00 Univ. TRENTO Titolo: VALUTAZIONE COMPARATIVA A N. 1 POSTO DI RICERCATORE A TEMPO DETERMINATO L. 240/2010 – GSD 14/GSPS-05 (Sociologia generale), settore scientifico disciplinare GSPS-05/A (Sociologia generale) – Dipartimento di Psicologia e Scienze Cognitive S.S.D. Sociologia generale GSPS-05/A",
+      "posti": null,
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155386",
+      "officialSearchUrl": "https://bandi.mur.gov.it/jobs.php/public/cercaJobs?jv_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-05&idqualifica=82&azione=cerca"
+    },
+    {
+      "type": "RTT",
+      "gsps": "14/GSPS-07",
+      "title": "1 Ricercatore a tempo determinato in Tenure Track (RTT)",
+      "institution": "ROMA \"La Sapienza\"",
+      "deadline": "18/01/2027 - alle ore 23:59",
+      "testoScheda": "scade il 18/01/2027 - alle ore 23:59 ROMA \"La Sapienza\" Titolo: 1 Ricercatore a tempo determinato in Tenure Track (RTT) S.S.D. Sociologia del diritto e della devianza GSPS-07/B",
+      "posti": null,
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155631",
+      "officialSearchUrl": "https://bandi.mur.gov.it/jobs.php/public/cercaJobs?jv_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-07&idqualifica=82&azione=cerca"
+    },
+    {
+      "type": "RTT",
+      "gsps": "14/GSPS-08",
+      "title": "Selezione pubblica per ricercatore a tempo determinato riservata ai sensi del D.M. 5 marzo 2026, n. 193",
+      "institution": "Univ. MILANO-BICOCCA",
+      "deadline": "27/12/2026 - alle ore 23:59",
+      "testoScheda": "scade il 27/12/2026 - alle ore 23:59 Univ. MILANO-BICOCCA Titolo: Selezione pubblica per ricercatore a tempo determinato riservata ai sensi del D.M. 5 marzo 2026, n. 193 S.S.D. Sociologia dell'ambiente e del territorio GSPS-08/B",
+      "posti": null,
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154704",
+      "officialSearchUrl": "https://bandi.mur.gov.it/jobs.php/public/cercaJobs?jv_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-08&idqualifica=82&azione=cerca"
     }
   ]
 }

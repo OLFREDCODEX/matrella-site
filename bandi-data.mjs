@@ -1,6 +1,7 @@
 export const source = "https://methods-guards-backend.vercel.app/api/mur-bandi";
 export const portal = "https://bandi.mur.gov.it/";
 export const types = {
+  "RTD-A": "RTD-A", "RTD-B": "RTD-B", "RTD-PNRR": "RTD-PNRR", "RTT": "RTT",
   "Contratto di ricerca": "Research contract",
   "Incarico di ricerca": "Research appointment",
   "Incarico post-doc": "Postdoctoral appointment",
@@ -33,7 +34,7 @@ export function prepare(data) {
     const institution = raw.institution?.trim() || "";
     const deadline = raw.deadline?.trim() || "";
     const { date, time } = parseDeadline(deadline);
-    const key = JSON.stringify([normalized(title), normalized(institution), date ? date + "T" + time : normalized(deadline)]);
+    const key = officialUrl(raw.sourceUrl).includes("/id_job/") ? officialUrl(raw.sourceUrl) : JSON.stringify([normalized(title), normalized(institution), date ? date + "T" + time : normalized(deadline)]);
     if (!groups.has(key)) {
       groups.set(key, { key, title, institution, deadline, date, time, types: [], sectors: [], url: "" });
     }
@@ -58,7 +59,7 @@ export async function fetchCalls(timeoutMs = 8000) {
   if (!Array.isArray(data.items) || !Number.isFinite(Date.parse(data.updatedAt))) {
     throw new Error("Invalid MUR response");
   }
-  if (data.sources?.length !== 24 || data.sources.some(s => !s.reachable || !Number.isInteger(s.expected) || s.expected !== s.found) ||
+  if (data.sources?.length !== 56 || data.sources.some(s => !s.reachable || !Number.isInteger(s.expected) || s.expected !== s.found) ||
       data.sources.reduce((sum, s) => sum + s.found, 0) !== data.items.length) {
     throw new Error("Incomplete MUR results");
   }

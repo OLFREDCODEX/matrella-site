@@ -49,7 +49,7 @@ const feed = `<?xml version="1.0" encoding="UTF-8"?>
     <title>Bandi Area 14 GSPS | Alfredo Matrella</title>
     <link>https://www.matrella.it/bandi.html</link>
     <atom:link href="https://www.matrella.it/bandi.xml" rel="self" type="application/rss+xml"/>
-    <description>Contratti di ricerca, incarichi di ricerca e incarichi post-doc rilevati sul portale MUR.</description>
+    <description>Contratti di ricerca, incarichi di ricerca, incarichi post-doc e posti da ricercatore a tempo determinato (RTD e RTT) rilevati sul portale MUR.</description>
     <language>it</language>
     <lastBuildDate>${checked.toUTCString()}</lastBuildDate>
 ${entries}

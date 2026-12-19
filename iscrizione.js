@@ -16,7 +16,7 @@ function group(name,id,label){
   for(const opt of Array.from(document.getElementById(id).options).slice(1)){
     const row=document.createElement('label'),check=document.createElement('input');
     check.type='checkbox';check.name=name;check.checked=true;
-    check.value=name==='tipi'?['Contratto di ricerca','Incarico di ricerca','Incarico post-doc'][opt.index-1]:opt.value;
+    check.value=name==='tipi'?['Contratto di ricerca','Incarico di ricerca','Incarico post-doc','RTD-A','RTD-B','RTD-PNRR','RTT'][opt.index-1]:opt.value;
     row.append(check,' '+opt.textContent);row.style.display='inline-block';row.style.marginRight='1em';field.append(row);
   }
   form.append(field);

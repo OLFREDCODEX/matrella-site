@@ -1,4 +1,4 @@
-import { fetchCalls, prepare, types } from "./bandi-data.mjs";
+import { fetchCalls, prepare, types } from "./bandi-data.mjs?v=56";
 
 const en = document.documentElement.lang === "en";
 const t = (it, eng) => en ? eng : it;
@@ -50,7 +50,7 @@ function show(data) {
 try {
   let data;
   try {
-    data = await fetchCalls();
+    data = await fetchCalls(25000);
   } catch {
     const response = await fetch("/bandi-snapshot.json", { signal: AbortSignal.timeout(3000) });
     if (!response.ok) throw new Error("MUR snapshot unavailable");

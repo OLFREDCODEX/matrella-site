@@ -8,7 +8,7 @@
       history.replaceState(null, "", location.pathname + location.search);
     }
   </script>
-  <script type="module" src="/iscrizione.js"></script>
+  <script type="module" src="/iscrizione.js?v=56"></script>
   <style>
     .bandi-alert form{width:100%;min-width:0}
     .bandi-alert form fieldset{border:0;padding:0;margin:16px 0;min-width:0}
@@ -23,8 +23,8 @@
   <script defer src="cookie-consent.js"></script>
 <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bandi contratti di ricerca, incarichi e post-doc Area 14 GSPS | Alfredo Matrella</title>
-  <meta name="description" content="Monitora le scadenze dei bandi MUR Area 14 GSPS per contratti e incarichi di ricerca e incarichi post-doc. Filtra per tipologia e settore.">
+  <title>Bandi contratti di ricerca, incarichi, post-doc e ricercatori a tempo determinato Area 14 GSPS | Alfredo Matrella</title>
+  <meta name="description" content="Monitora le scadenze dei bandi MUR Area 14 GSPS per contratti e incarichi di ricerca, incarichi post-doc e posti da ricercatore a tempo determinato (RTD e RTT). Filtra per tipologia e settore.">
   <meta name="robots" content="index, follow" />
 
 
@@ -963,8 +963,8 @@ section::before {
   </style>
   <link rel="stylesheet" href="mobile-fixes.css" />
 <link rel="alternate" type="application/rss+xml" title="Bandi Area 14 GSPS" href="/bandi.xml">
-  <meta property="og:title" content="Bandi contratti di ricerca, incarichi e post-doc Area 14 GSPS | Alfredo Matrella">
-  <meta property="og:description" content="Monitora le scadenze dei bandi MUR Area 14 GSPS per contratti e incarichi di ricerca e incarichi post-doc. Filtra per tipologia e settore.">
+  <meta property="og:title" content="Bandi contratti di ricerca, incarichi, post-doc e ricercatori a tempo determinato Area 14 GSPS | Alfredo Matrella">
+  <meta property="og:description" content="Monitora le scadenze dei bandi MUR Area 14 GSPS per contratti e incarichi di ricerca, incarichi post-doc e posti da ricercatore a tempo determinato (RTD e RTT). Filtra per tipologia e settore.">
   <meta property="og:url" content="https://www.matrella.it/bandi.html">
   <meta property="og:image" content="https://www.matrella.it/images/social-card-it.jpg">
   <meta property="og:image:width" content="1200">
@@ -1015,7 +1015,7 @@ section::before {
     <section id="opportunita">
       <div class="mur-box">
         <h1>Bandi Area 14 GSPS</h1>
-        <p>Monitoraggio automatico dei bandi MUR per contratti di ricerca, incarichi di ricerca e incarichi post-doc, con due controlli programmati al giorno. Verifica requisiti e scadenze sul <a href="https://bandi.mur.gov.it/">portale ufficiale MUR</a>.</p>
+        <p>Monitoraggio automatico dei bandi MUR per contratti di ricerca, incarichi di ricerca, incarichi post-doc e posti da ricercatore a tempo determinato (RTD e RTT), con due controlli programmati al giorno. Verifica requisiti e scadenze sul <a href="https://bandi.mur.gov.it/">portale ufficiale MUR</a>.</p>
         <p><a href="/bandi.xml">Segui gli aggiornamenti via RSS</a> <span id="bandi-views" hidden style="color:var(--muted);font-size:.92rem;white-space:nowrap" title="Entrambe le lingue, con consenso alle statistiche"> · Visualizzazioni <strong></strong></span></p>
         <div class="bandi-alert">
           <div><strong>Avvisami quando esce un nuovo bando</strong>
@@ -1023,7 +1023,7 @@ section::before {
           <a class="btn primary" href="https://blogtrottr.com/?subscribe=https%3A%2F%2Fwww.matrella.it%2Fbandi.xml" rel="noreferrer">Iscriviti via email ↗</a>
         </div>
         <div class="bandi-filters" role="group" aria-label="Filtra i bandi">
-          <label>Tipologia<select id="bandi-type"><option value="">Tutte le tipologie</option><option>Contratto di ricerca</option><option>Incarico di ricerca</option><option>Incarico post-doc</option></select></label>
+          <label>Tipologia<select id="bandi-type"><option value="">Tutte le tipologie</option><option>Contratto di ricerca</option><option>Incarico di ricerca</option><option>Incarico post-doc</option><option>RTD-A</option><option>RTD-B</option><option>RTD-PNRR</option><option>RTT</option></select></label>
           <label>Settore GSPS<select id="bandi-sector"><option value="">Tutti i settori</option><option>14/GSPS-01</option><option>14/GSPS-02</option><option>14/GSPS-03</option><option>14/GSPS-04</option><option>14/GSPS-05</option><option>14/GSPS-06</option><option>14/GSPS-07</option><option>14/GSPS-08</option></select></label>
           <button type="button" id="bandi-reset">Azzera filtri</button>
           <output id="bandi-count" aria-live="polite"></output>
@@ -1036,6 +1036,13 @@ section::before {
           <p>Ente: Univ. BERGAMO</p>
           <p>Scadenza: 21 dicembre 2026 · 23:59</p>
           <a href="https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320651">Verifica sul portale MUR &rarr;</a>
+        </article>
+        <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">RTD-B</span> <span class="mur-bando-gsps">14/GSPS-05</span></div>
+          <h3>PROCEDURA COMPARATIVA PUBBLICA PER IL RECLUTAMENTO DI N. 5 RTD B, PRESSO I DIPARTIMENTI DI MEDICINA, CHIRURGIA E FARMACIA E DI SCIENZE UMANISTICHE E SOCIALI.</h3>
+          <p>Ente: Univ. SASSARI</p>
+          <p>Scadenza: 21 dicembre 2026 · 23:59</p>
+          <a href="https://bandi.mur.gov.it/jobs.php/public/job/id_job/154367">Verifica sul portale MUR &rarr;</a>
         </article>
         <article class="mur-bando">
           <div class="mur-bando-top"><span class="mur-bando-type">Contratto di ricerca</span> <span class="mur-bando-gsps">14/GSPS-06</span></div>
@@ -1052,6 +1059,13 @@ section::before {
           <a href="https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321365">Verifica sul portale MUR &rarr;</a>
         </article>
         <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">RTT</span> <span class="mur-bando-gsps">14/GSPS-08</span></div>
+          <h3>Selezione pubblica per ricercatore a tempo determinato riservata ai sensi del D.M. 5 marzo 2026, n. 193</h3>
+          <p>Ente: Univ. MILANO-BICOCCA</p>
+          <p>Scadenza: 27 dicembre 2026 · 23:59</p>
+          <a href="https://bandi.mur.gov.it/jobs.php/public/job/id_job/154704">Verifica sul portale MUR &rarr;</a>
+        </article>
+        <article class="mur-bando">
           <div class="mur-bando-top"><span class="mur-bando-type">Contratto di ricerca</span> <span class="mur-bando-gsps">14/GSPS-06</span></div>
           <h3>Oltre la campagna: minacce al discorso civico e all&#39;integrità elettorale in prospettiva comparata multi-paese (Mapping Italian News – Elections)</h3>
           <p>Ente: Univ. URBINO</p>
@@ -1064,6 +1078,34 @@ section::before {
           <p>Ente: Istituto Nazionale di Fisica Nucleare</p>
           <p>Scadenza: 31 dicembre 2026 · 23:59</p>
           <a href="https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321909">Verifica sul portale MUR &rarr;</a>
+        </article>
+        <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">RTT</span> <span class="mur-bando-gsps">14/GSPS-05</span></div>
+          <h3>1 Ricercatore a tempo determinato in Tenure Track (RTT)</h3>
+          <p>Ente: ROMA &quot;La Sapienza&quot;</p>
+          <p>Scadenza: 10 gennaio 2027 · 23:59</p>
+          <a href="https://bandi.mur.gov.it/jobs.php/public/job/id_job/155290">Verifica sul portale MUR &rarr;</a>
+        </article>
+        <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">RTT</span> <span class="mur-bando-gsps">14/GSPS-02</span> <span class="mur-bando-gsps">14/GSPS-05</span></div>
+          <h3>Selezione pubblica per ricercatori a tempo determinato in Tenure Track (RTT), legge 240/2010, art. 24.</h3>
+          <p>Ente: Univ. ROMA TRE</p>
+          <p>Scadenza: 11 gennaio 2027 · 23:59</p>
+          <a href="https://bandi.mur.gov.it/jobs.php/public/job/id_job/155276">Verifica sul portale MUR &rarr;</a>
+        </article>
+        <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">RTT</span> <span class="mur-bando-gsps">14/GSPS-05</span></div>
+          <h3>VALUTAZIONE COMPARATIVA A N. 1 POSTO DI RICERCATORE A TEMPO DETERMINATO L. 240/2010 – GSD 14/GSPS-05 (Sociologia generale), settore scientifico disciplinare GSPS-05/A (Sociologia generale) – Dipartimento di Psicologia e Scienze Cognitive</h3>
+          <p>Ente: Univ. TRENTO</p>
+          <p>Scadenza: 14 gennaio 2027 · 12:00</p>
+          <a href="https://bandi.mur.gov.it/jobs.php/public/job/id_job/155386">Verifica sul portale MUR &rarr;</a>
+        </article>
+        <article class="mur-bando">
+          <div class="mur-bando-top"><span class="mur-bando-type">RTT</span> <span class="mur-bando-gsps">14/GSPS-07</span></div>
+          <h3>1 Ricercatore a tempo determinato in Tenure Track (RTT)</h3>
+          <p>Ente: ROMA &quot;La Sapienza&quot;</p>
+          <p>Scadenza: 18 gennaio 2027 · 23:59</p>
+          <a href="https://bandi.mur.gov.it/jobs.php/public/job/id_job/155631">Verifica sul portale MUR &rarr;</a>
         </article>
         </div>
       </div>
@@ -1083,7 +1125,7 @@ section::before {
 
   <script type="module" src="/bandi-views.js"></script>
   <script src="/bandi-filters.js"></script>
-  <script type="module" src="/bandi.js?v=3"></script>
+  <script type="module" src="/bandi.js?v=56"></script>
 
 </body>
 </html>
