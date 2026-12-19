@@ -58,8 +58,9 @@ export async function fetchCalls(timeoutMs = 8000) {
   if (!Array.isArray(data.items) || !Number.isFinite(Date.parse(data.updatedAt))) {
     throw new Error("Invalid MUR response");
   }
-  if (data.sources?.length && data.sources.every((item) => item.reachable === false)) {
-    throw new Error("The MUR source is unavailable");
+  if (data.sources?.length !== 24 || data.sources.some(s => !s.reachable || !Number.isInteger(s.expected) || s.expected !== s.found) ||
+      data.sources.reduce((sum, s) => sum + s.found, 0) !== data.items.length) {
+    throw new Error("Incomplete MUR results");
   }
   return data;
 }

@@ -6,36 +6,36 @@
     <atom:link href="https://www.matrella.it/bandi.xml" rel="self" type="application/rss+xml"/>
     <description>Contratti di ricerca, incarichi di ricerca e incarichi post-doc rilevati sul portale MUR.</description>
     <language>it</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:18:11 GMT</lastBuildDate>
-    <item>
-      <title>n. 22 incarichi post-doc art. 22bis L. 240/2010 - 2026IPD17</title>
-      <link>https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-05&amp;azione=cerca</link>
-      <guid isPermaLink="false">urn:matrella:bandi:b34b780aae765b9dc2e36d37ae644faef3dabd6c21682fd9615ad11ebc21ded8</guid>
-      <description>Univ. PADOVA · Incarico post-doc · 14/GSPS-05 · 14/GSPS-06 · 14/GSPS-07 · 18/12/2026 - alle ore 13:00</description>
-    </item>
+    <lastBuildDate>Sat, 19 Dec 2026 08:08:55 GMT</lastBuildDate>
     <item>
       <title>Procedura pubblica di selezione per 6 contratti di ricerca</title>
-      <link>https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-06&amp;azione=cerca</link>
+      <link>https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320651</link>
       <guid isPermaLink="false">urn:matrella:bandi:e2e41eb965283a59612203aca2ad27a9916fd96af2682b7c3433778cadb16613</guid>
       <description>Univ. BERGAMO · Contratto di ricerca · 14/GSPS-06 · 21/12/2026 - alle ore 23:59</description>
     </item>
     <item>
       <title>n. 2 contratti di ricerca art. 22 L. 240/2010 - 2026CR15</title>
-      <link>https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-06&amp;azione=cerca</link>
+      <link>https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320904</link>
       <guid isPermaLink="false">urn:matrella:bandi:0c9400031fb27ca72df770528f5491a17af28d2fcb1a4b8d5508d5bbf361a6ff</guid>
       <description>Univ. PADOVA · Contratto di ricerca · 14/GSPS-06 · 22/12/2026 - alle ore 13:00</description>
     </item>
     <item>
       <title>Incarico post-doc art. 22-bis L. 240/2010</title>
-      <link>https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-06&amp;azione=cerca</link>
+      <link>https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321365</link>
       <guid isPermaLink="false">urn:matrella:bandi:3cec09b0dbcfbd70a2e2e3f56baf0caa3f74092cd1631ff4d59c1f3001ee4679</guid>
       <description>Univ. MILANO · Incarico post-doc · 14/GSPS-06 · 23/12/2026 - alle ore 12:00</description>
     </item>
     <item>
       <title>Oltre la campagna: minacce al discorso civico e all&#39;integrità elettorale in prospettiva comparata multi-paese (Mapping Italian News – Elections)</title>
-      <link>https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&amp;bb_type_code=%25&amp;idgsd24=14%2FGSPS-06&amp;azione=cerca</link>
+      <link>https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321207</link>
       <guid isPermaLink="false">urn:matrella:bandi:ea310c1c2e9a7d53037f61f61d15080f939e4103cd837bd482a567ef020a7a37</guid>
       <description>Univ. URBINO · Contratto di ricerca · 14/GSPS-06 · 30/12/2026 - alle ore 23:59</description>
+    </item>
+    <item>
+      <title>Supporto alla gestione del progetto, della qualità e dei rapporti con le aziende e il settore privato.</title>
+      <link>https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321909</link>
+      <guid isPermaLink="false">urn:matrella:bandi:c27187636bf09ae733ebd093ef3a623090a324fc0bb9c1b52d32facd7bc13b8f</guid>
+      <description>Istituto Nazionale di Fisica Nucleare · Incarico post-doc · 14/GSPS-02 · 14/GSPS-08 · 31/12/2026 - alle ore 23:59</description>
     </item>
   </channel>
 </rss>
