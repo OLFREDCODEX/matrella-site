@@ -1,22 +1,9 @@
 import { fetchCalls, prepare, types } from "./bandi-data.mjs";
 
-// TODO: Set the public POST endpoint for the chosen newsletter provider.
-const NEWSLETTER_ENDPOINT = "";
-
-const newsletterTemplate = document.querySelector("#bandi-newsletter-template");
-if (newsletterTemplate && NEWSLETTER_ENDPOINT.trim()) {
-  const newsletter = newsletterTemplate.content.querySelector("#bandi-newsletter");
-  newsletter.action = NEWSLETTER_ENDPOINT.trim();
-  newsletter.querySelector("fieldset").disabled = false;
-  newsletterTemplate.replaceWith(newsletterTemplate.content);
-}
-
 const en = document.documentElement.lang === "en";
 const t = (it, eng) => en ? eng : it;
 const status = document.querySelector("#mur-status");
 const list = document.querySelector("#mur-bandi-list");
-const typeFilter = document.querySelector("#bandi-type");
-const sectorFilter = document.querySelector("#bandi-sector");
 const day = 86400000;
 const today = Date.parse(new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Rome" }).format(new Date()));
 const typeLabel = (type) => en ? types[type] || type : type;
@@ -49,34 +36,15 @@ function renderCall(item) {
   return card;
 }
 
-function populate(select, values, label) {
-  for (const value of values) select.add(new Option(label(value), value));
-}
-
 function show(data) {
   const items = prepare(data).filter((item) => !item.date || Date.parse(item.date) >= today);
   const lastChecked = t("Ultimo controllo: ", "Last checked: ") + dateLabel(data.updatedAt);
   const preview = list.dataset.mode === "preview";
-  const update = () => {
-    const visible = preview ? items.filter((item) => item.date).slice(0, 3) : items.filter((item) =>
-      (!typeFilter.value || item.types.includes(typeFilter.value)) &&
-      (!sectorFilter.value || item.sectors.includes(sectorFilter.value)));
-    list.replaceChildren(...visible.map(renderCall));
-    status.textContent = lastChecked;
-    if (!visible.length && !preview) {
-      const message = element("p", t("Nessun bando corrispondente", "No matching calls"));
-      message.setAttribute("role", "status");
-      list.append(message);
-    }
-    if (preview && visible.length) document.querySelector("#liveTrack .live-text").textContent = visible[0].title;
-  };
-  if (!preview) {
-    populate(typeFilter, Object.keys(types), typeLabel);
-    populate(sectorFilter, [...new Set(items.flatMap((item) => item.sectors))].sort(), (sector) => sector);
-    for (const filter of [typeFilter, sectorFilter]) filter.addEventListener("change", update);
-    typeFilter.closest(".bandi-filters").hidden = false;
-  }
-  update();
+  const visible = preview ? items.filter((item) => item.date).slice(0, 3) : items;
+  list.replaceChildren(...visible.map(renderCall));
+  status.textContent = lastChecked;
+  if (!preview) list.dispatchEvent(new Event("bandi-updated"));
+  if (preview && visible.length) document.querySelector("#liveTrack .live-text").textContent = visible[0].title;
 }
 
 try {
