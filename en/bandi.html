@@ -997,7 +997,7 @@ section::before {
       <div class="mur-box">
         <h1>Area 14 GSPS research calls</h1>
         <p>Research contracts, research appointments and postdoctoral calls are checked automatically about every three days. Verify requirements and deadlines on the <a href="https://bandi.mur.gov.it/">official MUR portal</a>.</p>
-        <p><a href="/bandi.xml">Follow updates via RSS</a></p>
+        <p><a href="/bandi.xml">Follow updates via RSS</a> <span id="bandi-views" hidden style="color:var(--muted);font-size:.92rem;white-space:nowrap" title="Both languages, with analytics consent"> · Views <strong></strong></span></p>
         <div class="bandi-filters" hidden>
           <label>Type <select id="bandi-type"><option value="">All types</option></select></label>
           <label>GSPS field <select id="bandi-sector"><option value="">All fields</option></select></label>
@@ -1068,6 +1068,7 @@ section::before {
   <a href="/en/transparency.html#cookie" data-cookie-preferences>Cookie preferences</a>
 </footer>
 
+  <script type="module" src="/bandi-views.js"></script>
   <script type="module" src="/bandi.js"></script>
 
 </body>
