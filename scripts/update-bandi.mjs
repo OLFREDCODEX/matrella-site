@@ -8,7 +8,11 @@ const snapshot = process.argv.includes("--snapshot");
 async function loadCalls() {
   for (let attempt = 1; ; attempt++) {
     try {
-      return await fetchCalls(45000);
+      const data = await fetchCalls(45000);
+      if (process.env.GITHUB_ACTIONS && data.archived !== true) {
+        throw new Error("Salvataggio della rilevazione su Supabase non confermato");
+      }
+      return data;
     } catch (error) {
       const message = `MUR (${attempt}/3): ${error.name} ${error.message} ${error.cause?.code || ""}`;
       console.error(message);
