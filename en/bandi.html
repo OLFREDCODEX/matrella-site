@@ -1,6 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta name="bandi-newsletter" content="https://methods-guards-backend.vercel.app/api/newsletter">
+  <script>
+    if (/^#(confirm|stop)=[a-f0-9.-]+$/.test(location.hash)) {
+      window.bandiAction = location.hash;
+      history.replaceState(null, "", location.pathname + location.search);
+    }
+  </script>
+  <script type="module" src="/iscrizione.js"></script>
+  <style>
+    .bandi-alert form{width:100%;min-width:0}
+    .bandi-alert form fieldset{border:0;padding:0;margin:16px 0;min-width:0}
+    .bandi-alert form legend{font-weight:bold;padding:0;margin-bottom:6px}
+    .bandi-alert form input,.bandi-alert form select{font:inherit;accent-color:var(--ink)}
+    .bandi-alert form input[type=email],.bandi-alert form select{border:1px solid #97aabe;border-radius:8px;padding:8px;max-width:100%;background:white;color:var(--ink)}
+    .bandi-alert form label{line-height:2}
+    .bandi-alert form button{cursor:pointer;margin-top:12px;font:inherit}
+    .bandi-alert details{width:100%}
+    .bandi-alert summary{cursor:pointer;font-weight:700}
+  </style>
   <script defer src="../cookie-consent.js"></script>
 <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
