@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:08:55.180Z",
+  "updatedAt": "2026-12-19T10:58:40.502Z",
   "items": [
     {
       "type": "Contratto di ricerca",
@@ -7,6 +7,8 @@
       "title": "Procedura pubblica di selezione per 6 contratti di ricerca",
       "institution": "Univ. BERGAMO",
       "deadline": "21/12/2026 - alle ore 23:59",
+      "testoScheda": "scade il 21/12/2026 - alle ore 23:59 Univ. BERGAMO Titolo: Procedura pubblica di selezione per 6 contratti di ricerca Settore ECON-07/A Economia e gestione delle imprese Settore GIUR-06/A Diritto amministrativo e pubblico Settore ECON-06/A Economia aziendale Settore IINF-05/A Sistemi di elaborazione delle informazioni Settore GSPS-06/A Sociologia dei processi culturali e comunicativi Settore PEMM-01/B Cinema, fotografia, radio, televisione e media digitali",
+      "posti": null,
       "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320651",
       "officialSearchUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-06&azione=cerca"
     },
@@ -16,6 +18,8 @@
       "title": "n. 2 contratti di ricerca art. 22 L. 240/2010 - 2026CR15",
       "institution": "Univ. PADOVA",
       "deadline": "22/12/2026 - alle ore 13:00",
+      "testoScheda": "scade il 22/12/2026 - alle ore 13:00 Univ. PADOVA Titolo: n. 2 contratti di ricerca art. 22 L. 240/2010 - 2026CR15 Settore GSPS-06/A Sociologia dei processi culturali e comunicativi Settore GEOS-01/B Petrologia Numero posti: 2",
+      "posti": 2,
       "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320904",
       "officialSearchUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-06&azione=cerca"
     },
@@ -25,6 +29,8 @@
       "title": "Oltre la campagna: minacce al discorso civico e all'integrità elettorale in prospettiva comparata multi-paese (Mapping Italian News – Elections)",
       "institution": "Univ. URBINO",
       "deadline": "30/12/2026 - alle ore 23:59",
+      "testoScheda": "scade il 30/12/2026 - alle ore 23:59 Univ. URBINO Titolo: Oltre la campagna: minacce al discorso civico e all'integrità elettorale in prospettiva comparata multi-paese (Mapping Italian News – Elections) Settore GSPS-06/A Sociologia dei processi culturali e comunicativi Numero posti: 1",
+      "posti": 1,
       "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321207",
       "officialSearchUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-06&azione=cerca"
     },
@@ -34,6 +40,8 @@
       "title": "Supporto alla gestione del progetto, della qualità e dei rapporti con le aziende e il settore privato.",
       "institution": "Istituto Nazionale di Fisica Nucleare",
       "deadline": "31/12/2026 - alle ore 23:59",
+      "testoScheda": "scade il 31/12/2026 - alle ore 23:59 Istituto Nazionale di Fisica Nucleare Titolo: Supporto alla gestione del progetto, della qualità e dei rapporti con le aziende e il settore privato. Numero posti: 1",
+      "posti": 1,
       "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321909",
       "officialSearchUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-02&azione=cerca"
     },
@@ -43,6 +51,8 @@
       "title": "Incarico post-doc art. 22-bis L. 240/2010",
       "institution": "Univ. MILANO",
       "deadline": "23/12/2026 - alle ore 12:00",
+      "testoScheda": "scade il 23/12/2026 - alle ore 12:00 Univ. MILANO Titolo: Incarico post-doc art. 22-bis L. 240/2010 Settore GSPS-06/A Sociologia dei processi culturali e comunicativi Numero posti: 1",
+      "posti": 1,
       "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321365",
       "officialSearchUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-06&azione=cerca"
     },
@@ -52,6 +62,8 @@
       "title": "Supporto alla gestione del progetto, della qualità e dei rapporti con le aziende e il settore privato.",
       "institution": "Istituto Nazionale di Fisica Nucleare",
       "deadline": "31/12/2026 - alle ore 23:59",
+      "testoScheda": "scade il 31/12/2026 - alle ore 23:59 Istituto Nazionale di Fisica Nucleare Titolo: Supporto alla gestione del progetto, della qualità e dei rapporti con le aziende e il settore privato. Numero posti: 1",
+      "posti": 1,
       "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321909",
       "officialSearchUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-08&azione=cerca"
     }
