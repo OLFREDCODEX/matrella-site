@@ -57,6 +57,7 @@ ${entries}
 </rss>
 `;
 
+let listingsChanged = false;
 for (const en of [false, true]) {
   const t = (it, eng) => en ? eng : it;
   const locale = t("it-IT", "en-GB");
@@ -81,11 +82,31 @@ for (const en of [false, true]) {
     const listPattern = home
       ? /(<div id="mur-bandi-list"[^>]*>)[\s\S]*?(<\/div>\s*<p><a)/
       : /(<div id="mur-bandi-list"[^>]*>)[\s\S]*?(<\/div>\s*<\/div>\s*<\/section>)/;
+    if (!home) {
+      const match = html.match(listPattern);
+      if (!match) throw new Error("Elenco bandi assente in " + file);
+      const previous = match[0].slice(match[1].length, -match[2].length);
+      const normalize = value => value.trim().replace(/\r\n/g, "\n");
+      if (normalize(previous) !== normalize(cards)) listingsChanged = true;
+    }
     const updated = html
       .replace(/(<p id="mur-status"[^>]*>)[\s\S]*?(<\/p>)/, (_, start, end) => start + escape(checkedLabel) + end)
       .replace(listPattern, (_, start, end) => start + "\n        " + cards + "\n        " + end);
     await writeFile(file, updated);
   }
+}
+if (listingsChanged) {
+  const day = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Rome" }).format(checked);
+  const sitemap = local("sitemap.xml");
+  let xml = await readFile(sitemap, "utf8");
+  for (const page of ["bandi.html", "en/bandi.html"]) {
+    const loc = "<loc>https://www.matrella.it/" + page + "</loc>";
+    if (!xml.includes(loc)) throw new Error("URL mancante in sitemap: " + page);
+    const pos = xml.indexOf(loc) + loc.length;
+    xml = xml.slice(0, pos) + "<lastmod>" + day + "</lastmod>" +
+      xml.slice(pos).replace(/^\s*<lastmod>[^<]*<\/lastmod>/, "");
+  }
+  await writeFile(sitemap, xml);
 }
 await writeFile(local("bandi.xml"), feed);
 await writeFile(local("bandi-snapshot.json"), JSON.stringify({ updatedAt: data.updatedAt, items: data.items }, null, 2) + "\n");
