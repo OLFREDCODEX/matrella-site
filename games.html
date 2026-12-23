@@ -8,7 +8,13 @@
 <meta property="og:title" content="Missione: Caccia all'errore | Alfredo Matrella">
 <meta property="og:description" content="Tre sfide di metodologia della ricerca sociale: trova le 17 criticità nascoste tra dati, questionario e report.">
 <meta property="og:url" content="https://www.matrella.it/games.html">
-<meta property="og:image" content="https://www.matrella.it/images/social-card-it.jpg">
+<meta property="og:image" content="https://www.matrella.it/images/games-social-it.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Missione: Caccia all’errore. Regge o non regge? Il 60% di tutti i dipendenti è soddisfatto del lavoro. 80 rispondenti su 400 dipendenti; 48 soddisfatti.">
+<meta name="twitter:image" content="https://www.matrella.it/images/games-social-it.jpg">
+<meta name="twitter:image:alt" content="Missione: Caccia all’errore. Regge o non regge? Il 60% di tutti i dipendenti è soddisfatto del lavoro. 80 rispondenti su 400 dipendenti; 48 soddisfatti.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://www.matrella.it/games.html">
 <link rel="alternate" hreflang="it" href="https://www.matrella.it/games.html">
@@ -30,6 +36,7 @@
 .site-footer{font-size:.84rem;color:var(--muted);max-width:1120px;padding:20px 14px;margin:0 auto 15px}.site-footer a:hover{text-decoration:underline}.game-note{text-align:center;color:var(--muted);font-size:.84rem;margin:26px 0 0}.game-hero{background:linear-gradient(180deg,#f1ede4,#f7f5ef);color:var(--ink);border-bottom:1px solid var(--line);padding:40px 0 32px}.game-hero .brand{color:#355c7d}.game-hero p{color:#4b5563}.game-hero h1{font-size:clamp(2.4rem,5vw,4.2rem);letter-spacing:-.055em;font-weight:800}.site-menu a,.logo,.language-switch a{color:inherit;text-decoration:none}.site-menu a:hover{color:var(--accent)}body>header{position:sticky;top:0;z-index:20;background:rgba(247,245,239,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.nav{width:min(1120px,92%);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}.logo{font-weight:800;letter-spacing:-.04em;font-size:1.15rem;white-space:nowrap}.logo span{color:var(--accent)}.site-menu>ul{display:flex;gap:clamp(8px,1.3vw,18px);list-style:none;padding:0;margin:0;align-items:center;color:#475569;font-size:.92rem;font-weight:600}.site-menu>ul>li{white-space:nowrap}.site-menu .research-links{display:flex;list-style:none}.language-switch{display:inline-flex;align-items:center;gap:6px;padding:6px 8px;border:1px solid var(--line);border-radius:999px;background:#ffffffa0;color:#475569;font-size:.82rem;font-weight:800;white-space:nowrap}.language-switch a,.language-switch span{padding:2px 6px;border-radius:999px}.language-switch .active{background:var(--ink);color:#fff}.nav-toggle{display:none}.nav-toggle span{width:18px;height:2px;background:var(--ink);display:block;position:relative}.nav-toggle span:before,.nav-toggle span:after{content:'';position:absolute;left:0;width:18px;height:2px;background:var(--ink)}.nav-toggle span:before{top:-6px}.nav-toggle span:after{top:6px}.nav-toggle{border:1px solid var(--line);border-radius:999px;background:white;width:42px;height:42px;align-items:center;justify-content:center}.panel{box-shadow:0 6px 24px #172a380b}.tab.active,.choice.selected{border-color:var(--accent)}.game-hero+.main{width:100%}.progressbar>div{background:var(--accent)}
 @media(max-width:980px){.nav{width:calc(100% - 28px);padding:12px 0}.logo{font-size:1rem}.nav-toggle{display:flex;margin-left:auto}.site-menu>ul{display:none}.nav.nav-open .site-menu>ul{display:flex;position:absolute;top:100%;left:14px;right:14px;flex-direction:column;align-items:stretch;gap:0;max-height:70vh;overflow:auto;background:white;border:1px solid var(--line);border-radius:15px;box-shadow:0 16px 32px #1f29331a;padding:10px}.site-menu>ul>li>a{display:block;padding:12px 10px}.site-menu .research-links{display:flex;flex-direction:column}.language-switch{font-size:.78rem}}
 
+.game-cta{margin:18px 0 0;padding-top:14px;border-top:1px solid #cbd9dc;color:var(--ink);font-size:.92rem}.game-cta a{color:var(--accent);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -85,79 +92,388 @@
 <script>
 'use strict';
 const matrix = [
-  ['P01',34,1,5,2,4,'Amministrazione'],['P02',51,2,5,0,3,'Operazioni'],['P03',17,1,4,1,2,'Vendite'],['P04',42,3,3,5,4,'Amministrazione'],['P05',28,2,5,3,6,'Operazioni'],['P06',65,1,4,'O',5,'Vendite'],['P07',39,4,5,2,3,'Operazioni'],['P02',23,2,5,5,1,'Vendite'],['P09',46,1,0,0,3,'Amministrazione'],['P10',57,3,5,1,2,'Operazioni ']
+ [
+  "P01",
+  34,
+  1,
+  5,
+  2,
+  4,
+  "Amministrazione"
+ ],
+ [
+  "P02",
+  51,
+  2,
+  5,
+  0,
+  3,
+  "Operazioni"
+ ],
+ [
+  "P03",
+  17,
+  1,
+  4,
+  1,
+  2,
+  "Vendite"
+ ],
+ [
+  "P04",
+  42,
+  3,
+  3,
+  5,
+  4,
+  "Amministrazione"
+ ],
+ [
+  "P05",
+  28,
+  2,
+  5,
+  3,
+  6,
+  "Operazioni"
+ ],
+ [
+  "P06",
+  65,
+  1,
+  4,
+  "O",
+  5,
+  "Vendite"
+ ],
+ [
+  "P07",
+  39,
+  4,
+  5,
+  2,
+  3,
+  "Operazioni"
+ ],
+ [
+  "P02",
+  23,
+  2,
+  5,
+  5,
+  1,
+  "Vendite"
+ ],
+ [
+  "P09",
+  46,
+  1,
+  0,
+  0,
+  3,
+  "Amministrazione"
+ ],
+ [
+  "P10",
+  57,
+  3,
+  5,
+  1,
+  2,
+  "Operazioni "
+ ]
 ];
-const cols=['ID','Età','Contratto','Giorni lavorati','Giorni da remoto','Soddisfazione','Reparto'];
+const cols=["ID","Età","Contratto","Giorni lavorati","Giorni da remoto","Soddisfazione","Reparto"];
 const itemCards=[
- {"id":"q1","text":"Nelle ultime quattro settimane, hai rispettato tutte le scadenze lavorative previste?","detail":"Sì · No · Non applicabile (nessuna scadenza nel periodo)"},
- {"id":"q2","text":"Nel complesso, quanto sei soddisfatto o insoddisfatto della retribuzione e della flessibilità oraria?","detail":"Molto insoddisfatto · Abbastanza insoddisfatto · Né soddisfatto né insoddisfatto · Abbastanza soddisfatto · Molto soddisfatto"},
- {"id":"q3","text":"Quanto sei d’accordo con l’ottima decisione dell’azienda di introdurre il lavoro da remoto?","detail":"Del tutto in disaccordo · Abbastanza in disaccordo · Né d’accordo né in disaccordo · Abbastanza d’accordo · Del tutto d’accordo"},
- {id:'q4',text:'Quante ore hai lavorato la scorsa settimana?',detail:'0–10 · 10–20 · 20–30 · 30–40 · Oltre 40'},
- {"id":"q5","text":"Nelle ultime quattro settimane, con quale frequenza hai incontrato difficoltà tecniche sul lavoro?","detail":"Del tutto in disaccordo · Abbastanza in disaccordo · Né d’accordo né in disaccordo · Abbastanza d’accordo · Del tutto d’accordo"},
- {"id":"q6","text":"Nel complesso, quanto sei soddisfatto o insoddisfatto degli strumenti digitali che utilizzi per il lavoro?","detail":"Molto insoddisfatto · Né soddisfatto né insoddisfatto · Abbastanza soddisfatto · Soddisfatto · Molto soddisfatto"},
- {id:'q7',text:'Tra gli ultimi sette giorni, in quanti hai lavorato da remoto?',detail:'0 (nessun giorno) · 1 · 2 · 3 · 4 · 5 · 6 · 7 (tutti e sette)'},
- {"id":"q8","text":"Pensando alle comunicazioni ricevute dal tuo responsabile diretto nelle ultime quattro settimane, quanto ti è stato chiaro il loro contenuto?","detail":"Per nulla chiaro · Poco chiaro · Abbastanza chiaro · Molto chiaro · Del tutto chiaro · Non applicabile (nessuna comunicazione ricevuta o nessun responsabile diretto)"}
+ {
+  "id": "q1",
+  "text": "Nelle ultime quattro settimane, hai rispettato tutte le scadenze lavorative previste?",
+  "detail": "Sì · No · Non applicabile (nessuna scadenza nel periodo)"
+ },
+ {
+  "id": "q2",
+  "text": "Nel complesso, quanto sei soddisfatto o insoddisfatto della retribuzione e della flessibilità oraria?",
+  "detail": "Molto insoddisfatto · Abbastanza insoddisfatto · Né soddisfatto né insoddisfatto · Abbastanza soddisfatto · Molto soddisfatto"
+ },
+ {
+  "id": "q3",
+  "text": "Quanto sei d’accordo con l’ottima decisione dell’azienda di introdurre il lavoro da remoto?",
+  "detail": "Del tutto in disaccordo · Abbastanza in disaccordo · Né d’accordo né in disaccordo · Abbastanza d’accordo · Del tutto d’accordo"
+ },
+ {
+  "id": "q4",
+  "text": "Quante ore hai lavorato la scorsa settimana?",
+  "detail": "0–10 · 10–20 · 20–30 · 30–40 · Oltre 40"
+ },
+ {
+  "id": "q5",
+  "text": "Nelle ultime quattro settimane, con quale frequenza hai incontrato difficoltà tecniche sul lavoro?",
+  "detail": "Del tutto in disaccordo · Abbastanza in disaccordo · Né d’accordo né in disaccordo · Abbastanza d’accordo · Del tutto d’accordo"
+ },
+ {
+  "id": "q6",
+  "text": "Nel complesso, quanto sei soddisfatto o insoddisfatto degli strumenti digitali che utilizzi per il lavoro?",
+  "detail": "Molto insoddisfatto · Né soddisfatto né insoddisfatto · Abbastanza soddisfatto · Soddisfatto · Molto soddisfatto"
+ },
+ {
+  "id": "q7",
+  "text": "Tra gli ultimi sette giorni, in quanti hai lavorato da remoto?",
+  "detail": "0 (nessun giorno) · 1 · 2 · 3 · 4 · 5 · 6 · 7 (tutti e sette)"
+ },
+ {
+  "id": "q8",
+  "text": "Pensando alle comunicazioni ricevute dal tuo responsabile diretto nelle ultime quattro settimane, quanto ti è stato chiaro il loro contenuto?",
+  "detail": "Per nulla chiaro · Poco chiaro · Abbastanza chiaro · Molto chiaro · Del tutto chiaro · Non applicabile (nessuna comunicazione ricevuta o nessun responsabile diretto)"
+ }
 ];
 const reportCards=[
- {id:'r1',text:'Il 60% di tutti i dipendenti è soddisfatto del lavoro.',detail:'Evidenza: questionario volontario, 80 rispondenti su 400 dipendenti; 48 rispondenti soddisfatti.'},
- {"id":"r2","text":"La quota di rispondenti soddisfatti è aumentata di 10 punti percentuali tra le due rilevazioni.","detail":"Evidenza: quota soddisfatti tra i rispondenti: 40% a giugno, 50% a dicembre; rilevazioni distinte con la stessa definizione di soddisfazione."},
- {id:'r3',text:'Il lavoro da remoto causa un aumento del benessere.',detail:'Evidenza: correlazione positiva r = 0,40 tra giorni da remoto e benessere, rilevati nella stessa survey.'},
- {id:'r4',text:'Il 30% degli 80 rispondenti ha seguito un corso di formazione.',detail:'Evidenza: alla domanda hanno risposto 60 persone; 18 hanno dichiarato di aver seguito un corso. Le altre 20 non hanno risposto.'},
- {"id":"r5","text":"Il numero medio di giorni di lavoro da remoto dichiarato dagli 80 rispondenti è 2,1.","detail":"Evidenza: ciascuno degli 80 rispondenti ha indicato il numero di giorni da remoto nella settimana osservata; somma dei giorni = 168."},
- {id:'r6',text:'Un punteggio medio di 4,1 su 5 significa che l’82% dei rispondenti è soddisfatto.',detail:'Evidenza: è nota soltanto la media; manca la distribuzione delle risposte.'},
- {id:'r7',text:'Tra i rispondenti, la quota di soddisfatti del reparto A supera quella del reparto B di 2 punti percentuali; la significatività della differenza non è stata valutata.',detail:'Evidenza: tra i rispondenti, 62% (A) e 60% (B) soddisfatti.'},
- {"id":"r8","text":"La diminuzione relativa della quota di insoddisfatti è del 5%.","detail":"Evidenza: quota tra i rispondenti passata dal 20% al 15%."}
+ {
+  "id": "r1",
+  "text": "Il 60% di tutti i dipendenti è soddisfatto del lavoro.",
+  "detail": "Evidenza: questionario volontario, 80 rispondenti su 400 dipendenti; 48 rispondenti soddisfatti."
+ },
+ {
+  "id": "r2",
+  "text": "La quota di rispondenti soddisfatti è aumentata di 10 punti percentuali tra le due rilevazioni.",
+  "detail": "Evidenza: quota soddisfatti tra i rispondenti: 40% a giugno, 50% a dicembre; rilevazioni distinte con la stessa definizione di soddisfazione."
+ },
+ {
+  "id": "r3",
+  "text": "Il lavoro da remoto causa un aumento del benessere.",
+  "detail": "Evidenza: correlazione positiva r = 0,40 tra giorni da remoto e benessere, rilevati nella stessa survey."
+ },
+ {
+  "id": "r4",
+  "text": "Il 30% degli 80 rispondenti ha seguito un corso di formazione.",
+  "detail": "Evidenza: alla domanda hanno risposto 60 persone; 18 hanno dichiarato di aver seguito un corso. Le altre 20 non hanno risposto."
+ },
+ {
+  "id": "r5",
+  "text": "Il numero medio di giorni di lavoro da remoto dichiarato dagli 80 rispondenti è 2,1.",
+  "detail": "Evidenza: ciascuno degli 80 rispondenti ha indicato il numero di giorni da remoto nella settimana osservata; somma dei giorni = 168."
+ },
+ {
+  "id": "r6",
+  "text": "Un punteggio medio di 4,1 su 5 significa che l’82% dei rispondenti è soddisfatto.",
+  "detail": "Evidenza: è nota soltanto la media; manca la distribuzione delle risposte."
+ },
+ {
+  "id": "r7",
+  "text": "Tra i rispondenti, la quota di soddisfatti del reparto A supera quella del reparto B di 2 punti percentuali; la significatività della differenza non è stata valutata.",
+  "detail": "Evidenza: tra i rispondenti, 62% (A) e 60% (B) soddisfatti."
+ },
+ {
+  "id": "r8",
+  "text": "La diminuzione relativa della quota di insoddisfatti è del 5%.",
+  "detail": "Evidenza: quota tra i rispondenti passata dal 20% al 15%."
+ }
 ];
 const challenges=[
- {tab:'Matrice dei dati',title:'1. La matrice imperfetta',description:'Verifica i valori rispetto al dizionario dei dati. Se due celle sono coinvolte nella stessa incongruenza (ID duplicato o relazione fra variabili), selezionarne una è sufficiente. Non segnalare valori insoliti ma validi. Con l’ispezione puoi controllare il tipo e la lunghezza dei valori.',kind:'matrix',hints:['Controlla l’univocità degli identificativi e i domini ammissibili.','Almeno una criticità si vede soltanto confrontando due colonne della stessa riga.','Verifica anche il tipo dei valori numerici e la corrispondenza esatta delle etichette con il dizionario.'],issues:[
-  {keys:['m-1-0','m-7-0'],label:'Identificativo duplicato',where:'ID P02, righe 2 e 8',why:'Due record condividono un identificativo che dovrebbe essere univoco. Occorre risalire ai record originali prima di decidere come correggerli.'},
-  {keys:['m-2-1'],label:'Età fuori dal dominio',where:'Riga 3, Età = 17',why:'La popolazione prevista comprende persone fra 18 e 65 anni. Il dato viola il criterio dichiarato e deve essere verificato alla fonte.'},
-  {keys:['m-3-3','m-3-4'],label:'Incoerenza logica tra variabili',where:'Riga 4, 3 giorni lavorati e 5 da remoto',why:'I giorni da remoto sono un sottoinsieme dei giorni lavorati. I due valori non possono coesistere; quale sia errato richiede verifica.'},
-  {keys:['m-4-5'],label:'Punteggio fuori scala',where:'Riga 5, Soddisfazione = 6',why:'Lo strumento ammette valori interi da 1 a 5. Il valore 6 non va interpretato come una soddisfazione maggiore: è un valore non ammesso.'},
-  {keys:['m-6-2'],label:'Codice di categoria non previsto',where:'Riga 7, Contratto = 4',why:'Il dizionario associa soltanto i codici 1, 2 e 3 alle categorie. Il valore 4 è privo di un significato definito.'},
-  {keys:['m-5-4'],label:'Carattere alfabetico in un campo numerico',where:'Riga 6, Giorni da remoto = O',why:'La lettera O maiuscola assomiglia alla cifra 0, ma è un carattere alfabetico. Il campo richiede un valore numerico; occorre verificare il dato originale prima di sostituirlo.'},
-  {keys:['m-9-6'],label:'Spazio finale nell’etichetta categoriale',where:'Riga 10, Reparto = "Operazioni "',why:'L’etichetta contiene uno spazio finale extra. È diversa dalla categoria ammessa "Operazioni" e può creare una modalità fittizia nelle frequenze. Verificare e normalizzare le etichette.'}
- ]},
- {tab:'Scale e item',title:'2. Il questionario imperfetto',description:'Esamina otto item e le modalità di risposta. Seleziona i cinque che contengono una criticità evidente nella formulazione o nella costruzione delle risposte.',kind:'cards',cards:itemCards,hints:['Domandare due cose in un solo item può rendere ambigua la risposta.','Verifica che ogni scala risponda esattamente alla domanda formulata.','Controlla la mutua esclusività delle categorie e la simmetria delle alternative.'],issues:[
-  {keys:['q2'],label:'Item doppio',where:'Item 2',why:'Retribuzione e flessibilità sono due dimensioni distinte. Una persona può essere soddisfatta dell’una e insoddisfatta dell’altra. Servono due item.'},
-  {keys:['q3'],label:'Formulazione suggestiva',where:'Item 3',why:'L’aggettivo “ottima” introduce un giudizio positivo prima della risposta. Una formulazione neutra chiederebbe di valutare la decisione senza qualificarla.'},
-  {"keys":["q4"],"label":"Categorie sovrapposte","where":"Item 4","why":"Chi ha lavorato esattamente 10, 20 o 30 ore può scegliere due categorie. Una soluzione valida anche per ore frazionarie: da 0 a meno di 10; da 10 a meno di 20; da 20 a meno di 30; da 30 a meno di 40; 40 o più."},
-  {"keys":["q5"],"label":"Incoerenza tra item e scala","where":"Item 5","why":"Una domanda sulla frequenza richiede categorie di frequenza, non di accordo. Per esempio: mai, raramente, qualche volta, spesso, sempre, riferite alle ultime quattro settimane; non applicabile se non si è lavorato nel periodo."},
-  {"keys":["q6"],"label":"Scala di soddisfazione asimmetrica","where":"Item 6","why":"Le modalità offrono tre gradazioni alla soddisfazione, una sola all’insoddisfazione e una neutra. Per misurare entrambi i poli in modo bilanciato: molto insoddisfatto, abbastanza insoddisfatto, né soddisfatto né insoddisfatto, abbastanza soddisfatto, molto soddisfatto."}
- ]},
- {tab:'Report e conclusioni',title:'3. Il report imperfetto',description:'Il management ha ricevuto otto estratti del rapporto. Per ciascuno confronta la conclusione con la relativa evidenza. Seleziona le cinque conclusioni non giustificate o numericamente errate.',kind:'cards',cards:reportCards,hints:['Controlla sempre a quale insieme di persone si riferisce ogni percentuale.','Una correlazione osservata non identifica da sola un effetto causale.','Distingui percentuali relative, punti percentuali e punteggi medi.'],issues:[
-  {keys:['r1'],label:'Generalizzazione non giustificata',where:'Estratto 1',why:'Il 60% si riferisce ai rispondenti. L’adesione volontaria può produrre selezione e non sappiamo se gli 80 rispondenti rappresentino tutti i 400 dipendenti.'},
-  {keys:['r3'],label:'Salto dalla correlazione alla causalità',where:'Estratto 3',why:'La correlazione trasversale non consente di escludere fattori confondenti o causalità inversa. Si può affermare che le variabili sono associate, non che l’una causi l’altra.'},
-  {"keys":["r4"],"label":"Denominatore errato","where":"Estratto 4","why":"18/60 = 30% di chi ha risposto all’item. Il 30% riferito a tutti gli 80 partecipanti non è giustificato: 18/80 = 22,5% hanno dichiarato di aver seguito un corso; per 20 persone lo stato è ignoto."},
-  {"keys":["r6"],"label":"Confusione tra media e proporzione","where":"Estratto 6","why":"Dividere 4,1 per 5 non produce la quota di persone soddisfatte. Servono una definizione operativa e le frequenze delle risposte. Se per esempio sono soddisfatti i punteggi 4 e 5, nove risposte da 4 e una da 5 danno media 4,1 e 100% soddisfatti; sette da 5 e tre da 2 danno la stessa media ma 70% soddisfatti."},
-  {keys:['r8'],label:'Variazione relativa e punti percentuali',where:'Estratto 8',why:'Da 20% a 15% si passa a −5 punti percentuali. La diminuzione relativa è (15−20)/20 = −25%, non −5%.'}
- ]}
+{
+  "tab": "Report e conclusioni",
+  "title": "1. Il report imperfetto",
+  "description": "Il management ha ricevuto otto estratti del rapporto. Per ciascuno confronta la conclusione con la relativa evidenza. Seleziona le cinque conclusioni non giustificate o numericamente errate.",
+  "kind": "cards",
+  "hints": [
+    "Controlla sempre a quale insieme di persone si riferisce ogni percentuale.",
+    "Una correlazione osservata non identifica da sola un effetto causale.",
+    "Distingui percentuali relative, punti percentuali e punteggi medi."
+  ],
+  "issues": [
+    {
+      "keys": [
+        "r1"
+      ],
+      "label": "Generalizzazione non giustificata",
+      "where": "Estratto 1",
+      "why": "Il 60% si riferisce ai rispondenti. L’adesione volontaria può produrre selezione e non sappiamo se gli 80 rispondenti rappresentino tutti i 400 dipendenti."
+    },
+    {
+      "keys": [
+        "r3"
+      ],
+      "label": "Salto dalla correlazione alla causalità",
+      "where": "Estratto 3",
+      "why": "La correlazione trasversale non consente di escludere fattori confondenti o causalità inversa. Si può affermare che le variabili sono associate, non che l’una causi l’altra."
+    },
+    {
+      "keys": [
+        "r4"
+      ],
+      "label": "Denominatore errato",
+      "where": "Estratto 4",
+      "why": "18/60 = 30% di chi ha risposto all’item. Il 30% riferito a tutti gli 80 partecipanti non è giustificato: 18/80 = 22,5% hanno dichiarato di aver seguito un corso; per 20 persone lo stato è ignoto."
+    },
+    {
+      "keys": [
+        "r6"
+      ],
+      "label": "Confusione tra media e proporzione",
+      "where": "Estratto 6",
+      "why": "Dividere 4,1 per 5 non produce la quota di persone soddisfatte. Servono una definizione operativa e le frequenze delle risposte. Se per esempio sono soddisfatti i punteggi 4 e 5, nove risposte da 4 e una da 5 danno media 4,1 e 100% soddisfatti; sette da 5 e tre da 2 danno la stessa media ma 70% soddisfatti."
+    },
+    {
+      "keys": [
+        "r8"
+      ],
+      "label": "Variazione relativa e punti percentuali",
+      "where": "Estratto 8",
+      "why": "Da 20% a 15% si passa a −5 punti percentuali. La diminuzione relativa è (15−20)/20 = −25%, non −5%."
+    }
+  ],
+  "cards": reportCards
+},
+{
+  "tab": "Scale e item",
+  "title": "2. Il questionario imperfetto",
+  "description": "Esamina otto item e le modalità di risposta. Seleziona i cinque che contengono una criticità evidente nella formulazione o nella costruzione delle risposte.",
+  "kind": "cards",
+  "hints": [
+    "Domandare due cose in un solo item può rendere ambigua la risposta.",
+    "Verifica che ogni scala risponda esattamente alla domanda formulata.",
+    "Controlla la mutua esclusività delle categorie e la simmetria delle alternative."
+  ],
+  "issues": [
+    {
+      "keys": [
+        "q2"
+      ],
+      "label": "Item doppio",
+      "where": "Item 2",
+      "why": "Retribuzione e flessibilità sono due dimensioni distinte. Una persona può essere soddisfatta dell’una e insoddisfatta dell’altra. Servono due item."
+    },
+    {
+      "keys": [
+        "q3"
+      ],
+      "label": "Formulazione suggestiva",
+      "where": "Item 3",
+      "why": "L’aggettivo “ottima” introduce un giudizio positivo prima della risposta. Una formulazione neutra chiederebbe di valutare la decisione senza qualificarla."
+    },
+    {
+      "keys": [
+        "q4"
+      ],
+      "label": "Categorie sovrapposte",
+      "where": "Item 4",
+      "why": "Chi ha lavorato esattamente 10, 20 o 30 ore può scegliere due categorie. Una soluzione valida anche per ore frazionarie: da 0 a meno di 10; da 10 a meno di 20; da 20 a meno di 30; da 30 a meno di 40; 40 o più."
+    },
+    {
+      "keys": [
+        "q5"
+      ],
+      "label": "Incoerenza tra item e scala",
+      "where": "Item 5",
+      "why": "Una domanda sulla frequenza richiede categorie di frequenza, non di accordo. Per esempio: mai, raramente, qualche volta, spesso, sempre, riferite alle ultime quattro settimane; non applicabile se non si è lavorato nel periodo."
+    },
+    {
+      "keys": [
+        "q6"
+      ],
+      "label": "Scala di soddisfazione asimmetrica",
+      "where": "Item 6",
+      "why": "Le modalità offrono tre gradazioni alla soddisfazione, una sola all’insoddisfazione e una neutra. Per misurare entrambi i poli in modo bilanciato: molto insoddisfatto, abbastanza insoddisfatto, né soddisfatto né insoddisfatto, abbastanza soddisfatto, molto soddisfatto."
+    }
+  ],
+  "cards": itemCards
+},
+{
+  "tab": "Matrice dei dati",
+  "title": "3. La matrice imperfetta",
+  "description": "Verifica i valori rispetto al dizionario dei dati. Se due celle sono coinvolte nella stessa incongruenza (ID duplicato o relazione fra variabili), selezionarne una è sufficiente. Non segnalare valori insoliti ma validi. Con l’ispezione puoi controllare il tipo e la lunghezza dei valori.",
+  "kind": "matrix",
+  "hints": [
+    "Controlla l’univocità degli identificativi e i domini ammissibili.",
+    "Almeno una criticità si vede soltanto confrontando due colonne della stessa riga.",
+    "Verifica anche il tipo dei valori numerici e la corrispondenza esatta delle etichette con il dizionario."
+  ],
+  "issues": [
+    {
+      "keys": [
+        "m-1-0",
+        "m-7-0"
+      ],
+      "label": "Identificativo duplicato",
+      "where": "ID P02, righe 2 e 8",
+      "why": "Due record condividono un identificativo che dovrebbe essere univoco. Occorre risalire ai record originali prima di decidere come correggerli."
+    },
+    {
+      "keys": [
+        "m-2-1"
+      ],
+      "label": "Età fuori dal dominio",
+      "where": "Riga 3, Età = 17",
+      "why": "La popolazione prevista comprende persone fra 18 e 65 anni. Il dato viola il criterio dichiarato e deve essere verificato alla fonte."
+    },
+    {
+      "keys": [
+        "m-3-3",
+        "m-3-4"
+      ],
+      "label": "Incoerenza logica tra variabili",
+      "where": "Riga 4, 3 giorni lavorati e 5 da remoto",
+      "why": "I giorni da remoto sono un sottoinsieme dei giorni lavorati. I due valori non possono coesistere; quale sia errato richiede verifica."
+    },
+    {
+      "keys": [
+        "m-4-5"
+      ],
+      "label": "Punteggio fuori scala",
+      "where": "Riga 5, Soddisfazione = 6",
+      "why": "Lo strumento ammette valori interi da 1 a 5. Il valore 6 non va interpretato come una soddisfazione maggiore: è un valore non ammesso."
+    },
+    {
+      "keys": [
+        "m-6-2"
+      ],
+      "label": "Codice di categoria non previsto",
+      "where": "Riga 7, Contratto = 4",
+      "why": "Il dizionario associa soltanto i codici 1, 2 e 3 alle categorie. Il valore 4 è privo di un significato definito."
+    },
+    {
+      "keys": [
+        "m-5-4"
+      ],
+      "label": "Carattere alfabetico in un campo numerico",
+      "where": "Riga 6, Giorni da remoto = O",
+      "why": "La lettera O maiuscola assomiglia alla cifra 0, ma è un carattere alfabetico. Il campo richiede un valore numerico; occorre verificare il dato originale prima di sostituirlo."
+    },
+    {
+      "keys": [
+        "m-9-6"
+      ],
+      "label": "Spazio finale nell’etichetta categoriale",
+      "where": "Riga 10, Reparto = \"Operazioni \"",
+      "why": "L’etichetta contiene uno spazio finale extra. È diversa dalla categoria ammessa \"Operazioni\" e può creare una modalità fittizia nelle frequenze. Verificare e normalizzare le etichette."
+    }
+  ]
+}
 ];
 const totalPossible=challenges.reduce((n,t)=>n+t.issues.length,0);
 const targetedHints=[
-  [
-    'Nella colonna ID, ogni codice deve comparire una sola volta. Confronta soprattutto le righe 2 e 8.',
-    'Controlla l’età nella riga 3 rispetto all’intervallo ammesso dal dizionario.',
-    'Nella riga 4, confronta i giorni lavorati con quelli da remoto. Possono essere entrambi corretti?',
-    'Verifica se il punteggio di soddisfazione della riga 5 appartiene alla scala dichiarata.',
-    'Controlla il codice del contratto nella riga 7 rispetto alle categorie previste.',
-    'Nella colonna Giorni da remoto confronta attentamente i caratteri che assomigliano a zero. Ispeziona il tipo di dato.',
-    'Confronta la lunghezza delle etichette identiche nella colonna Reparto con quella prevista dal dizionario.'
-  ],
-  [
-    'Rileggi l’item 2: una sola risposta permette di distinguere il giudizio sulle due dimensioni?',
-    'Nell’item 3 presta attenzione agli aggettivi che anticipano un giudizio sulla decisione aziendale.',
-    'Nell’item 4 prova a immaginare un lavoratore che abbia lavorato esattamente 20 ore: quante risposte potrebbe scegliere?',
-    'Nell’item 5 confronta ciò che domanda la frase con ciò che misurano le modalità di risposta.',
-    'Nell’item 6 conta quante alternative si trovano sul versante positivo e quante su quello negativo.'
-  ],
-  [
-    'Nell’estratto 1, il 60% è calcolato su 80 persone o su tutti i 400 dipendenti?',
-    'Nell’estratto 3, chiediti se i dati permettono di escludere cause alternative o di stabilire la direzione dell’effetto.',
-    'Nell’estratto 4, calcola 18 diviso 60 e poi 18 diviso 80. A chi si riferisce il 30%?',
-    'Nell’estratto 6, una media permette di contare quante persone hanno scelto una determinata modalità di risposta?',
-    'Nell’estratto 8, calcola la differenza in punti percentuali e poi dividila per il valore iniziale.'
-  ]
+ [
+  "Nell’estratto 1, il 60% è calcolato su 80 persone o su tutti i 400 dipendenti?",
+  "Nell’estratto 3, chiediti se i dati permettono di escludere cause alternative o di stabilire la direzione dell’effetto.",
+  "Nell’estratto 4, calcola 18 diviso 60 e poi 18 diviso 80. A chi si riferisce il 30%?",
+  "Nell’estratto 6, una media permette di contare quante persone hanno scelto una determinata modalità di risposta?",
+  "Nell’estratto 8, calcola la differenza in punti percentuali e poi dividila per il valore iniziale."
+ ],
+ [
+  "Rileggi l’item 2: una sola risposta permette di distinguere il giudizio sulle due dimensioni?",
+  "Nell’item 3 presta attenzione agli aggettivi che anticipano un giudizio sulla decisione aziendale.",
+  "Nell’item 4 prova a immaginare un lavoratore che abbia lavorato esattamente 20 ore: quante risposte potrebbe scegliere?",
+  "Nell’item 5 confronta ciò che domanda la frase con ciò che misurano le modalità di risposta.",
+  "Nell’item 6 conta quante alternative si trovano sul versante positivo e quante su quello negativo."
+ ],
+ [
+  "Nella colonna ID, ogni codice deve comparire una sola volta. Confronta soprattutto le righe 2 e 8.",
+  "Controlla l’età nella riga 3 rispetto all’intervallo ammesso dal dizionario.",
+  "Nella riga 4, confronta i giorni lavorati con quelli da remoto. Possono essere entrambi corretti?",
+  "Verifica se il punteggio di soddisfazione della riga 5 appartiene alla scala dichiarata.",
+  "Controlla il codice del contratto nella riga 7 rispetto alle categorie previste.",
+  "Nella colonna Giorni da remoto confronta attentamente i caratteri che assomigliano a zero. Ispeziona il tipo di dato.",
+  "Confronta la lunghezza delle etichette identiche nella colonna Reparto con quella prevista dal dizionario."
+ ]
 ];
 const initialState=()=>({selected:new Set(),submitted:false,hints:0,usedHints:[],score:0,raw:true});
 const states=challenges.map(initialState);
@@ -171,7 +487,7 @@ const nextHint=(test,state)=>test.issues.map((_,i)=>i).find(i=>!state.usedHints.
 
 function rawValue(v,col){return col===0||col===6?'"'+String(v)+'"':String(v);}
 function describeValue(v){return typeof v==='string'?'Tipo: testo | Lunghezza: '+v.length+' caratteri':'Tipo: numero';}
-function inspectCell(key){if(active!==0||!states[0].raw)return;const [,r,c]=key.split('-');const v=matrix[Number(r)][Number(c)];const box=byId('cellInspector');box.textContent='Riga '+(Number(r)+1)+' - '+cols[Number(c)]+' | '+describeValue(v);}
+function inspectCell(key){if(challenges[active].kind!=='matrix'||!states[active].raw)return;const [,r,c]=key.split('-');const v=matrix[Number(r)][Number(c)];const box=byId('cellInspector');box.textContent='Riga '+(Number(r)+1)+' - '+cols[Number(c)]+' | '+describeValue(v);}
 function renderMatrix(){
   const {raw,submitted}=states[active];
   return '<div class="codebook"><h3>Dizionario dei dati</h3><ul><li>ID: univoco per dipendente (una riga per persona)</li><li>Età: interi 18–65 (criterio di inclusione)</li><li>Contratto: 1 = indeterminato, 2 = determinato, 3 = altro</li><li>Giorni lavorati: interi 0–5 nella settimana osservata, con cinque giorni lavorativi programmati</li><li>Giorni da remoto: interi 0–5 nella stessa settimana, non superiori ai giorni lavorati</li><li>Soddisfazione lavorativa complessiva: punteggio intero 1–5, non limitato alla settimana osservata</li><li>Reparto: Amministrazione, Operazioni, Vendite (etichette esatte)</li><li>Età, Contratto, Giorni e Soddisfazione: valori memorizzati come numeri, non testo</li></ul></div>'+
@@ -181,7 +497,7 @@ function renderMatrix(){
   '<div class="table-wrap" role="region" aria-label="Matrice dei dati, scorribile orizzontalmente" tabindex="0"><table class="matrix '+(raw?'raw-matrix':'')+'"><thead><tr><th scope="col">Riga</th>'+cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+matrix.map((row,i)=>'<tr><th scope="row">'+(i+1)+'</th>'+row.map((v,j)=>'<td><button class="cell pick" data-key="m-'+i+'-'+j+'" aria-pressed="false" '+(raw?'title="'+safe(describeValue(v))+'" ':'')+'aria-label="Riga '+(i+1)+', '+safe(cols[j])+': '+safe(rawValue(v,j))+'">'+safe(rawValue(v,j))+'</button></td>').join('')+'</tr>').join('')+'</tbody></table></div>';
 }
 function renderCards(test){
-  return '<div class="choices">'+test.cards.map((c,i)=>'<button type="button" class="choice pick" data-key="'+safe(c.id)+'" aria-pressed="false"><span class="topline"><span class="number">'+(active===1?'Item ':'Estratto ')+(i+1)+'</span><span class="tick" aria-hidden="true"></span></span><span class="item">'+safe(c.text)+'</span><span class="detail">'+safe(c.detail)+'</span></button>').join('')+'</div>';
+  return '<div class="choices">'+test.cards.map((c,i)=>'<button type="button" class="choice pick" data-key="'+safe(c.id)+'" aria-pressed="false"><span class="topline"><span class="number">'+(c.id.startsWith('q')?'Item ':'Estratto ')+(i+1)+'</span><span class="tick" aria-hidden="true"></span></span><span class="item">'+safe(c.text)+'</span><span class="detail">'+safe(c.detail)+'</span></button>').join('')+'</div>';
 }
 function render(){
   const test=challenges[active],state=states[active];
@@ -214,13 +530,13 @@ function paint(){
   if(state.submitted){
     const redundant=[...state.selected].filter(k=>keys.has(k)).length-state.score;
     const ordered=[...test.issues].sort((a,b)=>Number(matched(a,state))-Number(matched(b,state)));
-    result.innerHTML='<div class="result-head"><div class="score '+(missing?'partial-score':'')+'">'+state.score+'/'+goal+'</div><div><h3>'+(missing?'Correzione: '+missing+' criticità non individuate':'Tutte le criticità individuate!')+'</h3><div class="note">'+state.score+' individuate · '+missing+' mancate · '+errors+' segnalazioni errate · '+state.hints+' indizi'+(redundant?' · '+redundant+' segnalazioni della stessa criticità':'')+'</div></div></div>'+ordered.map(issue=>'<div class="feedback '+(matched(issue,state)?'found-feedback':'missed-feedback')+'"><strong><span class="mark '+(matched(issue,state)?'':'miss')+'">'+(matched(issue,state)?'✓ Individuata':'! Non individuata')+'</span>'+safe(issue.label)+'</strong><p><b>'+safe(issue.where)+'</b> — '+safe(issue.why)+'</p></div>').join('')+(active<2?'<button class="btn primary" id="next" style="margin-top:16px">Prossima sfida →</button>':'');
+    result.innerHTML='<div class="result-head"><div class="score '+(missing?'partial-score':'')+'">'+state.score+'/'+goal+'</div><div><h3>'+(missing?'Correzione: '+missing+' criticità non individuate':'Tutte le criticità individuate!')+'</h3><div class="note">'+state.score+' individuate · '+missing+' mancate · '+errors+' segnalazioni errate · '+state.hints+' indizi'+(redundant?' · '+redundant+' segnalazioni della stessa criticità':'')+'</div></div></div>'+ordered.map(issue=>'<div class="feedback '+(matched(issue,state)?'found-feedback':'missed-feedback')+'"><strong><span class="mark '+(matched(issue,state)?'':'miss')+'">'+(matched(issue,state)?'✓ Individuata':'! Non individuata')+'</span>'+safe(issue.label)+'</strong><p><b>'+safe(issue.where)+'</b> — '+safe(issue.why)+'</p></div>').join('')+(active<challenges.length-1?'<button class="btn primary" id="next" style="margin-top:16px">Prossima sfida →</button>':'');
   }
 }
 function updateOverview(){
   const done=states.filter(s=>s.submitted).length,total=states.reduce((a,s)=>a+(s.submitted?s.score:0),0);
   byId('progressText').textContent=done+' di 3 sfide verificate';byId('totalText').textContent=total+' / '+totalPossible+' punti';byId('progressFill').style.width=(done/3*100)+'%';
-  const summary=byId('summary');summary.hidden=done!==3;summary.innerHTML=done===3?'<strong>Risultato complessivo: '+total+'/'+totalPossible+'</strong><p>'+ (total===totalPossible?'Hai individuato tutte le criticità.':'Criticità non individuate: '+(totalPossible-total)+'.')+' Hai utilizzato '+states.reduce((n,s)=>n+s.hints,0)+' indizi. Il punteggio descrive esclusivamente la prestazione in questo esercizio, non è una misura validata della competenza metodologica.</p><button class="btn" id="copyResult">Copia il risultato</button><span id="copyStatus" class="note" role="status" style="margin-left:10px"></span>':'';
+  const summary=byId('summary');summary.hidden=done!==3;summary.innerHTML=done===3?'<strong>Risultato complessivo: '+total+'/'+totalPossible+'</strong><p>'+ (total===totalPossible?'Hai individuato tutte le criticità.':'Criticità non individuate: '+(totalPossible-total)+'.')+' Hai utilizzato '+states.reduce((n,s)=>n+s.hints,0)+' indizi. Il punteggio descrive esclusivamente la prestazione in questo esercizio, non è una misura validata della competenza metodologica.</p><button class="btn" id="copyResult">Copia il risultato</button><span id="copyStatus" class="note" role="status" style="margin-left:10px"></span><p class="game-cta">Vuoi applicare queste competenze a un progetto reale? <a href="/per-le-aziende.html">Scopri i servizi per le aziende →</a></p>':'';
 }
 function announce(text){byId('announcement').textContent=text;}
 byId('tabs').addEventListener('click',event=>{const button=event.target.closest('[data-tab]');if(!button)return;active=Number(button.dataset.tab);render();});
@@ -230,10 +546,10 @@ byId('panel').addEventListener('click',event=>{
     const key=el.dataset.key;if(state.selected.has(key))state.selected.delete(key);else if(state.selected.size<test.issues.length)state.selected.add(key);else{announce('Hai già raggiunto il limite. Deseleziona un elemento prima di continuare.');byId('statusNote').textContent='Limite di '+test.issues.length+' selezioni raggiunto.';return;}
     paint();inspectCell(key);announce(state.selected.size+' selezioni su '+test.issues.length+'.');
   }else if(el.id==='rawToggle'){state.raw=!state.raw;render();byId('rawToggle').focus();announce(state.raw?'Vista valori grezzi attiva.':'Vista standard attiva.');}
-  else if(el.id==='hint'&&!state.submitted){const i=nextHint(test,state);if(i===undefined)return;state.usedHints.push(i);state.hints=state.usedHints.length;if(active===0&&i>=5&&!state.raw){state.raw=true;render();}else paint();announce(targetedHints[active][i]);byId('hintBox').scrollIntoView({block:'nearest',behavior:'smooth'});}
+  else if(el.id==='hint'&&!state.submitted){const i=nextHint(test,state);if(i===undefined)return;state.usedHints.push(i);state.hints=state.usedHints.length;if(test.kind==='matrix'&&i>=5&&!state.raw){state.raw=true;render();}else paint();announce(targetedHints[active][i]);byId('hintBox').scrollIntoView({block:'nearest',behavior:'smooth'});}
   else if(el.id==='reset'){states[active]=initialState();render();announce('Sfida ripristinata.');}
-  else if(el.id==='submit'&&!state.submitted){state.submitted=true;state.score=scoreFor(test,state);if(active===0)state.raw=true;render();byId('resultBanner').scrollIntoView({block:'nearest',behavior:'smooth'});announce('Risultato: '+state.score+' su '+test.issues.length+'. Criticità non individuate: '+(test.issues.length-state.score)+'.');}
-  else if(el.id==='next'&&active<2){active++;render();byId('challengeTitle').setAttribute('tabindex','-1');byId('challengeTitle').focus();}
+  else if(el.id==='submit'&&!state.submitted){state.submitted=true;state.score=scoreFor(test,state);if(test.kind==='matrix')state.raw=true;render();byId('resultBanner').scrollIntoView({block:'nearest',behavior:'smooth'});announce('Risultato: '+state.score+' su '+test.issues.length+'. Criticità non individuate: '+(test.issues.length-state.score)+'.');}
+  else if(el.id==='next'&&active<challenges.length-1){active++;render();byId('challengeTitle').setAttribute('tabindex','-1');byId('challengeTitle').focus();}
 });
 byId('summary').addEventListener('click',async event=>{if(event.target.id!=='copyResult')return;const total=states.reduce((a,s)=>a+s.score,0),hints=states.reduce((a,s)=>a+s.hints,0),message="Missione: Caccia all'errore: "+total+'/'+totalPossible+' criticità individuate, '+hints+' indizi. '+challenges.map((t,i)=>t.tab+': '+states[i].score+'/'+t.issues.length).join(' · ');try{await navigator.clipboard.writeText(message);byId('copyStatus').textContent='Risultato copiato.';}catch{byId('copyStatus').textContent=message;}});
 render();
