@@ -4,13 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Tre sfide interattive per esercitare la valutazione critica della ricerca sociale.">
-<title>Games | Alfredo Matrella</title>
-<meta property="og:title" content="Games | Laboratorio metodologico">
+<title>Missione: Caccia all'errore | Alfredo Matrella</title>
+<meta property="og:title" content="Missione: Caccia all'errore | Alfredo Matrella">
 <meta property="og:description" content="Tre sfide di metodologia della ricerca sociale: trova le 17 criticità nascoste tra dati, questionario e report.">
 <meta property="og:url" content="https://www.matrella.it/games.html">
 <meta property="og:image" content="https://www.matrella.it/images/social-card-it.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://www.matrella.it/games.html">
+<link rel="alternate" hreflang="it" href="https://www.matrella.it/games.html">
+<link rel="alternate" hreflang="en" href="https://www.matrella.it/en/games.html">
 <link rel="stylesheet" href="/site-shared.css">
 <script defer src="/site-navigation.js"></script>
 <script defer src="/cookie-consent.js"></script>
@@ -59,11 +61,11 @@
 
       <div class="language-switch" aria-label="Selezione lingua">
         <span class="active">IT</span>
-        <a href="/en/">EN</a>
+        <a href="/en/games.html" lang="en" hreflang="en">EN</a>
       </div>
     </div>
   </header>
-<div class="game-hero"><div class="head"><div class="brand">Games · Metodologia della ricerca sociale</div><h1>Il laboratorio metodologico</h1><p>Una finta azienda vuole valutare il benessere dei dipendenti. La ricerca è conclusa, ma qualcosa non torna. Riesci a individuare 17 criticità nelle tre sfide?</p></div></div>
+<div class="game-hero"><div class="head"><div class="brand">Games · Metodologia della ricerca sociale</div><h1>Missione: Caccia all'errore</h1><p>Una finta azienda vuole valutare il benessere dei dipendenti. La ricerca è conclusa, ma qualcosa non torna. Riesci a individuare 17 criticità nelle tre sfide?</p></div></div>
 <main>
 <div class="overview"><span id="progressText">0 di 3 sfide verificate</span><strong id="totalText">0 / 17 punti</strong></div><div class="progressbar" aria-hidden="true"><div id="progressFill" style="width:0%"></div></div>
 <nav class="tabs" aria-label="Scegli una sfida" id="tabs"></nav>
@@ -233,7 +235,7 @@ byId('panel').addEventListener('click',event=>{
   else if(el.id==='submit'&&!state.submitted){state.submitted=true;state.score=scoreFor(test,state);if(active===0)state.raw=true;render();byId('resultBanner').scrollIntoView({block:'nearest',behavior:'smooth'});announce('Risultato: '+state.score+' su '+test.issues.length+'. Criticità non individuate: '+(test.issues.length-state.score)+'.');}
   else if(el.id==='next'&&active<2){active++;render();byId('challengeTitle').setAttribute('tabindex','-1');byId('challengeTitle').focus();}
 });
-byId('summary').addEventListener('click',async event=>{if(event.target.id!=='copyResult')return;const total=states.reduce((a,s)=>a+s.score,0),hints=states.reduce((a,s)=>a+s.hints,0),message='Laboratorio metodologico: '+total+'/'+totalPossible+' criticità individuate, '+hints+' indizi. '+challenges.map((t,i)=>t.tab+': '+states[i].score+'/'+t.issues.length).join(' · ');try{await navigator.clipboard.writeText(message);byId('copyStatus').textContent='Risultato copiato.';}catch{byId('copyStatus').textContent=message;}});
+byId('summary').addEventListener('click',async event=>{if(event.target.id!=='copyResult')return;const total=states.reduce((a,s)=>a+s.score,0),hints=states.reduce((a,s)=>a+s.hints,0),message="Missione: Caccia all'errore: "+total+'/'+totalPossible+' criticità individuate, '+hints+' indizi. '+challenges.map((t,i)=>t.tab+': '+states[i].score+'/'+t.issues.length).join(' · ');try{await navigator.clipboard.writeText(message);byId('copyStatus').textContent='Risultato copiato.';}catch{byId('copyStatus').textContent=message;}});
 render();
 
 </script>
