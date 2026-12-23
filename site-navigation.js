@@ -1,3 +1,18 @@
+// Games: the laboratory is currently available in Italian.
+document.querySelectorAll('.site-menu > ul').forEach(menu => {
+  menu.style.columnGap = 'clamp(8px, 1.2vw, 18px)';
+  if (menu.querySelector('a[href="/games.html"]')) return;
+  const item = document.createElement('li');
+  const link = document.createElement('a');
+  link.href = '/games.html';
+  link.textContent = 'Games';
+  if (document.documentElement.lang === 'en') link.setAttribute('hreflang', 'it');
+  if (location.pathname === '/games.html') link.setAttribute('aria-current', 'page');
+  item.append(link);
+  const contact = Array.from(menu.children).find(li => li.querySelector('a[href="/contatti.html"], a[href="/en/contact.html"]'));
+  menu.insertBefore(item, contact || null);
+});
+
 document.querySelectorAll(".site-menu").forEach((menu) => {
   const header = menu.closest(".nav");
   const mobile = header.querySelector(".nav-toggle");
