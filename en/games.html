@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Three interactive challenges to practise critically evaluating social research.">
+<title>Mission: Spot the Errors | Alfredo Matrella</title>
+<meta property="og:title" content="Mission: Spot the Errors | Alfredo Matrella">
+<meta property="og:description" content="Three social research challenges: spot 17 hidden errors in data, a questionnaire and a report.">
+<meta property="og:url" content="https://www.matrella.it/en/games.html">
+<meta property="og:image" content="https://www.matrella.it/images/social-card-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.matrella.it/en/games.html">
+<link rel="alternate" hreflang="it" href="https://www.matrella.it/games.html">
+<link rel="alternate" hreflang="en" href="https://www.matrella.it/en/games.html">
+<link rel="stylesheet" href="/site-shared.css">
+<script defer src="/site-navigation.js"></script>
+<script defer src="/cookie-consent.js"></script>
+<style>
+:root{color-scheme:light;--bg:#f4f6f7;--paper:#fff;--ink:#172a38;--muted:#586976;--line:#dce4e7;--accent:#116b6c;--accent-light:#e4f3f0;--good:#176a49;--bad:#a13b29;--focus:#226acd}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}button:disabled{cursor:default}main{max-width:1080px;padding:24px 24px 48px;margin:auto}.game-hero{background:#152c3a;color:#fff;padding:36px 0 32px}.head{max-width:1080px;margin:auto;padding:0 24px}.brand{font-size:.84rem;letter-spacing:.08em;text-transform:uppercase;color:#b9d8d6;font-weight:650}h1{font-size:clamp(2rem,4vw,3rem);line-height:1.08;letter-spacing:-.04em;margin:12px 0}.game-hero p{max-width:760px;margin:12px 0 0;color:#d4e5e9;font-size:1.05rem}.progressbar{height:5px;background:#d8e2e4;border-radius:99px;overflow:hidden;margin:12px 0 18px}.progressbar>div{height:100%;background:var(--accent);transition:width .2s}.overview{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--muted);font-size:.9rem}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:22px}.tab{background:var(--paper);border:1px solid var(--line);border-radius:11px;text-align:left;padding:13px 15px;min-height:84px;display:flex;flex-direction:column;justify-content:center;gap:4px}.tab.active{border:2px solid var(--accent);padding:12px 14px;background:var(--accent-light)}.tab small{color:var(--muted);font-size:.8rem}.tab strong{font-size:1rem}.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,30px);box-shadow:0 3px 18px #172a3808}h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2;letter-spacing:-.025em;margin:0 0 8px}h3{font-size:1.1rem;margin:0 0 8px}p{margin:8px 0 14px}.intro{color:var(--muted);max-width:800px}.note{font-size:.87rem;color:var(--muted)}.codebook{background:#f4f7f8;border:1px solid var(--line);border-radius:9px;padding:14px 16px;margin:16px 0}.codebook ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px;list-style-type:disc;margin:0;padding-left:20px;font-size:.92rem}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:9px;margin:16px 0}.matrix{border-collapse:collapse;width:100%;min-width:900px;font-variant-numeric:tabular-nums}.matrix th{background:#eef3f4;font-size:.8rem;padding:10px;text-align:center;white-space:nowrap}.matrix th[scope=row]{background:#fafbfc;color:var(--muted);font-weight:500}.matrix td,.matrix th{border-right:1px solid var(--line);border-bottom:1px solid var(--line)}.matrix tr:last-child>*{border-bottom:0}.matrix td:last-child,.matrix th:last-child{border-right:0}.matrix td{padding:0;text-align:center}.cell,.choice{background:transparent;border:0;width:100%;min-height:43px;display:block}.cell:hover:not(:disabled){background:#f0f7f6}.cell.selected{background:#d7eeea;box-shadow:inset 0 0 0 2px var(--accent);font-weight:700}.cell.solution,.choice.solution{background:#e5f4e9;box-shadow:inset 0 0 0 2px var(--good)}.cell.wrong,.choice.wrong{background:#fcece6;box-shadow:inset 0 0 0 2px var(--bad)}.cell:disabled{opacity:1}.choices{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}.choice{position:relative;text-align:left;border:1px solid var(--line);border-radius:10px;padding:15px 16px;min-height:130px;display:flex;flex-direction:column;gap:9px}.choice:hover:not(:disabled){background:#f8fafb;border-color:#98bcb8}.choice.selected{border-color:var(--accent);background:var(--accent-light);box-shadow:inset 0 0 0 1px var(--accent)}.choice .topline{display:flex;align-items:center;gap:8px}.number{font-weight:700;font-size:.82rem;color:var(--muted)}.tick{margin-left:auto;border:1px solid #9aa8ad;border-radius:5px;width:19px;height:19px;display:grid;place-items:center;flex:none}.selected .tick,.solution .tick{background:var(--accent);border-color:var(--accent);color:white}.wrong .tick{background:var(--bad);border-color:var(--bad);color:white}.choice .item{font-weight:650;line-height:1.35}.choice .detail{font-size:.88rem;color:var(--muted)}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px;margin-top:22px}.counter{font-weight:700;font-variant-numeric:tabular-nums}.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:10px 15px;font-weight:650}.btn.primary{background:var(--accent);color:white;border-color:var(--accent)}.btn:hover:not(:disabled){filter:brightness(.96)}.btn:disabled{opacity:.5}.hint,.result{margin-top:16px;border:1px solid var(--line);border-radius:10px;padding:16px;background:#f8fafb}.hint{border-left:4px solid #b78a3b;background:#fffbf1}.result-head{display:flex;gap:15px;align-items:center;margin-bottom:14px}.score{font-size:2rem;font-weight:800;letter-spacing:-.04em;color:var(--accent);white-space:nowrap}.feedback{padding:11px 0;border-top:1px solid var(--line)}.feedback strong{display:block}.feedback p{font-size:.92rem;margin:4px 0 0;color:var(--muted)}.mark{font-size:.8rem;font-weight:700;color:var(--good);margin-right:6px}.miss{color:var(--bad)}.summary{margin-top:16px;background:var(--accent-light);border:1px solid #add5ce;padding:16px;border-radius:10px}.summary strong{font-size:1.2rem}footer{margin-top:24px;text-align:center;color:var(--muted);font-size:.82rem}footer a{color:var(--accent)}[hidden]{display:none!important}.sr{position:absolute;height:1px;width:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+@media(max-width:650px){main{padding:19px 13px 34px}.head{padding:0 17px}.game-hero{padding:25px 0}.tabs{gap:6px}.tab{padding:9px;min-height:79px}.tab.active{padding:8px}.tab strong{font-size:.83rem}.tab small{font-size:.71rem}.choices,.codebook ul{grid-template-columns:1fr}.choice{min-height:0}.panel{padding:16px 13px}.actions{width:100%}.actions .btn{flex:1}.matrix th{padding:8px}.overview{font-size:.8rem}}
+
+.rawtools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:12px}.rawtools .note{flex:1;min-width:220px}.matrix-help{margin:6px 0 0}.raw-matrix .cell{font-family:Consolas,"Liberation Mono",monospace;font-variant-numeric:slashed-zero;white-space:pre;letter-spacing:.01em}.cell{position:relative;padding:8px 11px}.matrix td:last-child{min-width:175px}.result-banner{margin:16px 0;padding:16px;border:1px solid #cfe5da;border-left:5px solid var(--good);border-radius:8px;background:#edf7ef}.result-banner.partial{background:#fffae8;border-color:#e8c976;border-left-color:#ac7600}.result-banner strong{font-size:1.04rem}.result-banner p{margin:5px 0 10px}.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:.81rem}.legend span{display:inline-flex;align-items:center;gap:5px}.swatch{width:13px;height:13px;border:1px solid;border-radius:3px}.swatch.green{background:#e5f4e9;border-color:#176a49}.swatch.amber{background:#fff0c1;border-color:#ac7600}.swatch.red{background:#fcece6;border-color:#a13b29}.cell.missed,.choice.missed{background:#fff0c1;box-shadow:inset 0 0 0 2px #ac7600;font-weight:650}.cell.missed:after{content:"!";position:absolute;right:3px;top:3px;font-size:10px;font-weight:800;color:#855900;line-height:1}.missed .tick{background:#ac7600;border-color:#ac7600;color:white}.partial-score{color:#855900}.missed-feedback{background:#fffaf0;border-left:3px solid #ac7600;padding:11px 10px;margin:6px 0;border-radius:4px}.missed-feedback .miss{color:#855900}.found-feedback{padding:9px 10px}.hint ol{padding-left:21px;margin:8px 0 0}.hint li{padding:4px 0}.hint li:last-child{font-weight:550}
+
+.cell-inspector{padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:#f4f7f8;margin:9px 0;min-height:40px}
+.choice.selected.wrong{background:#fcece6;border-color:var(--bad);box-shadow:inset 0 0 0 2px var(--bad)}.choice.selected.solution{background:#e5f4e9;border-color:var(--good);box-shadow:inset 0 0 0 2px var(--good)}
+
+:root{--bg:#f7f5ef;--ink:#1f2933;--muted:#54636c;--line:#e5e0d8;--accent:#355c7d;--accent-light:#e9f1f5}
+.site-footer{font-size:.84rem;color:var(--muted);max-width:1120px;padding:20px 14px;margin:0 auto 15px}.site-footer a:hover{text-decoration:underline}.game-note{text-align:center;color:var(--muted);font-size:.84rem;margin:26px 0 0}.game-hero{background:linear-gradient(180deg,#f1ede4,#f7f5ef);color:var(--ink);border-bottom:1px solid var(--line);padding:40px 0 32px}.game-hero .brand{color:#355c7d}.game-hero p{color:#4b5563}.game-hero h1{font-size:clamp(2.4rem,5vw,4.2rem);letter-spacing:-.055em;font-weight:800}.site-menu a,.logo,.language-switch a{color:inherit;text-decoration:none}.site-menu a:hover{color:var(--accent)}body>header{position:sticky;top:0;z-index:20;background:rgba(247,245,239,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.nav{width:min(1120px,92%);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}.logo{font-weight:800;letter-spacing:-.04em;font-size:1.15rem;white-space:nowrap}.logo span{color:var(--accent)}.site-menu>ul{display:flex;gap:clamp(8px,1.3vw,18px);list-style:none;padding:0;margin:0;align-items:center;color:#475569;font-size:.92rem;font-weight:600}.site-menu>ul>li{white-space:nowrap}.site-menu .research-links{display:flex;list-style:none}.language-switch{display:inline-flex;align-items:center;gap:6px;padding:6px 8px;border:1px solid var(--line);border-radius:999px;background:#ffffffa0;color:#475569;font-size:.82rem;font-weight:800;white-space:nowrap}.language-switch a,.language-switch span{padding:2px 6px;border-radius:999px}.language-switch .active{background:var(--ink);color:#fff}.nav-toggle{display:none}.nav-toggle span{width:18px;height:2px;background:var(--ink);display:block;position:relative}.nav-toggle span:before,.nav-toggle span:after{content:'';position:absolute;left:0;width:18px;height:2px;background:var(--ink)}.nav-toggle span:before{top:-6px}.nav-toggle span:after{top:6px}.nav-toggle{border:1px solid var(--line);border-radius:999px;background:white;width:42px;height:42px;align-items:center;justify-content:center}.panel{box-shadow:0 6px 24px #172a380b}.tab.active,.choice.selected{border-color:var(--accent)}.game-hero+.main{width:100%}.progressbar>div{background:var(--accent)}
+@media(max-width:980px){.nav{width:calc(100% - 28px);padding:12px 0}.logo{font-size:1rem}.nav-toggle{display:flex;margin-left:auto}.site-menu>ul{display:none}.nav.nav-open .site-menu>ul{display:flex;position:absolute;top:100%;left:14px;right:14px;flex-direction:column;align-items:stretch;gap:0;max-height:70vh;overflow:auto;background:white;border:1px solid var(--line);border-radius:15px;box-shadow:0 16px 32px #1f29331a;padding:10px}.site-menu>ul>li>a{display:block;padding:12px 10px}.site-menu .research-links{display:flex;flex-direction:column}.language-switch{font-size:.78rem}}
+
+</style>
+</head>
+<body>
+<header>
+    <div class="nav">
+      <a class="logo" href="/en/">Alfredo <span>Matrella</span></a>
+
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span aria-hidden="true"></span>
+      </button>
+      <nav class="site-menu" aria-label="Main navigation">
+        <ul>
+          <li><a href="/en/mission.html">About me</a></li>
+          <li><a href="/en/services.html">Consulting</a></li>
+          <li class="research-menu"><button type="button" class="research-toggle" aria-expanded="false" aria-controls="research-links">Research</button>
+            <ul id="research-links" class="research-links" hidden>
+              <li><a href="/en/publications.html">Publications</a></li>
+              <li><a href="/en/experience.html">Projects and experience</a></li>
+              <li><a href="/en/methods-guards.html">Methods Guards AI – completed project</a></li>
+            </ul>
+          </li>
+          <li><a href="/en/bandi.html">Area 14 calls</a></li>
+          <li><a href="/en/for-companies.html">For companies</a></li>
+          <li><a href="/en/games.html" aria-current="page">Games</a></li>
+          <li><a href="/en/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="language-switch" aria-label="Language selection">
+        <a href="/games.html" lang="it" hreflang="it">IT</a>
+        <span class="active">EN</span>
+      </div>
+    </div>
+  </header>
+<div class="game-hero"><div class="head"><div class="brand">Games · Social research methodology</div><h1>Mission: Spot the Errors</h1><p>A fictional company wants to assess employee well-being. The research is finished, but something is not quite right. Can you spot all 17 hidden errors across three challenges?</p></div></div>
+<main>
+<div class="overview"><span id="progressText">0 of 3 challenges checked</span><strong id="totalText">0 / 17 points</strong></div><div class="progressbar" aria-hidden="true"><div id="progressFill" style="width:0%"></div></div>
+<nav class="tabs" aria-label="Choose a challenge" id="tabs"></nav>
+<section class="panel" id="panel" aria-labelledby="challengeTitle"></section>
+<div id="summary" class="summary" hidden></div>
+<p class="game-note">Experimental learning resource: fictional data and organisation. The game neither transmits nor stores answers. The score is not a validated measure of competence.</p>
+<div id="announcement" class="sr" aria-live="polite"></div>
+</main>
+<footer class="site-footer">
+  <span>© 2026 Alfredo Matrella</span>
+  <a href="https://www.linkedin.com/in/alfredomatrella/">LinkedIn</a>
+  <a href="https://scholar.google.com/citations?user=5FpAe68AAAAJ">Google Scholar</a>
+  <a href="/en/updates.html">Updates</a>
+  <a href="/en/transparency.html">Privacy and cookies policy</a>
+  <a href="/en/transparency.html#cookie" data-cookie-preferences>Cookie preferences</a>
+</footer>
+<script>
+'use strict';
+const matrix = [
+ [
+  "P01",
+  34,
+  1,
+  5,
+  2,
+  4,
+  "Administration"
+ ],
+ [
+  "P02",
+  51,
+  2,
+  5,
+  0,
+  3,
+  "Operations"
+ ],
+ [
+  "P03",
+  17,
+  1,
+  4,
+  1,
+  2,
+  "Sales"
+ ],
+ [
+  "P04",
+  42,
+  3,
+  3,
+  5,
+  4,
+  "Administration"
+ ],
+ [
+  "P05",
+  28,
+  2,
+  5,
+  3,
+  6,
+  "Operations"
+ ],
+ [
+  "P06",
+  65,
+  1,
+  4,
+  "O",
+  5,
+  "Sales"
+ ],
+ [
+  "P07",
+  39,
+  4,
+  5,
+  2,
+  3,
+  "Operations"
+ ],
+ [
+  "P02",
+  23,
+  2,
+  5,
+  5,
+  1,
+  "Sales"
+ ],
+ [
+  "P09",
+  46,
+  1,
+  0,
+  0,
+  3,
+  "Administration"
+ ],
+ [
+  "P10",
+  57,
+  3,
+  5,
+  1,
+  2,
+  "Operations "
+ ]
+];
+const cols=["ID","Age","Contract","Days worked","Remote work days","Satisfaction","Department"];
+const itemCards=[
+ {
+  "id": "q1",
+  "text": "In the past four weeks, did you meet all your scheduled work deadlines?",
+  "detail": "Yes · No · Not applicable (no deadlines during this period)"
+ },
+ {
+  "id": "q2",
+  "text": "Overall, how satisfied or dissatisfied are you with your pay and flexible working hours?",
+  "detail": "Very dissatisfied · Somewhat dissatisfied · Neither satisfied nor dissatisfied · Somewhat satisfied · Very satisfied"
+ },
+ {
+  "id": "q3",
+  "text": "How much do you agree with the company’s excellent decision to introduce remote working?",
+  "detail": "Strongly disagree · Somewhat disagree · Neither agree nor disagree · Somewhat agree · Strongly agree"
+ },
+ {
+  "id": "q4",
+  "text": "How many hours did you work last week?",
+  "detail": "0–10 · 10–20 · 20–30 · 30–40 · Over 40"
+ },
+ {
+  "id": "q5",
+  "text": "In the past four weeks, how often have you encountered technical difficulties at work?",
+  "detail": "Strongly disagree · Somewhat disagree · Neither agree nor disagree · Somewhat agree · Strongly agree"
+ },
+ {
+  "id": "q6",
+  "text": "Overall, how satisfied or dissatisfied are you with the digital tools you use for work?",
+  "detail": "Very dissatisfied · Neither satisfied nor dissatisfied · Somewhat satisfied · Satisfied · Very satisfied"
+ },
+ {
+  "id": "q7",
+  "text": "On how many of the past seven days did you work remotely?",
+  "detail": "0 (no days) · 1 · 2 · 3 · 4 · 5 · 6 · 7 (all seven days)"
+ },
+ {
+  "id": "q8",
+  "text": "Thinking about communications you received from your line manager over the past four weeks, how clear was their content?",
+  "detail": "Not at all clear · Slightly clear · Moderately clear · Very clear · Completely clear · Not applicable (no communications received or no line manager)"
+ }
+];
+const reportCards=[
+ {
+  "id": "r1",
+  "text": "60% of all employees are satisfied with their job.",
+  "detail": "Evidence: voluntary survey, 80 responses out of 400 employees; 48 respondents were satisfied."
+ },
+ {
+  "id": "r2",
+  "text": "The proportion of satisfied respondents increased by 10 percentage points between the two surveys.",
+  "detail": "Evidence: satisfied respondents: 40% in June, 50% in December; separate surveys using the same definition of satisfaction."
+ },
+ {
+  "id": "r3",
+  "text": "Remote working causes an increase in well-being.",
+  "detail": "Evidence: positive correlation, r = 0.40, between remote work days and well-being, measured in the same survey."
+ },
+ {
+  "id": "r4",
+  "text": "30% of the 80 respondents attended a training course.",
+  "detail": "Evidence: 60 people answered this question; 18 reported having attended a course. The other 20 did not answer."
+ },
+ {
+  "id": "r5",
+  "text": "The mean number of remote work days reported by the 80 respondents is 2.1.",
+  "detail": "Evidence: all 80 respondents stated their number of remote work days during the observed week; the sum is 168 days."
+ },
+ {
+  "id": "r6",
+  "text": "A mean satisfaction score of 4.1 out of 5 means that 82% of respondents are satisfied.",
+  "detail": "Evidence: only the mean is known; the distribution of responses is unavailable."
+ },
+ {
+  "id": "r7",
+  "text": "Among respondents, the proportion who are satisfied in department A is 2 percentage points higher than in department B; the statistical significance of the difference has not been assessed.",
+  "detail": "Evidence: among respondents, 62% (A) and 60% (B) were satisfied."
+ },
+ {
+  "id": "r8",
+  "text": "The relative decrease in the proportion of dissatisfied respondents is 5%.",
+  "detail": "Evidence: the proportion among respondents fell from 20% to 15%."
+ }
+];
+const challenges=[
+ {
+  "tab": "Data matrix",
+  "title": "1. The imperfect dataset",
+  "description": "Check each value against the data dictionary. If two cells are involved in the same inconsistency (duplicate ID or relationship between variables), selecting either one is sufficient. Do not flag values that are unusual but valid. Inspection mode lets you check data types and lengths.",
+  "kind": "matrix",
+  "hints": [
+   "Check that IDs are unique and values are within the allowed domains.",
+   "At least one issue can only be found by comparing two columns in the same row.",
+   "Check numeric data types and whether category labels exactly match the dictionary."
+  ],
+  "issues": [
+   {
+    "keys": [
+     "m-1-0",
+     "m-7-0"
+    ],
+    "label": "Duplicate identifier",
+    "where": "ID P02, rows 2 and 8",
+    "why": "Two records share an identifier that should be unique. Check the original records before deciding how to correct them."
+   },
+   {
+    "keys": [
+     "m-2-1"
+    ],
+    "label": "Age outside the allowed domain",
+    "where": "Row 3, Age = 17",
+    "why": "The intended population is aged 18 to 65. This value conflicts with the stated inclusion criterion and must be checked against the source."
+   },
+   {
+    "keys": [
+     "m-3-3",
+     "m-3-4"
+    ],
+    "label": "Logical inconsistency between variables",
+    "where": "Row 4, 3 days worked and 5 remote work days",
+    "why": "Remote work days are a subset of days worked. These two values cannot both be correct; check the source to determine which is wrong."
+   },
+   {
+    "keys": [
+     "m-4-5"
+    ],
+    "label": "Score outside the scale",
+    "where": "Row 5, Satisfaction = 6",
+    "why": "The instrument allows integer values from 1 to 5. A value of 6 cannot be interpreted as greater satisfaction: it is outside the permitted range."
+   },
+   {
+    "keys": [
+     "m-6-2"
+    ],
+    "label": "Undefined category code",
+    "where": "Row 7, Contract = 4",
+    "why": "The dictionary defines codes 1, 2 and 3 only. Code 4 has no defined meaning."
+   },
+   {
+    "keys": [
+     "m-5-4"
+    ],
+    "label": "Letter in a numeric field",
+    "where": "Row 6, Remote work days = O",
+    "why": "The uppercase letter O resembles the digit 0 but is alphabetic. The field requires a number; verify the original data before replacing it."
+   },
+   {
+    "keys": [
+     "m-9-6"
+    ],
+    "label": "Trailing space in a category label",
+    "where": "Row 10, Department = \"Operations \"",
+    "why": "The label contains an extra trailing space. It differs from the permitted category \"Operations\" and may create a spurious category in frequency tables. Verify and standardise the labels."
+   }
+  ]
+ },
+ {
+  "tab": "Scales and items",
+  "title": "2. The imperfect questionnaire",
+  "description": "Review eight survey items and their response options. Select the five that contain a clear flaw in question wording or response design.",
+  "kind": "cards",
+  "cards": [
+   {
+    "id": "q1",
+    "text": "In the past four weeks, did you meet all your scheduled work deadlines?",
+    "detail": "Yes · No · Not applicable (no deadlines during this period)"
+   },
+   {
+    "id": "q2",
+    "text": "Overall, how satisfied or dissatisfied are you with your pay and flexible working hours?",
+    "detail": "Very dissatisfied · Somewhat dissatisfied · Neither satisfied nor dissatisfied · Somewhat satisfied · Very satisfied"
+   },
+   {
+    "id": "q3",
+    "text": "How much do you agree with the company’s excellent decision to introduce remote working?",
+    "detail": "Strongly disagree · Somewhat disagree · Neither agree nor disagree · Somewhat agree · Strongly agree"
+   },
+   {
+    "id": "q4",
+    "text": "How many hours did you work last week?",
+    "detail": "0–10 · 10–20 · 20–30 · 30–40 · Over 40"
+   },
+   {
+    "id": "q5",
+    "text": "In the past four weeks, how often have you encountered technical difficulties at work?",
+    "detail": "Strongly disagree · Somewhat disagree · Neither agree nor disagree · Somewhat agree · Strongly agree"
+   },
+   {
+    "id": "q6",
+    "text": "Overall, how satisfied or dissatisfied are you with the digital tools you use for work?",
+    "detail": "Very dissatisfied · Neither satisfied nor dissatisfied · Somewhat satisfied · Satisfied · Very satisfied"
+   },
+   {
+    "id": "q7",
+    "text": "On how many of the past seven days did you work remotely?",
+    "detail": "0 (no days) · 1 · 2 · 3 · 4 · 5 · 6 · 7 (all seven days)"
+   },
+   {
+    "id": "q8",
+    "text": "Thinking about communications you received from your line manager over the past four weeks, how clear was their content?",
+    "detail": "Not at all clear · Slightly clear · Moderately clear · Very clear · Completely clear · Not applicable (no communications received or no line manager)"
+   }
+  ],
+  "hints": [
+   "Asking two things in one item may make the answer ambiguous.",
+   "Check whether each response scale matches its question.",
+   "Check whether categories are mutually exclusive and alternatives are balanced."
+  ],
+  "issues": [
+   {
+    "keys": [
+     "q2"
+    ],
+    "label": "Double-barrelled question",
+    "where": "Item 2",
+    "why": "Pay and flexible working hours are distinct dimensions. A person may be satisfied with one but dissatisfied with the other. Two separate items are needed."
+   },
+   {
+    "keys": [
+     "q3"
+    ],
+    "label": "Leading question",
+    "where": "Item 3",
+    "why": "The adjective “excellent” expresses a positive judgement before the respondent has answered. Neutral wording would ask respondents to assess the decision without evaluating it for them."
+   },
+   {
+    "keys": [
+     "q4"
+    ],
+    "label": "Overlapping categories",
+    "where": "Item 4",
+    "why": "Someone who worked exactly 10, 20 or 30 hours could choose two categories. A solution that also accommodates fractional hours: 0 to less than 10; 10 to less than 20; 20 to less than 30; 30 to less than 40; 40 or more."
+   },
+   {
+    "keys": [
+     "q5"
+    ],
+    "label": "Mismatch between item and scale",
+    "where": "Item 5",
+    "why": "A frequency question requires frequency options, not agreement options. For example: never, rarely, sometimes, often, always, referring to the past four weeks; not applicable if the respondent did not work during that period."
+   },
+   {
+    "keys": [
+     "q6"
+    ],
+    "label": "Unbalanced satisfaction scale",
+    "where": "Item 6",
+    "why": "The options give satisfaction three levels, dissatisfaction only one, and one neutral category. To measure both poles in a balanced way: very dissatisfied, somewhat dissatisfied, neither satisfied nor dissatisfied, somewhat satisfied, very satisfied."
+   }
+  ]
+ },
+ {
+  "tab": "Report and conclusions",
+  "title": "3. The imperfect report",
+  "description": "Management has received eight report excerpts. For each, compare the conclusion with its supporting evidence. Select the five conclusions that are unsupported or numerically incorrect.",
+  "kind": "cards",
+  "cards": [
+   {
+    "id": "r1",
+    "text": "60% of all employees are satisfied with their job.",
+    "detail": "Evidence: voluntary survey, 80 responses out of 400 employees; 48 respondents were satisfied."
+   },
+   {
+    "id": "r2",
+    "text": "The proportion of satisfied respondents increased by 10 percentage points between the two surveys.",
+    "detail": "Evidence: satisfied respondents: 40% in June, 50% in December; separate surveys using the same definition of satisfaction."
+   },
+   {
+    "id": "r3",
+    "text": "Remote working causes an increase in well-being.",
+    "detail": "Evidence: positive correlation, r = 0.40, between remote work days and well-being, measured in the same survey."
+   },
+   {
+    "id": "r4",
+    "text": "30% of the 80 respondents attended a training course.",
+    "detail": "Evidence: 60 people answered this question; 18 reported having attended a course. The other 20 did not answer."
+   },
+   {
+    "id": "r5",
+    "text": "The mean number of remote work days reported by the 80 respondents is 2.1.",
+    "detail": "Evidence: all 80 respondents stated their number of remote work days during the observed week; the sum is 168 days."
+   },
+   {
+    "id": "r6",
+    "text": "A mean satisfaction score of 4.1 out of 5 means that 82% of respondents are satisfied.",
+    "detail": "Evidence: only the mean is known; the distribution of responses is unavailable."
+   },
+   {
+    "id": "r7",
+    "text": "Among respondents, the proportion who are satisfied in department A is 2 percentage points higher than in department B; the statistical significance of the difference has not been assessed.",
+    "detail": "Evidence: among respondents, 62% (A) and 60% (B) were satisfied."
+   },
+   {
+    "id": "r8",
+    "text": "The relative decrease in the proportion of dissatisfied respondents is 5%.",
+    "detail": "Evidence: the proportion among respondents fell from 20% to 15%."
+   }
+  ],
+  "hints": [
+   "Check which group of people each percentage refers to.",
+   "An observed correlation alone does not establish a causal effect.",
+   "Distinguish relative percentages, percentage points and mean scores."
+  ],
+  "issues": [
+   {
+    "keys": [
+     "r1"
+    ],
+    "label": "Unsupported generalisation",
+    "where": "Excerpt 1",
+    "why": "The 60% refers to respondents. Voluntary participation may introduce selection bias, and we do not know whether the 80 respondents are representative of all 400 employees."
+   },
+   {
+    "keys": [
+     "r3"
+    ],
+    "label": "Jump from correlation to causation",
+    "where": "Excerpt 3",
+    "why": "A cross-sectional correlation cannot rule out confounding or reverse causality. We can conclude that the variables are associated, not that one causes the other."
+   },
+   {
+    "keys": [
+     "r4"
+    ],
+    "label": "Incorrect denominator",
+    "where": "Excerpt 4",
+    "why": "18/60 = 30% of those who answered the item. The 30% figure for all 80 participants is unsupported: 18/80 = 22.5% reported attending a course; the status of the other 20 is unknown."
+   },
+   {
+    "keys": [
+     "r6"
+    ],
+    "label": "Confusing a mean with a proportion",
+    "where": "Excerpt 6",
+    "why": "Dividing 4.1 by 5 does not yield the proportion of satisfied people. An operational definition and response frequencies are needed. If scores 4 and 5 are defined as satisfied, nine scores of 4 and one of 5 give a mean of 4.1 and 100% satisfied; seven scores of 5 and three of 2 give the same mean but 70% satisfied."
+   },
+   {
+    "keys": [
+     "r8"
+    ],
+    "label": "Relative change versus percentage points",
+    "where": "Excerpt 8",
+    "why": "Moving from 20% to 15% is a decrease of 5 percentage points. The relative change is (15−20)/20 = −25%, not −5%."
+   }
+  ]
+ }
+];
+const totalPossible=challenges.reduce((n,t)=>n+t.issues.length,0);
+const targetedHints=[
+ [
+  "In the ID column, each code should appear only once. Compare rows 2 and 8.",
+  "Check the age in row 3 against the range permitted by the dictionary.",
+  "In row 4, compare days worked with remote work days. Can both be correct?",
+  "Check whether the satisfaction score in row 5 belongs to the stated scale.",
+  "Check the contract code in row 7 against the permitted categories.",
+  "In the Remote work days column, look closely at characters that resemble zero. Inspect the data type.",
+  "Compare the length of seemingly identical Department labels with the dictionary."
+ ],
+ [
+  "Read item 2 again: can one answer distinguish opinions about both dimensions?",
+  "In item 3, look for adjectives that express a judgement about the company’s decision in advance.",
+  "For item 4, imagine someone who worked exactly 20 hours: how many options could they choose?",
+  "In item 5, compare what the question asks with what the response options measure.",
+  "In item 6, count the positive and negative response options."
+ ],
+ [
+  "In excerpt 1, is 60% calculated from the 80 respondents or from all 400 employees?",
+  "In excerpt 3, ask whether the data rule out alternative causes or establish the direction of the effect.",
+  "In excerpt 4, calculate 18 divided by 60, then 18 divided by 80. Who does the 30% refer to?",
+  "In excerpt 6, does a mean tell us how many people chose a particular response option?",
+  "In excerpt 8, calculate the difference in percentage points, then divide it by the initial value."
+ ]
+];
+const initialState=()=>({selected:new Set(),submitted:false,hints:0,usedHints:[],score:0,raw:true});
+const states=challenges.map(initialState);
+let active=0;
+const byId=id=>document.getElementById(id);
+const matched=(issue,state)=>issue.keys.some(k=>state.selected.has(k));
+const scoreFor=(test,state)=>test.issues.filter(issue=>matched(issue,state)).length;
+const allKeys=test=>new Set(test.issues.flatMap(issue=>issue.keys));
+const safe=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nextHint=(test,state)=>test.issues.map((_,i)=>i).find(i=>!state.usedHints.includes(i)&&!matched(test.issues[i],state));
+
+function rawValue(v,col){return col===0||col===6?'"'+String(v)+'"':String(v);}
+function describeValue(v){return typeof v==='string'?'Type: text | Length: '+v.length+' characters':'Type: number';}
+function inspectCell(key){if(active!==0||!states[0].raw)return;const [,r,c]=key.split('-');const v=matrix[Number(r)][Number(c)];const box=byId('cellInspector');box.textContent='Row '+(Number(r)+1)+' - '+cols[Number(c)]+' | '+describeValue(v);}
+function renderMatrix(){
+  const {raw,submitted}=states[active];
+  return '<div class="codebook"><h3>Data dictionary</h3><ul><li>ID: unique per employee (one row per person)</li><li>Age: integers 18–65 (inclusion criterion)</li><li>Contract: 1 = permanent, 2 = fixed-term, 3 = other</li><li>Days worked: integers 0–5 in the observed week, with five scheduled working days</li><li>Remote work days: integers 0–5 in the same week, no greater than days worked</li><li>Overall job satisfaction: integer score 1–5, not restricted to the observed week</li><li>Department: Administration, Operations, Sales (exact labels)</li><li>Age, Contract, Days worked, Remote work days and Satisfaction: values stored as numbers, not text</li></ul></div>'+
+  '<div class="rawtools"><button class="btn" id="rawToggle" type="button" aria-pressed="'+String(raw)+'">'+(raw?'Disable inspection':'Enable value inspection')+'</button><span class="note"><b>'+ (raw?'Inspection enabled':'Standard view enabled') +'</b> · ' +(raw?'Hover over a cell or select it to inspect its data type and length.':'Enable inspection to check data types and lengths.')+'</span></div>'+
+  (raw?'<p class="note cell-inspector" id="cellInspector" role="status">Select a cell to inspect it.</p>':'')+
+  '<p class="note matrix-help">Select suspicious cells. On smaller screens, scroll horizontally to see every column.</p>'+
+  '<div class="table-wrap" role="region" aria-label="Data matrix, horizontally scrollable" tabindex="0"><table class="matrix '+(raw?'raw-matrix':'')+'"><thead><tr><th scope="col">Row</th>'+cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+matrix.map((row,i)=>'<tr><th scope="row">'+(i+1)+'</th>'+row.map((v,j)=>'<td><button class="cell pick" data-key="m-'+i+'-'+j+'" aria-pressed="false" '+(raw?'title="'+safe(describeValue(v))+'" ':'')+'aria-label="Row '+(i+1)+', '+safe(cols[j])+': '+safe(rawValue(v,j))+'">'+safe(rawValue(v,j))+'</button></td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+}
+function renderCards(test){
+  return '<div class="choices">'+test.cards.map((c,i)=>'<button type="button" class="choice pick" data-key="'+safe(c.id)+'" aria-pressed="false"><span class="topline"><span class="number">'+(active===1?'Item ':'Excerpt ')+(i+1)+'</span><span class="tick" aria-hidden="true"></span></span><span class="item">'+safe(c.text)+'</span><span class="detail">'+safe(c.detail)+'</span></button>').join('')+'</div>';
+}
+function render(){
+  const test=challenges[active],state=states[active];
+  byId('tabs').innerHTML=challenges.map((t,i)=>'<button type="button" class="tab '+(i===active?'active':'')+'" data-tab="'+i+'" aria-current="'+(i===active?'step':'false')+'"><strong>'+safe(t.tab)+'</strong><small>'+(states[i].submitted?(states[i].score===t.issues.length?'Solved':'Checked')+' · '+states[i].score+'/'+t.issues.length:t.issues.length+' errors to find')+'</small></button>').join('');
+  byId('panel').innerHTML='<h2 id="challengeTitle">'+safe(test.title)+'</h2><p class="intro">'+safe(test.description)+'</p><div id="resultBanner" class="result-banner" hidden></div><div class="hint" id="hintBox" hidden></div>'+(test.kind==='matrix'?renderMatrix():renderCards(test))+'<div class="toolbar"><div><div class="counter" id="counter"></div><div class="note" id="statusNote"></div></div><div class="actions"><button class="btn" id="reset">Restart</button><button class="btn" id="hint">Hint</button><button class="btn primary" id="submit">Check answers</button></div></div><div class="result" id="result" hidden tabindex="-1"></div>';
+  paint();updateOverview();
+}
+function paint(){
+  const test=challenges[active],state=states[active],keys=allKeys(test),goal=test.issues.length;
+  const missing=goal-state.score,errors=[...state.selected].filter(k=>!keys.has(k)).length;
+  byId('panel').querySelectorAll('.pick').forEach(el=>{
+    const key=el.dataset.key,selected=state.selected.has(key),issue=test.issues.find(i=>i.keys.includes(key));
+    const found=state.submitted&&!!issue&&matched(issue,state);
+    const missed=state.submitted&&!!issue&&!matched(issue,state);
+    const wrong=state.submitted&&selected&&!issue;
+    el.classList.toggle('selected',selected);el.classList.toggle('solution',found);el.classList.toggle('missed',missed);el.classList.toggle('wrong',wrong);
+    el.setAttribute('aria-pressed',String(selected));el.disabled=state.submitted;
+    const tick=el.querySelector('.tick');if(tick)tick.textContent=wrong?'×':missed?'!':(selected||found?'✓':'');
+    if(state.submitted){const label=found?'Error found':missed?'Missed error':wrong?'Incorrect selection':'No error in this element';el.setAttribute('title',label);if(el.classList.contains('cell'))el.setAttribute('aria-label',el.getAttribute('aria-label')+' — '+label);}
+  });
+  const banner=byId('resultBanner');banner.hidden=!state.submitted;
+  if(state.submitted){banner.className='result-banner '+(missing?'partial':'perfect');banner.innerHTML='<strong>'+(missing?'Partial result: '+state.score+' of '+goal+' errors found.':'Complete result: '+goal+' of '+goal+' errors found.')+'</strong><p>'+(missing?(missing===1?'You missed one error.':'You missed '+missing+' errors.')+' Review the elements highlighted in yellow and the explanations.':'You found all the errors.')+'</p><div class="legend"><span><i class="swatch green"></i>Found</span><span><i class="swatch amber"></i>Missed</span><span><i class="swatch red"></i>Incorrect selection</span></div>';}
+  byId('counter').textContent=state.submitted?'Result: '+state.score+' / '+goal+' · missed: '+missing:state.selected.size+' / '+goal+' selections';
+  byId('statusNote').textContent=state.submitted?'Missed errors in yellow; incorrect selections in red.':'Select an element again to deselect it.';
+  byId('submit').disabled=state.submitted;
+  byId('hint').disabled=state.submitted||nextHint(test,state)===undefined;
+  byId('hint').textContent='Targeted hint ('+state.hints+')';
+  const hintBox=byId('hintBox');hintBox.hidden=state.hints===0;hintBox.innerHTML=state.hints?'<strong>Hints received</strong><ol>'+state.usedHints.map(i=>'<li>'+safe(targetedHints[active][i])+'</li>').join('')+'</ol>':'';
+  const result=byId('result');result.hidden=!state.submitted;
+  if(state.submitted){
+    const redundant=[...state.selected].filter(k=>keys.has(k)).length-state.score;
+    const ordered=[...test.issues].sort((a,b)=>Number(matched(a,state))-Number(matched(b,state)));
+    result.innerHTML='<div class="result-head"><div class="score '+(missing?'partial-score':'')+'">'+state.score+'/'+goal+'</div><div><h3>'+(missing?'Review: '+missing+' errors missed':'All errors found!')+'</h3><div class="note">'+state.score+' found · '+missing+' missed · '+errors+' incorrect selections · '+state.hints+' hints'+(redundant?' · '+redundant+' selections of the same error':'')+'</div></div></div>'+ordered.map(issue=>'<div class="feedback '+(matched(issue,state)?'found-feedback':'missed-feedback')+'"><strong><span class="mark '+(matched(issue,state)?'':'miss')+'">'+(matched(issue,state)?'✓ Found':'! Missed')+'</span>'+safe(issue.label)+'</strong><p><b>'+safe(issue.where)+'</b> — '+safe(issue.why)+'</p></div>').join('')+(active<2?'<button class="btn primary" id="next" style="margin-top:16px">Next challenge →</button>':'');
+  }
+}
+function updateOverview(){
+  const done=states.filter(s=>s.submitted).length,total=states.reduce((a,s)=>a+(s.submitted?s.score:0),0);
+  byId('progressText').textContent=done+' of 3 challenges checked';byId('totalText').textContent=total+' / '+totalPossible+' points';byId('progressFill').style.width=(done/3*100)+'%';
+  const summary=byId('summary');summary.hidden=done!==3;summary.innerHTML=done===3?'<strong>Overall result: '+total+'/'+totalPossible+'</strong><p>'+ (total===totalPossible?'You found all the errors.':'Errors missed: '+(totalPossible-total)+'.')+' You used '+states.reduce((n,s)=>n+s.hints,0)+' hints. This score describes performance in this exercise only; it is not a validated measure of methodological competence.</p><button class="btn" id="copyResult">Copy result</button><span id="copyStatus" class="note" role="status" style="margin-left:10px"></span>':'';
+}
+function announce(text){byId('announcement').textContent=text;}
+byId('tabs').addEventListener('click',event=>{const button=event.target.closest('[data-tab]');if(!button)return;active=Number(button.dataset.tab);render();});
+byId('panel').addEventListener('click',event=>{
+  const el=event.target.closest('button');if(!el)return;const state=states[active],test=challenges[active];
+  if(el.classList.contains('pick')&&!state.submitted){
+    const key=el.dataset.key;if(state.selected.has(key))state.selected.delete(key);else if(state.selected.size<test.issues.length)state.selected.add(key);else{announce('You have reached the limit. Deselect an element before continuing.');byId('statusNote').textContent='Limit of '+test.issues.length+' selections reached.';return;}
+    paint();inspectCell(key);announce(state.selected.size+' selections out of '+test.issues.length+'.');
+  }else if(el.id==='rawToggle'){state.raw=!state.raw;render();byId('rawToggle').focus();announce(state.raw?'Raw value view enabled.':'Standard view enabled.');}
+  else if(el.id==='hint'&&!state.submitted){const i=nextHint(test,state);if(i===undefined)return;state.usedHints.push(i);state.hints=state.usedHints.length;if(active===0&&i>=5&&!state.raw){state.raw=true;render();}else paint();announce(targetedHints[active][i]);byId('hintBox').scrollIntoView({block:'nearest',behavior:'smooth'});}
+  else if(el.id==='reset'){states[active]=initialState();render();announce('Challenge reset.');}
+  else if(el.id==='submit'&&!state.submitted){state.submitted=true;state.score=scoreFor(test,state);if(active===0)state.raw=true;render();byId('resultBanner').scrollIntoView({block:'nearest',behavior:'smooth'});announce('Result: '+state.score+' of '+test.issues.length+'. Errors missed: '+(test.issues.length-state.score)+'.');}
+  else if(el.id==='next'&&active<2){active++;render();byId('challengeTitle').setAttribute('tabindex','-1');byId('challengeTitle').focus();}
+});
+byId('summary').addEventListener('click',async event=>{if(event.target.id!=='copyResult')return;const total=states.reduce((a,s)=>a+s.score,0),hints=states.reduce((a,s)=>a+s.hints,0),message="Mission: Spot the Errors: "+total+'/'+totalPossible+' errors found, '+hints+' hints. '+challenges.map((t,i)=>t.tab+': '+states[i].score+'/'+t.issues.length).join(' · ');try{await navigator.clipboard.writeText(message);byId('copyStatus').textContent='Result copied.';}catch{byId('copyStatus').textContent=message;}});
+render();
+
+</script>
+</body>
+</html>
