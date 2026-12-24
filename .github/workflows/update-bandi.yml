@@ -1,6 +1,12 @@
 name: Aggiorna i bandi Area 14
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/update-bandi.yml"
+      - "scripts/update-bandi.mjs"
+      - "bandi-data.mjs"
   schedule:
     - cron: "41 5,17 * * *"
   workflow_dispatch:
@@ -17,10 +23,10 @@ jobs:
     if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           ref: ${{ github.event.repository.default_branch }}
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: "24"
       - name: Aggiorna RSS e contenuti statici
