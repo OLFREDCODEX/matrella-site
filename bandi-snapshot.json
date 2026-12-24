@@ -1,28 +1,6 @@
 {
-  "updatedAt": "2026-12-21T23:47:45.350Z",
+  "updatedAt": "2026-12-24T08:12:07.876Z",
   "items": [
-    {
-      "type": "Contratto di ricerca",
-      "gsps": "14/GSPS-06",
-      "title": "Procedura pubblica di selezione per 6 contratti di ricerca",
-      "institution": "Univ. BERGAMO",
-      "deadline": "21/12/2026 - alle ore 23:59",
-      "testoScheda": "scade il 21/12/2026 - alle ore 23:59 Univ. BERGAMO Titolo: Procedura pubblica di selezione per 6 contratti di ricerca Settore ECON-07/A Economia e gestione delle imprese Settore GIUR-06/A Diritto amministrativo e pubblico Settore ECON-06/A Economia aziendale Settore IINF-05/A Sistemi di elaborazione delle informazioni Settore GSPS-06/A Sociologia dei processi culturali e comunicativi Settore PEMM-01/B Cinema, fotografia, radio, televisione e media digitali",
-      "posti": null,
-      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320651",
-      "officialSearchUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-06&azione=cerca"
-    },
-    {
-      "type": "Contratto di ricerca",
-      "gsps": "14/GSPS-06",
-      "title": "n. 2 contratti di ricerca art. 22 L. 240/2010 - 2026CR15",
-      "institution": "Univ. PADOVA",
-      "deadline": "22/12/2026 - alle ore 13:00",
-      "testoScheda": "scade il 22/12/2026 - alle ore 13:00 Univ. PADOVA Titolo: n. 2 contratti di ricerca art. 22 L. 240/2010 - 2026CR15 Settore GSPS-06/A Sociologia dei processi culturali e comunicativi Settore GEOS-01/B Petrologia Numero posti: 2",
-      "posti": 2,
-      "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320904",
-      "officialSearchUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-06&azione=cerca"
-    },
     {
       "type": "Contratto di ricerca",
       "gsps": "14/GSPS-06",
@@ -33,6 +11,28 @@
       "posti": 1,
       "sourceUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321207",
       "officialSearchUrl": "https://bandi.mur.gov.it/contrattidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-06&azione=cerca"
+    },
+    {
+      "type": "Incarico di ricerca",
+      "gsps": "14/GSPS-03",
+      "title": "Continuità e cambiamento: le istituzioni pubbliche nel Novecento",
+      "institution": "ROMA \"La Sapienza\"",
+      "deadline": "21/01/2027 - alle ore 23:59",
+      "testoScheda": "scade il 21/01/2027 - alle ore 23:59 ROMA \"La Sapienza\" Titolo: Continuità e cambiamento: le istituzioni pubbliche nel Novecento Settore GSPS-03/B Storia delle istituzioni politiche",
+      "posti": null,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322502",
+      "officialSearchUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-03&azione=cerca"
+    },
+    {
+      "type": "Incarico di ricerca",
+      "gsps": "14/GSPS-06",
+      "title": "Avviso Manifestazione di interesse per il progetto VERA: approccio europeo tra arte e giornalismo per rafforzare l’alfabetizzazione ai media visuali attraverso attività creative e intergenerazionali per la resilienza democratica, CUP F73C26000910002.",
+      "institution": "Univ. FERRARA",
+      "deadline": "07/01/2027 - alle ore 12:00",
+      "testoScheda": "scade il 07/01/2027 - alle ore 12:00 Univ. FERRARA Titolo: Avviso Manifestazione di interesse per il progetto VERA: approccio europeo tra arte e giornalismo per rafforzare l’alfabetizzazione ai media visuali attraverso attività creative e intergenerazionali per la resilienza democratica, CUP F73C26000910002. Settore GSPS-06/A Sociologia dei processi culturali e comunicativi Numero posti: 1",
+      "posti": 1,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322291",
+      "officialSearchUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-06&azione=cerca"
     },
     {
       "type": "Incarico post-doc",
@@ -47,17 +47,6 @@
     },
     {
       "type": "Incarico post-doc",
-      "gsps": "14/GSPS-06",
-      "title": "Incarico post-doc art. 22-bis L. 240/2010",
-      "institution": "Univ. MILANO",
-      "deadline": "23/12/2026 - alle ore 12:00",
-      "testoScheda": "scade il 23/12/2026 - alle ore 12:00 Univ. MILANO Titolo: Incarico post-doc art. 22-bis L. 240/2010 Settore GSPS-06/A Sociologia dei processi culturali e comunicativi Numero posti: 1",
-      "posti": 1,
-      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321365",
-      "officialSearchUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-06&azione=cerca"
-    },
-    {
-      "type": "Incarico post-doc",
       "gsps": "14/GSPS-08",
       "title": "Supporto alla gestione del progetto, della qualità e dei rapporti con le aziende e il settore privato.",
       "institution": "Istituto Nazionale di Fisica Nucleare",
@@ -66,17 +55,6 @@
       "posti": 1,
       "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321909",
       "officialSearchUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-08&azione=cerca"
-    },
-    {
-      "type": "RTD-B",
-      "gsps": "14/GSPS-05",
-      "title": "PROCEDURA COMPARATIVA PUBBLICA PER IL RECLUTAMENTO DI N. 5 RTD B, PRESSO I DIPARTIMENTI DI MEDICINA, CHIRURGIA E FARMACIA E DI SCIENZE UMANISTICHE E SOCIALI.",
-      "institution": "Univ. SASSARI",
-      "deadline": "21/12/2026 - alle ore 23:59",
-      "testoScheda": "scade il 21/12/2026 - alle ore 23:59 Univ. SASSARI Titolo: PROCEDURA COMPARATIVA PUBBLICA PER IL RECLUTAMENTO DI N. 5 RTD B, PRESSO I DIPARTIMENTI DI MEDICINA, CHIRURGIA E FARMACIA E DI SCIENZE UMANISTICHE E SOCIALI. S.S.D. Malattie dell'apparato locomotore MEDS-19/A S.S.D. Neurologia MEDS-12/A S.S.D. Igiene generale e applicata MEDS-24/B",
-      "posti": null,
-      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154367",
-      "officialSearchUrl": "https://bandi.mur.gov.it/jobs.php/public/cercaJobs?jv_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-05&idqualifica=22&azione=cerca"
     },
     {
       "type": "RTT",
@@ -121,6 +99,17 @@
       "posti": null,
       "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155386",
       "officialSearchUrl": "https://bandi.mur.gov.it/jobs.php/public/cercaJobs?jv_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-05&idqualifica=82&azione=cerca"
+    },
+    {
+      "type": "RTT",
+      "gsps": "14/GSPS-06",
+      "title": "Selezione per titoli e discussione pubblica per il reclutamento di 1 posto di ricercatore universitario a tempo determinato SSD GSPS-06/A GSD 14/GSPS-06 SC 14/C2",
+      "institution": "UNICUSANO - Telematica Roma",
+      "deadline": "21/01/2027 - alle ore 23:59",
+      "testoScheda": "scade il 21/01/2027 - alle ore 23:59 UNICUSANO - Telematica Roma Titolo: Selezione per titoli e discussione pubblica per il reclutamento di 1 posto di ricercatore universitario a tempo determinato SSD GSPS-06/A GSD 14/GSPS-06 SC 14/C2 S.S.D. Sociologia dei processi culturali e comunicativi GSPS-06/A",
+      "posti": null,
+      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155683",
+      "officialSearchUrl": "https://bandi.mur.gov.it/jobs.php/public/cercaJobs?jv_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-06&idqualifica=82&azione=cerca"
     },
     {
       "type": "RTT",

@@ -6,31 +6,7 @@
     <atom:link href="https://www.matrella.it/bandi.xml" rel="self" type="application/rss+xml"/>
     <description>Contratti di ricerca, incarichi di ricerca, incarichi post-doc e posti da ricercatore a tempo determinato (RTD e RTT) rilevati sul portale MUR.</description>
     <language>it</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:47:45 GMT</lastBuildDate>
-    <item>
-      <title>Procedura pubblica di selezione per 6 contratti di ricerca</title>
-      <link>https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320651</link>
-      <guid isPermaLink="false">urn:matrella:bandi:e2e41eb965283a59612203aca2ad27a9916fd96af2682b7c3433778cadb16613</guid>
-      <description>Univ. BERGAMO · Contratto di ricerca · 14/GSPS-06 · 21/12/2026 - alle ore 23:59</description>
-    </item>
-    <item>
-      <title>PROCEDURA COMPARATIVA PUBBLICA PER IL RECLUTAMENTO DI N. 5 RTD B, PRESSO I DIPARTIMENTI DI MEDICINA, CHIRURGIA E FARMACIA E DI SCIENZE UMANISTICHE E SOCIALI.</title>
-      <link>https://bandi.mur.gov.it/jobs.php/public/job/id_job/154367</link>
-      <guid isPermaLink="false">urn:matrella:bandi:8075f82dbdfe0783f66009c9e9fcc3f6f7ffb591c4bc229099ee3ed881c3dbd7</guid>
-      <description>Univ. SASSARI · RTD-B · 14/GSPS-05 · 21/12/2026 - alle ore 23:59</description>
-    </item>
-    <item>
-      <title>n. 2 contratti di ricerca art. 22 L. 240/2010 - 2026CR15</title>
-      <link>https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/320904</link>
-      <guid isPermaLink="false">urn:matrella:bandi:0c9400031fb27ca72df770528f5491a17af28d2fcb1a4b8d5508d5bbf361a6ff</guid>
-      <description>Univ. PADOVA · Contratto di ricerca · 14/GSPS-06 · 22/12/2026 - alle ore 13:00</description>
-    </item>
-    <item>
-      <title>Incarico post-doc art. 22-bis L. 240/2010</title>
-      <link>https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321365</link>
-      <guid isPermaLink="false">urn:matrella:bandi:3cec09b0dbcfbd70a2e2e3f56baf0caa3f74092cd1631ff4d59c1f3001ee4679</guid>
-      <description>Univ. MILANO · Incarico post-doc · 14/GSPS-06 · 23/12/2026 - alle ore 12:00</description>
-    </item>
+    <lastBuildDate>Thu, 24 Dec 2026 08:12:07 GMT</lastBuildDate>
     <item>
       <title>Selezione pubblica per ricercatore a tempo determinato riservata ai sensi del D.M. 5 marzo 2026, n. 193</title>
       <link>https://bandi.mur.gov.it/jobs.php/public/job/id_job/154704</link>
@@ -48,6 +24,12 @@
       <link>https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321909</link>
       <guid isPermaLink="false">urn:matrella:bandi:c27187636bf09ae733ebd093ef3a623090a324fc0bb9c1b52d32facd7bc13b8f</guid>
       <description>Istituto Nazionale di Fisica Nucleare · Incarico post-doc · 14/GSPS-02 · 14/GSPS-08 · 31/12/2026 - alle ore 23:59</description>
+    </item>
+    <item>
+      <title>Avviso Manifestazione di interesse per il progetto VERA: approccio europeo tra arte e giornalismo per rafforzare l’alfabetizzazione ai media visuali attraverso attività creative e intergenerazionali per la resilienza democratica, CUP F73C26000910002.</title>
+      <link>https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322291</link>
+      <guid isPermaLink="false">urn:matrella:bandi:1ce3c1ad84f7b9b0ad6ac6a6058b87429e2a3b8b732aef4a18403334515b97c1</guid>
+      <description>Univ. FERRARA · Incarico di ricerca · 14/GSPS-06 · 07/01/2027 - alle ore 12:00</description>
     </item>
     <item>
       <title>1 Ricercatore a tempo determinato in Tenure Track (RTT)</title>
@@ -72,6 +54,18 @@
       <link>https://bandi.mur.gov.it/jobs.php/public/job/id_job/155631</link>
       <guid isPermaLink="false">urn:matrella:bandi:a864145138a27b334474e6dbed62dd21b2fe0c0b125400729a1b254d85584c2b</guid>
       <description>ROMA &quot;La Sapienza&quot; · RTT · 14/GSPS-07 · 18/01/2027 - alle ore 23:59</description>
+    </item>
+    <item>
+      <title>Continuità e cambiamento: le istituzioni pubbliche nel Novecento</title>
+      <link>https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322502</link>
+      <guid isPermaLink="false">urn:matrella:bandi:dde318a307b3c6d5b30ae8aa39f4b0e1dd15d1ee1974d47e8c277255ea7daf2b</guid>
+      <description>ROMA &quot;La Sapienza&quot; · Incarico di ricerca · 14/GSPS-03 · 21/01/2027 - alle ore 23:59</description>
+    </item>
+    <item>
+      <title>Selezione per titoli e discussione pubblica per il reclutamento di 1 posto di ricercatore universitario a tempo determinato SSD GSPS-06/A GSD 14/GSPS-06 SC 14/C2</title>
+      <link>https://bandi.mur.gov.it/jobs.php/public/job/id_job/155683</link>
+      <guid isPermaLink="false">urn:matrella:bandi:47f9a9a18218877eb78950d8ff81299c34fa43e49fca5c5792a1155d3cfd05f3</guid>
+      <description>UNICUSANO - Telematica Roma · RTT · 14/GSPS-06 · 21/01/2027 - alle ore 23:59</description>
     </item>
   </channel>
 </rss>
