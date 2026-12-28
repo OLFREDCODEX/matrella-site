@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:34:59.172Z",
+  "updatedAt": "2026-12-28T14:47:25.892Z",
   "items": [
     {
       "type": "Contratto di ricerca",
@@ -121,17 +121,6 @@
       "posti": null,
       "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/155631",
       "officialSearchUrl": "https://bandi.mur.gov.it/jobs.php/public/cercaJobs?jv_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-07&idqualifica=82&azione=cerca"
-    },
-    {
-      "type": "RTT",
-      "gsps": "14/GSPS-08",
-      "title": "Selezione pubblica per ricercatore a tempo determinato riservata ai sensi del D.M. 5 marzo 2026, n. 193",
-      "institution": "Univ. MILANO-BICOCCA",
-      "deadline": "27/12/2026 - alle ore 23:59",
-      "testoScheda": "scade il 27/12/2026 - alle ore 23:59 Univ. MILANO-BICOCCA Titolo: Selezione pubblica per ricercatore a tempo determinato riservata ai sensi del D.M. 5 marzo 2026, n. 193 S.S.D. Sociologia dell'ambiente e del territorio GSPS-08/B",
-      "posti": null,
-      "sourceUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154704",
-      "officialSearchUrl": "https://bandi.mur.gov.it/jobs.php/public/cercaJobs?jv_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-08&idqualifica=82&azione=cerca"
     }
   ]
 }
