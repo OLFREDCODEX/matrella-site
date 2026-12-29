@@ -6,7 +6,7 @@
     <atom:link href="https://www.matrella.it/bandi.xml" rel="self" type="application/rss+xml"/>
     <description>Contratti di ricerca, incarichi di ricerca, incarichi post-doc e posti da ricercatore a tempo determinato (RTD e RTT) rilevati sul portale MUR.</description>
     <language>it</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:15:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:55:08 GMT</lastBuildDate>
     <item>
       <title>Oltre la campagna: minacce al discorso civico e all&#39;integrità elettorale in prospettiva comparata multi-paese (Mapping Italian News – Elections)</title>
       <link>https://bandi.mur.gov.it/contrattidiricerca.php/public/fellowship/id_fellow/321207</link>
@@ -42,6 +42,12 @@
       <link>https://bandi.mur.gov.it/jobs.php/public/job/id_job/155386</link>
       <guid isPermaLink="false">urn:matrella:bandi:48e33e0d13faff9831bac118db3e1519c5f847afdc360ab96a4a5336e11e7a11</guid>
       <description>Univ. TRENTO · RTT · 14/GSPS-05 · 14/01/2027 - alle ore 12:00</description>
+    </item>
+    <item>
+      <title>SELEZIONI PUBBLICHE PER IL CONFERIMENTO DI INCARICHI POST-DOC AI SENSI DELL&#39;ART. 22-BIS DELLA LEGGE N. 240/2010 PRESSO L’UNIVERSITA’ DI TORINO - BANDO EUROPEAN RESEARCH COUNCIL (49/POST_DOC)</title>
+      <link>https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322647</link>
+      <guid isPermaLink="false">urn:matrella:bandi:9d6ab10cb662cf3796ab857570de0e9cbaf69e5cbdc12a33a48e0897bc36a67c</guid>
+      <description>Univ. TORINO · Incarico post-doc · 14/GSPS-02 · 18/01/2027 - alle ore 15:00</description>
     </item>
     <item>
       <title>1 Ricercatore a tempo determinato in Tenure Track (RTT)</title>

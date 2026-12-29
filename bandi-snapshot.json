@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:15:13.967Z",
+  "updatedAt": "2026-12-29T13:55:08.583Z",
   "items": [
     {
       "type": "Contratto di ricerca",
@@ -33,6 +33,17 @@
       "posti": 1,
       "sourceUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/322291",
       "officialSearchUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-06&azione=cerca"
+    },
+    {
+      "type": "Incarico post-doc",
+      "gsps": "14/GSPS-02",
+      "title": "SELEZIONI PUBBLICHE PER IL CONFERIMENTO DI INCARICHI POST-DOC AI SENSI DELL'ART. 22-BIS DELLA LEGGE N. 240/2010 PRESSO L’UNIVERSITA’ DI TORINO - BANDO EUROPEAN RESEARCH COUNCIL (49/POST_DOC)",
+      "institution": "Univ. TORINO",
+      "deadline": "18/01/2027 - alle ore 15:00",
+      "testoScheda": "scade il 18/01/2027 - alle ore 15:00 Univ. TORINO Titolo: SELEZIONI PUBBLICHE PER IL CONFERIMENTO DI INCARICHI POST-DOC AI SENSI DELL'ART. 22-BIS DELLA LEGGE N. 240/2010 PRESSO L’UNIVERSITA’ DI TORINO - BANDO EUROPEAN RESEARCH COUNCIL (49/POST_DOC) Settore GSPS-02/A Scienza politica",
+      "posti": null,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322647",
+      "officialSearchUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-02&azione=cerca"
     },
     {
       "type": "Incarico post-doc",
