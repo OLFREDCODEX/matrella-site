@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:50:12.578Z",
+  "updatedAt": "2026-12-30T13:07:03.966Z",
   "items": [
     {
       "type": "Contratto di ricerca",
@@ -55,6 +55,17 @@
       "posti": 1,
       "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321909",
       "officialSearchUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-02&azione=cerca"
+    },
+    {
+      "type": "Incarico post-doc",
+      "gsps": "14/GSPS-08",
+      "title": "Selezione pubblica per n. 1 incarico post-doc - GSD 14/GSPS-08 - Sociologia dei processi economici, del lavoro, dell’ambiente e del territorio (SSD GSPS-08/B), finanziato da HORIZON - Università di Cagliari",
+      "institution": "Univ. CAGLIARI",
+      "deadline": "19/01/2027 - alle ore 23:59",
+      "testoScheda": "scade il 19/01/2027 - alle ore 23:59 Univ. CAGLIARI Titolo: Selezione pubblica per n. 1 incarico post-doc - GSD 14/GSPS-08 - Sociologia dei processi economici, del lavoro, dell’ambiente e del territorio (SSD GSPS-08/B), finanziato da HORIZON - Università di Cagliari Settore GSPS-08/B Sociologia dell'ambiente e del territorio Numero posti: 1",
+      "posti": 1,
+      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322496",
+      "officialSearchUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-08&azione=cerca"
     },
     {
       "type": "Incarico post-doc",
