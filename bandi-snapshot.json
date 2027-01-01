@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:50:05.464Z",
+  "updatedAt": "2027-01-01T13:56:07.594Z",
   "items": [
     {
       "type": "Incarico di ricerca",
@@ -36,17 +36,6 @@
     },
     {
       "type": "Incarico post-doc",
-      "gsps": "14/GSPS-02",
-      "title": "Supporto alla gestione del progetto, della qualità e dei rapporti con le aziende e il settore privato.",
-      "institution": "Istituto Nazionale di Fisica Nucleare",
-      "deadline": "31/12/2026 - alle ore 23:59",
-      "testoScheda": "scade il 31/12/2026 - alle ore 23:59 Istituto Nazionale di Fisica Nucleare Titolo: Supporto alla gestione del progetto, della qualità e dei rapporti con le aziende e il settore privato. Numero posti: 1",
-      "posti": 1,
-      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321909",
-      "officialSearchUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-02&azione=cerca"
-    },
-    {
-      "type": "Incarico post-doc",
       "gsps": "14/GSPS-08",
       "title": "Selezione pubblica per n. 1 incarico post-doc - GSD 14/GSPS-08 - Sociologia dei processi economici, del lavoro, dell’ambiente e del territorio (SSD GSPS-08/B), finanziato da HORIZON - Università di Cagliari",
       "institution": "Univ. CAGLIARI",
@@ -54,17 +43,6 @@
       "testoScheda": "scade il 19/01/2027 - alle ore 23:59 Univ. CAGLIARI Titolo: Selezione pubblica per n. 1 incarico post-doc - GSD 14/GSPS-08 - Sociologia dei processi economici, del lavoro, dell’ambiente e del territorio (SSD GSPS-08/B), finanziato da HORIZON - Università di Cagliari Settore GSPS-08/B Sociologia dell'ambiente e del territorio Numero posti: 1",
       "posti": 1,
       "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/322496",
-      "officialSearchUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-08&azione=cerca"
-    },
-    {
-      "type": "Incarico post-doc",
-      "gsps": "14/GSPS-08",
-      "title": "Supporto alla gestione del progetto, della qualità e dei rapporti con le aziende e il settore privato.",
-      "institution": "Istituto Nazionale di Fisica Nucleare",
-      "deadline": "31/12/2026 - alle ore 23:59",
-      "testoScheda": "scade il 31/12/2026 - alle ore 23:59 Istituto Nazionale di Fisica Nucleare Titolo: Supporto alla gestione del progetto, della qualità e dei rapporti con le aziende e il settore privato. Numero posti: 1",
-      "posti": 1,
-      "sourceUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/fellowship/id_fellow/321909",
       "officialSearchUrl": "https://bandi.mur.gov.it/incarichipostdoc.php/public/cercaFellowship?jf_comp_status_id=2-3&bb_type_code=%25&idgsd24=14%2FGSPS-08&azione=cerca"
     },
     {
